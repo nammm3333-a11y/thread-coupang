@@ -1,0 +1,455 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-11-30T08:00:02",
+  "stopped": false,
+  "finished_at": "2026-11-30T08:21:25"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "lililiya1234",
+    "url": "https://www.threads.com/@lililiya1234/post/DgOwZA3GGgg",
+    "views": 559,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-27",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i0K341seRg",
+    "final_url": "https://www.coupang.com/vp/products/4577009561?itemId=5602513982&vendorItemId=72901753300&src=1139000&spec=10799999&addtag=400&ctag=4577009561&lptag=AF4010493&itime=20261130081729&pageType=PRODUCT&pageValue=4577009561&wPcid=17905526599079763164544&wRef=&wTime=20261130081729&redirect=landing&traceid=V0-181-de900f424fa250e0&mcid=d0d0a3a4b42d4b05b4ae245a7ab5482c&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=threads01&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "4577009561",
+    "title": "카템 3중 차단 마그네틱 성에방지 커버",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/357166482903597-3fb547c5-3fdb-4a77-b4f9-df14c4f0a865.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/357166482903597-3fb547c5-3fdb-4a77-b4f9-df14c4f0a865.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4162519226488904-a382b259-8c64-4d8c-9770-03f4e63b8cbb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1708342266085472-2e7dd895-68cc-4bf2-b174-7929ec94fa59.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4162519226542474-edf0135b-1838-40d1-a97c-246b57c4ded1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/5115665243254272-bb38b1e9-9e03-42fe-92d0-9031556b3f10.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4162519206401617-b44451be-4463-41c0-8cad-05429196cdf8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4162156238971810-8fa1f192-d7ca-404c-8bc8-bd4f4dc2dab9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1708342298644079-f2f87e4a-7aee-467c-b3ff-e3e6b5d7b855.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i0K341seRg"
+    ],
+    "image_path": "images/01_카템_3중_차단_마그네틱_성에방지_커버.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아침마다 성에 긁느라 10분씩 날렸는데 이거 씌워두니까 그냥 훅 벗기면 됨. 마그넷이라 바람에도 안 날아가서 이 맛에 겨울 아침이 조금 덜 괴로워졌음 ❄️",
+    "b": "차 앞유리 꽁꽁 얼어있는 거 볼 때마다 한숨 나왔는데 이거 덮어두면 그냥 해결됨. 아침에 5분이라도 더 자고 나올 수 있게 된 게 제일 좋음 🚗"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "yoons829",
+    "url": "https://www.threads.com/@yoons829/post/DgP-DmfmozD",
+    "views": 222,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 2.3,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1xQk7D6Z2",
+    "final_url": "https://www.coupang.com/vp/products/8316260135?itemId=24000581377&src=1139000&spec=10799999&addtag=400&ctag=8316260135&lptag=AF6932418&itime=20261130081737&pageType=PRODUCT&pageValue=8316260135&wPcid=17905526599079763164544&wRef=&wTime=20261130081737&redirect=landing&traceid=V0-101-7e237b45800b5212&mcid=9fb6d4752fd64482bb0e72d4b00bfbc8&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8316260135",
+    "title": "유한락스 욕실청소용 세정제",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/605d872c-0911-4a9f-8cb8-578445d216cc1761436663779474392.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/605d872c-0911-4a9f-8cb8-578445d216cc1761436663779474392.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1xQk7D6Z2",
+     "https://link.coupang.com/a/i1xT9NahUW"
+    ],
+    "image_path": "images/02_유한락스_욕실청소용_세정제.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "욕실 비누때 뿌려두고 5분 기다렸다가 닦으니까 진짜 수월해짐. 이거 쓰기 전엔 뭘 그렇게 박박 힘들게 닦고 있었나 싶더라 🫧",
+    "b": "화장실 청소 미루다 결국 꺼냈는데 뿌리고 나서 생각보다 금방 끝남. 물때 있던 자리 닦고 나면 괜히 뿌듯해서 더 자주 청소하게 됨 🧹"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "sujintheo0705",
+    "url": "https://www.threads.com/@sujintheo0705/post/DgRS4yVlDIp",
+    "views": 169,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 1.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1O5ZkBpLM",
+    "final_url": "https://www.coupang.com/vp/products/8949847545?src=1139000&spec=10799999&addtag=400&ctag=8949847545&lptag=AF6133035&itime=20261130081744&pageType=PRODUCT&pageValue=8949847545&wPcid=17905526599079763164544&wRef=&wTime=20261130081744&redirect=landing&traceid=V0-183-b173593b579e47e2&mcid=be2580700ab74c248f2605a17cdf044a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8949847545",
+    "title": "Pmel Lie 마스카라 블랙, 1개, 투명블랙",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d84b/5b2bca084a1435115cc0ba134aa8eecbc0a98a026283a94a57aa0e91506f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d84b/5b2bca084a1435115cc0ba134aa8eecbc0a98a026283a94a57aa0e91506f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8ef1/f57e2dbdb837e95cb8dcb866fee97dcb35d371a3699192e728fe12037732.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a98a/e0640c563b1caaf1caad635e14ef10cb045607ba2272ade6922c73a7c273.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2ffd/88fa1300b80edcda8273d166fb008390a1029fda9f3acdd04aa29271de71.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/acd2/dd1ccac2885d3c0ed7e3ee7401fbc70bfda96068e9e2ba35b81ef169d705.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1O5ZkBpLM"
+    ],
+    "image_path": "images/03_Pmel_Lie_마스카라_블랙,_1개,_투명블랙.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "메탈 빗살 브러시라 뭉침 없이 결이 살아나는 느낌임. 겹쳐 발라도 덩어리 안 지는 게 신기해서 요즘 매일 쓰고 있음 👁️",
+    "b": "워터프루프라 하루 종일 번질 걱정 덜해서 편함. 조용히 아이돌 마스카라라고 써있어서 반신반의했는데 써보니까 솔직히 나쁘지 않음 🖤"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "yellowchicory",
+    "url": "https://www.threads.com/@yellowchicory/post/DgO_49gE27d",
+    "views": 152,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-27",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i0TkUEkuhU",
+    "final_url": "https://www.coupang.com/vp/products/9136181696?itemId=26888700836&src=1139000&spec=10799999&addtag=400&ctag=9136181696&lptag=AF8108687&itime=20261130081751&pageType=PRODUCT&pageValue=9136181696&wPcid=17905526599079763164544&wRef=&wTime=20261130081751&redirect=landing&traceid=V0-101-42f31973174cd3d3&mcid=294400ead36c4e29859b9cf9789e7720&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9136181696",
+    "title": "루메나 듀얼 무선 가습기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/14d4/cb03c2c2bae0ab7b4160f503b7196f5798eb295c4527aae98d36750a7a79.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/14d4/cb03c2c2bae0ab7b4160f503b7196f5798eb295c4527aae98d36750a7a79.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3593/9ee1e5e2f968cd7e5ab1e125d4fa98b82b5f107f5f0381f4755d855beac5.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i0TkUEkuhU"
+    ],
+    "image_path": "images/04_루메나_듀얼_무선_가습기.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "디자인이 귀여워서 충동구매했는데 선 없이 들고 다니며 쓸 수 있어서 진짜 편함. 책상에 올려두니까 인테리어 소품 같아서 괜히 더 좋음 🌿",
+    "b": "겨울 되니까 방이 너무 건조해서 다시 꺼냈는데 작고 조용해서 잠잘 때 켜두기 딱 좋음. 물통이 투명해서 양 확인하러 허리 굽힐 필요도 없음 💧"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "aphroditail",
+    "url": "https://www.threads.com/@aphroditail/post/DgQR94vmDZa",
+    "views": 150,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1JD9hUEwu",
+    "final_url": "https://www.coupang.com/vp/products/1229658719?itemId=2222653211&src=1139000&spec=10799999&addtag=400&ctag=1229658719&lptag=AF9221469&itime=20261130081758&pageType=PRODUCT&pageValue=1229658719&wPcid=17905526599079763164544&wRef=&wTime=20261130081758&redirect=landing&traceid=V0-101-046a9abc5a9e495a&mcid=237eebf09a20477794bf6a46e7555914&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1229658719",
+    "title": "샌디스크 울트라 듀얼드라이브 고 USB Type C USB 메모리",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b4c4/869ec40afadc331326b3f24424d3dff88670b696a6549375ee1e5b5cd67f.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b4c4/869ec40afadc331326b3f24424d3dff88670b696a6549375ee1e5b5cd67f.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1JD9hUEwu"
+    ],
+    "image_path": "images/05_샌디스크_울트라_듀얼드라이브_고_USB_Type_C_USB_메모리.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "폰이랑 노트북 사이에 파일 옮길 때 항상 불편했는데 이거 하나면 그냥 해결됨. 갖고 다니기 작아서 열쇠고리에 걸어두고 쓰는 중 💾",
+    "b": "타입C랑 일반 USB 양쪽 다 되는 거 쓰고 나니까 왜 진작에 안 샀나 싶음. 카톡으로 파일 보내던 짓 이제 안 하게 된 게 제일 큰 변화임 🔌"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "_scent1105_",
+    "url": "https://www.threads.com/@_scent1105_/post/DgOxbKADPU6",
+    "views": 132,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-27",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/iZE7v8T0xM",
+    "final_url": "https://www.coupang.com/vp/products/9768546684?src=1139000&spec=10799999&addtag=400&ctag=9768546684&lptag=AF4901977&itime=20261130081806&pageType=PRODUCT&pageValue=9768546684&wPcid=17905526599079763164544&wRef=&wTime=20261130081806&redirect=landing&traceid=V0-183-22606d21b91c3ca7&mcid=e9c1b4eee4264f6daa4c815b8ff9b2c2&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9768546684",
+    "title": "Callumr 충전식 보풀제거기 6중날 디지털 표시 안전잠금 LED 조명 휴대용",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/044c/3a33f1b22c7fb18b64238b3bcc525180cc0906dc49e58183b68338cc4bd6.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/044c/3a33f1b22c7fb18b64238b3bcc525180cc0906dc49e58183b68338cc4bd6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/98bb/f2936efd0179083019f17d516765fe33f3398bb90417c5b7d453aba98646.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/580b/032f3c7c19b62dd3353d5b06b353fe68ca3fe22e6ad8c3056c6b638df1d1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1511/c2c6e1692b69511ecb8ada5f2abf07aa4ed88af969217b412d2cd8924e2b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2274/89ec4cbec4b8ed01a23f8b8a7c1666063187b4f53b1fc68f0be9ba57c409.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f512/d730a6ca4d38b017d24d901c3dd3087ed5551ed09224238d7d0220e83035.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/723f/32b60288237cc071d4d1b587bc02382cf9926546fcd9c9aba3c243a18d36.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b021/c30f2049ec653df18eb6767024e2b35a5b88f2ec5d7633e7af6b167dce3f.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/iZE7v8T0xM"
+    ],
+    "image_path": "images/06_Callumr_충전식_보풀제거기_6중날_디지털_표시_안전잠금_LED_조명.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "니트 꺼내보니까 보풀이 장난 아니었는데 한 번 돌리니까 다른 옷 같아짐. 배터리 잔량이 화면에 뜨는 거 작은데 나름 유용함 🌀",
+    "b": "오래된 맨투맨 살려보겠다고 돌렸는데 생각보다 멀쩡해져서 괜히 애정이 생겨버림. 충전식이라 선 없이 쓸 수 있어서 귀찮음도 덜함 🩶"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgCCSxCAf29",
+    "views": 122,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 1.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i0uqBXBjC8",
+    "final_url": "https://www.coupang.com/vp/products/8531682796?itemId=675674822&vendorItemId=4741347840&src=1139000&spec=10799999&addtag=400&ctag=8531682796&lptag=AF3606769&itime=20261130081813&pageType=PRODUCT&pageValue=8531682796&wPcid=17905526599079763164544&wRef=&wTime=20261130081813&redirect=landing&traceid=V0-801-7406b6a8fc84cf94&mcid=8123254bd221417a9f0358a1f1a188ac&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=0487ca0f43&subid=&campaigntype=&puid=&ctime=1795737088&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8531682796",
+    "title": "번개표 개별스위치 멀티탭 4구, 1.5m, 혼합색상, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/44b9/1cde1571a5dd03b2c33f0a44d2692e6642c72dfcf02b25c1adbf32b9e1c8.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/1025_amir_coupang_oct_80k/44b9/1cde1571a5dd03b2c33f0a44d2692e6642c72dfcf02b25c1adbf32b9e1c8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1155710016947732-99b0c6f6-94bb-41c8-9588-d4eca1cdcd87.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1155710153169693-4c763552-2b69-4968-a46f-83c4dec546b9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1153768816732218-31e164e6-91a2-4fe0-b0db-8acb04476bec.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/3707641899678571-01edee66-c13c-4f17-883a-3400dfbb8229.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/5300795980949528-36650491-031c-4192-90e5-435f8e241fcd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4812338008307125-fef29d57-76c5-416c-8cea-45e8c956502b.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i0uqBXBjC8"
+    ],
+    "image_path": "images/07_번개표_개별스위치_멀티탭_4구,_1.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "콘센트마다 스위치가 따로 있어서 안 쓰는 거 하나씩 꺼두게 됨. 별거 아닌데 쓰다 보니 습관이 되더라고 💡",
+    "b": "책상 밑에 꽂아두고 개별로 끄고 켜는 거 처음엔 별 거 아닌 줄 알았는데 이제 없으면 불편할 것 같음. 멀티탭이 다 거기서 거기지 했던 생각이 바뀜 🔌"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "shopping_map_jiyoung",
+    "url": "https://www.threads.com/@shopping_map_jiyoung/post/DgPs23qmDQB",
+    "views": 103,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-27",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1m0PRiR1U",
+    "final_url": "https://www.coupang.com/vp/products/220853185?itemId=24414583204&src=1139000&spec=10799999&addtag=400&ctag=220853185&lptag=AF8473889&itime=20261130081821&pageType=PRODUCT&pageValue=220853185&wPcid=17905526599079763164544&wRef=&wTime=20261130081821&redirect=landing&traceid=V0-101-31ed3e9d5145c9c2&mcid=4109c932e3e24e65baee1cc971b540ea&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "220853185",
+    "title": "홈플래닛 알카라인 AAA건전지, 20개입, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73706938939871-2ece95f3-e288-46dc-a661-ea05d569a4b0.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/73706938939871-2ece95f3-e288-46dc-a661-ea05d569a4b0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/723629608314287-275becc4-2ccb-4704-8651-fc84ed65a0d7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/697115926326533-32915a61-692e-4ebd-b139-106ce2b29173.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/474096716560438-f499c6dc-9b66-44e2-9085-cfe45eefd002.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/486722632552185-57567d23-e906-4576-b38e-4c84ba95f19e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/723629581153066-8a2d8b8c-6205-42c6-a8b0-28cf713530e6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/697115902832882-d0112858-2be9-47cd-90d9-b93083f04757.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/124276324138226-251a110c-872d-431c-8de1-582240db39ff.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1m0PRiR1U"
+    ],
+    "image_path": "images/08_홈플래닛_알카라인_AAA건전지,_20개입,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "집에 건전지 없으면 진짜 짜증나잖아, 그래서 20개짜리 사뒀더니 든든함. 리모컨 갈고 나서 서랍에 쟁여두는 그 기분 최고임 🔋",
+    "b": "건전지 하나 사러 편의점 가는 게 귀찮아서 한 박스 질렀는데 여기저기 쓰다 보니 20개도 생각보다 금방 없어짐. 그냥 쟁여두는 게 맞음 😌"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "tripspoon",
+    "url": "https://www.threads.com/@tripspoon/post/DgOxesno2m3",
+    "views": 72,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-27",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iCHZaZPvFc",
+    "final_url": "https://www.coupang.com/vp/products/7582799968?itemId=23913264657&src=1139000&spec=10799999&addtag=400&ctag=7582799968&lptag=AF2066138&itime=20261130081828&pageType=PRODUCT&pageValue=7582799968&wPcid=17905526599079763164544&wRef=&wTime=20261130081828&redirect=landing&traceid=V0-101-f89132dc675698d9&mcid=1ece59c9b92e436b877574cc66ce337d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7582799968",
+    "title": "나비엔 숙면 DC 카본매트 EME520-QP",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8a9c/32a1dd1c6f88417529734e89926a9d32a1c0ecca72c259d2488aff8d4cd6.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8a9c/32a1dd1c6f88417529734e89926a9d32a1c0ecca72c259d2488aff8d4cd6.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iCHZaZPvFc"
+    ],
+    "image_path": "images/09_나비엔_숙면_DC_카본매트_EME520-QP.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "잠들기 전에 미리 켜두면 이불 속이 훈훈해서 눕는 순간부터 좋음. 열이 고르게 퍼지는 느낌이라 한쪽만 뜨거운 불편함이 없음 🛏️",
+    "b": "추워서 잠 못 자는 날 있었는데 이거 깔고 나서 그런 날이 줄어든 것 같음. 매트가 얇아서 접어서 보관하기도 쉬워서 귀찮음도 없음 🌙"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "dada.at.home",
+    "url": "https://www.threads.com/@dada.at.home/post/DgOrvI5DQt8",
+    "views": 59,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-27",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/iWBqDOL39M",
+    "final_url": "https://www.coupang.com/vp/products/8840173617?src=1139000&spec=10799999&addtag=400&ctag=8840173617&lptag=AF9802331&itime=20261130081836&pageType=PRODUCT&pageValue=8840173617&wPcid=17905526599079763164544&wRef=&wTime=20261130081836&redirect=landing&traceid=V0-183-f33f4e1d01426f24&mcid=3e2f9b87c2ec4955b944fe5191e3f7c3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8840173617",
+    "title": "하네사 캡세이프 모자 세탁망 볼캡 변형방지, 1세트, 클린 화이트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c7de/d46aa8f3869f82e5d816ede79541115f9e54078fdf5a58bef2cfc8168ee0.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c7de/d46aa8f3869f82e5d816ede79541115f9e54078fdf5a58bef2cfc8168ee0.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d88d/4b7eced0223fd37994d667f048a86940394795cecb49a56606f35ea1485a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/bf8e/cfb01beaab7c832bad1652ac8f7b488938e3ca1278081f0e31b9f06843ee.webp",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ebe7/9b0d8de64cb447695d3f5d26a2ccfe6c00c7488542e106ef37f668b15d56.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5e85/264bf74eef265d16bac0cad007edc6055f51967b5bf93fe6edeb82d3979d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5b38/d446b73ccf7466ba526ae96123d1446e907ea131c9d917b0f04fb006c642.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/15b5/99a629786bfec6662836b23d3be7a88657a0345ba005b2af861648a9557f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4d7c/3907932c2221f3f35b0e5dfeebeb4b7b473cb5c03c734e366b6079623100.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=s_QDfSVuLRo",
+     "https://www.youtube.com/watch?v=OoUgQTaiHVc",
+     "https://www.youtube.com/watch?v=y6LQCx1SMKI",
+     "https://www.youtube.com/watch?v=p3YiFlqrhgI"
+    ],
+    "all_links": [
+     "http://link.coupang.com/a/iWBqDOL39M"
+    ],
+    "image_path": "images/10_하네사_캡세이프_모자_세탁망_볼캡_변형방지,_1세트,_클린_화이트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아끼는 볼캡 그냥 세탁기 넣었다가 챙 휜 적 있어서 이거 샀는데 꺼냈을 때 모양 그대로라 진짜 다행이었음. 프레임이랑 망 같이 있어서 그냥 넣기만 하면 됨 🧢",
+    "b": "모자 손세탁 너무 귀찮았는데 이거 넣고 세탁기 돌리니까 편하고 모양도 살아남. 처음엔 반신반의했는데 꺼내보고 그냥 믿게 됨 👒"
+   }
+  }
+ ]
+}
