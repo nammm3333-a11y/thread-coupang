@@ -1,0 +1,437 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-11-30T13:00:02",
+  "stopped": false,
+  "finished_at": "2026-11-30T13:21:08"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "johnna_guksan",
+    "url": "https://www.threads.com/@johnna_guksan/post/DgT7DQPiN-_",
+    "views": 356,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-29",
+    "age_days": 1.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/ifnHudTkGq",
+    "final_url": "https://www.coupang.com/vp/products/7107748257?src=1139000&spec=10799999&addtag=400&ctag=7107748257&lptag=AF4001986&itime=20261130131701&pageType=PRODUCT&pageValue=7107748257&wPcid=17905526599079763164544&wRef=&wTime=20261130131701&redirect=landing&traceid=V0-181-35f5c3c10c3fd196&mcid=00b424b65d2a43a58e688a205a2dd1ec&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7107748257",
+    "title": "로지오가닉 유기농 쌀과자",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/291e540b-c43e-43fc-acd6-f4056bff70b616686900693515484808.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/291e540b-c43e-43fc-acd6-f4056bff70b616686900693515484808.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/09/23/15/6/437a9ff1-147f-4373-b0e5-c84624c3bf26.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/09/23/15/2/5f502c1f-a4a9-4d1c-a0a7-ef5751c3cfe5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/09/23/15/5/8599868e-f42d-455a-a612-d3dba7b71d32.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/09/23/15/4/c587e5a2-d064-4b21-b1fd-98d0fc55484a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/ifnHudTkGq"
+    ],
+    "image_path": "images/01_로지오가닉_유기농_쌀과자.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아기 간식 뭐 줄지 고민하다가 이 떡뻥 집었는데 애가 진짜 잘 먹음. 유기농 백미라 그런지 뭔가 마음이 편하고, 외출할 때 가방에 쏙 넣기도 너무 좋더라 🍚",
+    "b": "첫 간식 찾다가 이 얇은 떡뻥 발견했는데 아기가 혼자 쥐고 오물오물 먹는 거 보면 너무 귀여움. 한 봉지 금방 뚝딱이라 넉넉하게 쟁여두는 게 맞는 것 같아 👶"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "oorora_star",
+    "url": "https://www.threads.com/@oorora_star/post/DgRWJsSE1XD",
+    "views": 268,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iXxmMXIyXc",
+    "final_url": "https://www.coupang.com/vp/products/8142809107?itemId=23141635755&src=1139000&spec=10799999&addtag=400&ctag=8142809107&lptag=AF5723913&itime=20261130131710&pageType=PRODUCT&pageValue=8142809107&wPcid=17905526599079763164544&wRef=&wTime=20261130131710&redirect=landing&traceid=V0-101-0d4a19255182b58f&mcid=82c6330b03f74b65ba5d445bd4fc0952&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8142809107",
+    "title": "하이포닉 비숑 애견샴푸, 500ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/22905193372153-b9a5885e-efd8-4173-97f7-09d37963fcb7.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22905193372153-b9a5885e-efd8-4173-97f7-09d37963fcb7.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/522730847091313-761791e4-5a24-4fe2-9e45-91f971e91b12.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1092662873652519-56b741fb-99ee-477a-92d4-49b0bfa913df.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/522730774753779-967bf151-c043-42a0-9ff6-cf598b78a8cf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/11/07/14/6/1d7ef2c3-a0a6-4bbd-a364-f4a819722892.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2143650927464969-3a7eeb10-7c5d-43fa-ba5d-62075ba8e1cf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2669362042968-e502856e-dbd0-4d0e-941d-cb9804d91cd3.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2669506264658-5aadfb85-b33e-411e-a854-b4cdd85c0ad0.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iXxmMXIyXc"
+    ],
+    "image_path": "images/02_하이포닉_비숑_애견샴푸,_500ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "비숑 목욕시킬 때마다 샴푸 뭘 써야 하나 고민이었는데 이거 쓰고 나서 털이 뽀송하게 잘 뜨는 느낌. 목욕 끝나고 꼭 안아줄 때 그 폭신한 감촉이 진짜 좋아짐 🐾",
+    "b": "샴푸 갈아탄 뒤로 목욕 타임이 좀 덜 귀찮아진 것 같음. 거품이 잘 나서 헹굼도 편하고, 욕실에 향이 살짝 남는 것도 은근히 마음에 들어 🛁"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "yoons829",
+    "url": "https://www.threads.com/@yoons829/post/DgP-DmfmozD",
+    "views": 222,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 2.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1xQk7D6Z2",
+    "final_url": "https://www.coupang.com/vp/products/8316260135?itemId=24000581377&src=1139000&spec=10799999&addtag=400&ctag=8316260135&lptag=AF6932418&itime=20261130131718&pageType=PRODUCT&pageValue=8316260135&wPcid=17905526599079763164544&wRef=&wTime=20261130131718&redirect=landing&traceid=V0-101-7e237b45800b5212&mcid=ac8faaf579c8461ea3f89325496cf102&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8316260135",
+    "title": "유한락스 욕실청소용 세정제",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/605d872c-0911-4a9f-8cb8-578445d216cc1761436663779474392.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/605d872c-0911-4a9f-8cb8-578445d216cc1761436663779474392.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1xQk7D6Z2"
+    ],
+    "image_path": "images/03_유한락스_욕실청소용_세정제.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "욕실 물때 닦다가 지쳐서 그냥 질러봤는데 뿌리고 조금 기다리니까 진짜 힘 안 들이고 닦임. 주말 욕실 청소가 이렇게 덜 고역일 줄은 몰랐어 🚿",
+    "b": "세면대 비누때 때문에 맨날 솔질했는데 이거 뿌려두면 그냥 흘러내림. 한 번 써보고 나서 왜 진작 안 썼나 후회했음 ✨"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "p_eace_e",
+    "url": "https://www.threads.com/@p_eace_e/post/DgRIGv_E0de",
+    "views": 220,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 2.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i2h58Iaz2O",
+    "final_url": "https://www.coupang.com/vp/products/9642504062?itemId=28812978144&src=1139000&spec=10799999&addtag=400&ctag=9642504062&lptag=AF8771574&itime=20261130131726&pageType=PRODUCT&pageValue=9642504062&wPcid=17905526599079763164544&wRef=&wTime=20261130131726&redirect=landing&traceid=V0-101-1e29961116b1d712&mcid=9bba3dd69b2e48708ec7aa22604760dd&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9642504062",
+    "title": "베어파우 여성용 ALYSSA 부츠",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/09/18/1/0b8d2261-f68d-4a5c-ad4a-1505bd7bf1fb.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/07/09/18/1/0b8d2261-f68d-4a5c-ad4a-1505bd7bf1fb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/1urwiook/5aff17a436224cf2a4d56636305dd645.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/07/09/18/5/116b0286-a047-436d-86b3-68a88a0b66e1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/07/09/18/2/738ecd97-e79b-44d1-8f55-fde4665aca43.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/07/09/18/5/344ff250-4c5e-4141-b8f7-b23421d1e491.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i2h58Iaz2O"
+    ],
+    "image_path": "images/04_베어파우_여성용_ALYSSA_부츠.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울에 발 시려서 이런 스타일 부츠 찾다가 질렀는데 안에 털 있어서 생각보다 훨씬 따뜻함. 그레이 색이 뭐랑 입어도 잘 어울려서 결국 매일 신고 나가게 됨 🩶",
+    "b": "발목 짧은 스타일이라 청바지에도 치마에도 다 되는 게 너무 편함. 오래 걸어도 발이 덜 피곤한 것 같아서 출퇴근용으로 완전 애정 중 🐻"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "sujintheo0705",
+    "url": "https://www.threads.com/@sujintheo0705/post/DgRS4yVlDIp",
+    "views": 170,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1O5ZkBpLM",
+    "final_url": "https://www.coupang.com/vp/products/8949847545?src=1139000&spec=10799999&addtag=400&ctag=8949847545&lptag=AF6133035&itime=20261130131733&pageType=PRODUCT&pageValue=8949847545&wPcid=17905526599079763164544&wRef=&wTime=20261130131733&redirect=landing&traceid=V0-183-b173593b579e47e2&mcid=e00f6ae237764d7590da5a059707aae1&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8949847545",
+    "title": "Pmel Lie 마스카라 블랙, 1개, 투명블랙",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d84b/5b2bca084a1435115cc0ba134aa8eecbc0a98a026283a94a57aa0e91506f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d84b/5b2bca084a1435115cc0ba134aa8eecbc0a98a026283a94a57aa0e91506f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8ef1/f57e2dbdb837e95cb8dcb866fee97dcb35d371a3699192e728fe12037732.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a98a/e0640c563b1caaf1caad635e14ef10cb045607ba2272ade6922c73a7c273.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2ffd/88fa1300b80edcda8273d166fb008390a1029fda9f3acdd04aa29271de71.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/acd2/dd1ccac2885d3c0ed7e3ee7401fbc70bfda96068e9e2ba35b81ef169d705.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1O5ZkBpLM"
+    ],
+    "image_path": "images/05_Pmel_Lie_마스카라_블랙,_1개,_투명블랙.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "일본 마스카라 궁금해서 써봤는데 메탈 빗 타입이라 속눈썹이 뭉치지 않고 한 올씩 살아있는 느낌. 단정하게 정리된 느낌이 하루 종일 유지돼서 나쁘지 않더라 👁️",
+    "b": "워터프루프라 하루 종일 붙들고 있어도 번짐 없이 버텨줌. 겹쳐 발라도 뭉침이 덜해서 출근 전 슥슥 바르기 딱 좋아 ✨"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "yellowchicory",
+    "url": "https://www.threads.com/@yellowchicory/post/DgO_49gE27d",
+    "views": 152,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-27",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i0TkUEkuhU",
+    "final_url": "https://www.coupang.com/vp/products/9136181696?itemId=26888700836&src=1139000&spec=10799999&addtag=400&ctag=9136181696&lptag=AF8108687&itime=20261130131740&pageType=PRODUCT&pageValue=9136181696&wPcid=17905526599079763164544&wRef=&wTime=20261130131740&redirect=landing&traceid=V0-101-42f31973174cd3d3&mcid=58844b15251d4a7fbb1f0177e2c331f7&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9136181696",
+    "title": "루메나 듀얼 무선 가습기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/14d4/cb03c2c2bae0ab7b4160f503b7196f5798eb295c4527aae98d36750a7a79.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/14d4/cb03c2c2bae0ab7b4160f503b7196f5798eb295c4527aae98d36750a7a79.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3593/9ee1e5e2f968cd7e5ab1e125d4fa98b82b5f107f5f0381f4755d855beac5.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i0TkUEkuhU"
+    ],
+    "image_path": "images/06_루메나_듀얼_무선_가습기.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울 되니까 코가 너무 건조해서 침대 옆에 뒀는데 무선이라 아무 데나 그냥 올려두기 편함. 캔 모양이 귀여워서 꺼놔도 인테리어처럼 보이는 게 마음에 들어 💧",
+    "b": "선 없이 충전해서 쓰는 거라 어디든 들고 다닐 수 있어서 좋음. 투명 하부라 물 얼마나 남았는지 바로 보여서 그냥 편하게 쓰고 있어 🌿"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "aphroditail",
+    "url": "https://www.threads.com/@aphroditail/post/DgQR94vmDZa",
+    "views": 150,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1JD9hUEwu",
+    "final_url": "https://www.coupang.com/vp/products/1229658719?itemId=2222653211&src=1139000&spec=10799999&addtag=400&ctag=1229658719&lptag=AF9221469&itime=20261130131748&pageType=PRODUCT&pageValue=1229658719&wPcid=17905526599079763164544&wRef=&wTime=20261130131748&redirect=landing&traceid=V0-101-046a9abc5a9e495a&mcid=874057c9b9e14d85993eb145ccdb0fe3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1229658719",
+    "title": "샌디스크 울트라 듀얼드라이브 고 USB Type C USB 메모리",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b4c4/869ec40afadc331326b3f24424d3dff88670b696a6549375ee1e5b5cd67f.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b4c4/869ec40afadc331326b3f24424d3dff88670b696a6549375ee1e5b5cd67f.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1JD9hUEwu"
+    ],
+    "image_path": "images/07_샌디스크_울트라_듀얼드라이브_고_USB_Type_C_USB_메모리.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "폰이 C타입으로 바뀌고 나서 USB 쓸 때마다 어댑터 찾아야 했는데 이거 하나로 해결됨. 돌려서 C타입이랑 A타입 둘 다 되니까 가방에 하나 넣어다니기 딱 좋아 💾",
+    "b": "중요한 파일 백업할 때 폰에서 바로 꽂아서 옮기니까 노트북 켤 필요도 없어서 편함. 작은데 튼튼하게 생겨서 가방에 그냥 굴러다니게 방치 중 🖤"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "wonjihee",
+    "url": "https://www.threads.com/@wonjihee/post/DgRV2XLkok5",
+    "views": 129,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i2aJIBWA9I",
+    "final_url": "https://www.coupang.com/vp/products/9340445494?itemId=27700023963&src=1139000&spec=10799999&addtag=400&ctag=9340445494&lptag=AF8755013&itime=20261130131755&pageType=PRODUCT&pageValue=9340445494&wPcid=17905526599079763164544&wRef=&wTime=20261130131755&redirect=landing&traceid=V0-101-ed79992110211f9f&mcid=a9599ee0ab6a4981a29a51e3477fde13&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9340445494",
+    "title": "맥포머스 마스터 크래프트 (162p) + 정리함 추가 세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/ba0e/d8389b3b2c80158d39b4d5328feb0523b852d6804a6e3621a3467b572fb1.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ba0e/d8389b3b2c80158d39b4d5328feb0523b852d6804a6e3621a3467b572fb1.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i2aJIBWA9I"
+    ],
+    "image_path": "images/08_맥포머스_마스터_크래프트_(162p)_+_정리함_추가_세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아이가 맥포머스 갖고 싶다고 해서 162피스짜리 샀는데 정리함이 같이 와서 너무 좋음. 애가 혼자 한 시간 넘게 집중하는 거 보고 잘 샀다 싶었어 🧲",
+    "b": "자석 블록이라 조립하다 착착 붙는 느낌이 좋은지 애가 계속 만지작거림. 정리함이 접혀서 한쪽에 딱 세워두기 좋고 방이 덜 어지러워 🌈"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "tripspoon",
+    "url": "https://www.threads.com/@tripspoon/post/DgRj_VAo1Le",
+    "views": 116,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-28",
+    "age_days": 1.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iCHXBsaMqi",
+    "final_url": "https://www.coupang.com/vp/products/1556203934?itemId=2661532050&src=1139000&spec=10799999&addtag=400&ctag=1556203934&lptag=AF2066138&itime=20261130131802&pageType=PRODUCT&pageValue=1556203934&wPcid=17905526599079763164544&wRef=&wTime=20261130131802&redirect=landing&traceid=V0-101-b55b081db38f3093&mcid=aa4f523d542146d682ad9695ec32482c&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1556203934",
+    "title": "드롱기 나노S 8핀 라디에이터",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/06bdfa9c1ae6d90dcef282189201a0f7_1793924855595.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/prod/06bdfa9c1ae6d90dcef282189201a0f7_1793924855595.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iCHXBsaMqi"
+    ],
+    "image_path": "images/09_드롱기_나노S_8핀_라디에이터.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "작은방 겨울이 너무 추워서 라디에이터 들였는데 소음 없이 조용히 따뜻해지는 게 진짜 좋음. 공기 안 건조하게 데워주는 것 같아서 자고 일어나도 목이 덜 칼칼해 🔥",
+    "b": "켜두고 자도 소리가 없으니까 불안감 없이 편하게 잠들게 됨. 핀이 많아서인지 꺼도 한참 동안 방이 따뜻하게 유지되는 느낌이라 좋아 🏠"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "shopping_map_jiyoung",
+    "url": "https://www.threads.com/@shopping_map_jiyoung/post/DgPs23qmDQB",
+    "views": 103,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-27",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1m0PRiR1U",
+    "final_url": "https://www.coupang.com/vp/products/220853185?itemId=24414583204&src=1139000&spec=10799999&addtag=400&ctag=220853185&lptag=AF8473889&itime=20261130131809&pageType=PRODUCT&pageValue=220853185&wPcid=17905526599079763164544&wRef=&wTime=20261130131809&redirect=landing&traceid=V0-101-31ed3e9d5145c9c2&mcid=effef01774ee4a27bb41416ca3e9876c&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "220853185",
+    "title": "홈플래닛 알카라인 AAA건전지, 20개입, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/73706938939871-2ece95f3-e288-46dc-a661-ea05d569a4b0.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/73706938939871-2ece95f3-e288-46dc-a661-ea05d569a4b0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/723629608314287-275becc4-2ccb-4704-8651-fc84ed65a0d7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/697115926326533-32915a61-692e-4ebd-b139-106ce2b29173.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/474096716560438-f499c6dc-9b66-44e2-9085-cfe45eefd002.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/486722632552185-57567d23-e906-4576-b38e-4c84ba95f19e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/723629581153066-8a2d8b8c-6205-42c6-a8b0-28cf713530e6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/697115902832882-d0112858-2be9-47cd-90d9-b93083f04757.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/124276324138226-251a110c-872d-431c-8de1-582240db39ff.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1m0PRiR1U"
+    ],
+    "image_path": "images/10_홈플래닛_알카라인_AAA건전지,_20개입,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "집에 리모컨이랑 장난감이 많아서 건전지가 맨날 떨어지는데 20개입으로 쟁여두니까 이제 당황할 일이 없음. 필요할 때 없어서 허둥대던 게 사라진 게 제일 좋아 🔋",
+    "b": "건전지 하나씩 사는 게 귀찮아서 한 박스 쟁여뒀는데 이게 진짜 맞는 것 같음. 갑자기 리모컨 먹통 됐을 때 바로 꺼내 쓸 수 있어서 너무 든든해 ⚡"
+   }
+  }
+ ]
+}
