@@ -1,0 +1,462 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-02T18:00:03",
+  "stopped": false,
+  "finished_at": "2026-12-02T18:19:01"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "gachi_ping",
+    "url": "https://www.threads.com/@gachi_ping/post/DgUuPulFG9M",
+    "views": 992,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-29",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/dVAqOH",
+    "final_url": "https://www.coupang.com/vp/products/7286759678?itemId=18615172994&src=1139000&spec=10799999&addtag=400&ctag=7286759678&lptag=AF3379209&itime=20261202181315&pageType=PRODUCT&pageValue=7286759678&wPcid=17905526599079763164544&wRef=&wTime=20261202181315&redirect=landing&traceid=V0-101-b0aff235250e56a1&mcid=a2be4a1cd6254bd3a315e15ddbfcf3af&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7286759678",
+    "title": "베리어필름 테이프 반영구 머신보호 머신용 테이프 타투 SMP 배리어 테이프 치과용 1200장 위생필름 보호테이프 배리어필름 디스펜서, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/9411/08ad2d0980d93bbd5634bacfad9a276b9f2461140b90437ef81befd88379.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9411/08ad2d0980d93bbd5634bacfad9a276b9f2461140b90437ef81befd88379.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/dca2/66d29bf9725ba98a42cd4813ac0b0f80b294532a6ed5dd2180b39625be03.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c850/dfd1877b92e6f2c403c5991ce82e5a32ed0cb27ac4e4af6c1b0dce997eb1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6812/87eb1905b2447f8dc9f158eefe7e48b7a09994d0d0b0eaf142f922bfbdf3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1b0d/fbe29661a640c3f7a30e9ddc099ef3e5f0bc48a6f850f31beaaea711a067.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/dVAqOH"
+    ],
+    "image_path": "images/01_베리어필름_테이프_반영구_머신보호_머신용_테이프_타투_SMP_배리어_테이.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "머신 작업 끝나고 위생 처리가 제일 귀찮았는데 이거 쓰고 나서 뒷정리가 너무 편해짐. 필름 쭉 떼면 끝이라 작업 흐름이 안 끊겨. 이제 없으면 못 살 것 같음 🩵",
+    "b": "색깔이 파랑 노랑 핑크라 용도별로 구분해서 쓰기 딱 좋음. 1200장이라 한동안 떨어질 걱정이 없더라. 작업실 위생 챙기는 맛이 생겨버림 🩷"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "johnna_guksan",
+    "url": "https://www.threads.com/@johnna_guksan/post/DgUx_HlgIs3",
+    "views": 219,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-29",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iGVEuOVojs",
+    "final_url": "https://www.coupang.com/vp/products/7124444988?src=1139000&spec=10799999&addtag=400&ctag=7124444988&lptag=AF4001986&itime=20261202181326&pageType=PRODUCT&pageValue=7124444988&wPcid=17905526599079763164544&wRef=&wTime=20261202181326&redirect=landing&traceid=V0-181-3c88a7280fd59f4d&mcid=194642b7110f4de89268265dbc648298&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7124444988",
+    "title": "[산나래]국산보리차 350g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/43ba/a2170cf6059d986495a1e530f7379ba3312f7009a61e51a6862b8d4be9e9.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/43ba/a2170cf6059d986495a1e530f7379ba3312f7009a61e51a6862b8d4be9e9.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iGVEuOVojs"
+    ],
+    "image_path": "images/02_[산나래]국산보리차_350g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "요즘 물 대신 보리차 끓여 마시는 중인데 국산 통보리라 향이 엄청 구수함. 냉장고에 넣어뒀다가 꺼내 마실 때마다 뭔가 든든한 느낌. 집밥 느낌 나서 좋더라 🍵",
+    "b": "티백 아니고 통보리 그대로라 직접 끓이는 재미가 있음. 카페 음료 대신 이걸 챙겨 마시다 보니 외식비가 좀 줄어든 것 같음. 별거 아닌데 괜히 뿌듯함 😌"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "livingit_note",
+    "url": "https://www.threads.com/@livingit_note/post/DgYgLoyEy6h",
+    "views": 131,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 1.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i6218isO0y",
+    "final_url": "https://www.coupang.com/vp/products/227477955?itemId=709209756&src=1139000&spec=10799999&addtag=400&ctag=227477955&lptag=AF1045995&itime=20261202181333&pageType=PRODUCT&pageValue=227477955&wPcid=17905526599079763164544&wRef=&wTime=20261202181333&redirect=landing&traceid=V0-101-c1fffb4e85773887&mcid=db0455a2653e47b7800ffb14298a1675&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "227477955",
+    "title": "퀸센스 인덕션 센스 양수냄비",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/404982590833331-cbd7d6ee-0a45-4cbe-afe9-174e2ea8dda0.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/404982590833331-cbd7d6ee-0a45-4cbe-afe9-174e2ea8dda0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/404994940375821-5855f789-561a-4a03-9f68-1632e10af12a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/88861982900259-4a0f0483-47b1-4fed-94c2-023dfddc8b24.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/380593945524756-cb132b40-51e5-445d-8126-3c87b0737887.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/88861982490323-71742532-8dd1-48bc-ae67-c529b4e41c27.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/264031937861777-fc445e02-3c5d-474e-b196-25ae9d4f452c.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i6218isO0y"
+    ],
+    "image_path": "images/03_퀸센스_인덕션_센스_양수냄비.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "스텐 냄비 처음 써봤는데 인덕션에서 열이 되게 고르게 퍼지는 느낌임. 양쪽 손잡이 잡고 들기 편해서 무거운 국 옮기는 게 덜 힘들어짐. 국 끓이는 게 이렇게 편할 줄 몰랐음 🍲",
+    "b": "유리 뚜껑이라 열지 않아도 국물 상태 확인이 되니까 편함. 광 잘 나고 씻기도 쉬워서 살 때 고민했던 게 금방 사라짐. 주방에 두면 왠지 살림 더 잘 하는 사람 된 느낌 ✨"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "maybeone0908",
+    "url": "https://www.threads.com/@maybeone0908/post/DgYhw0MEsMO",
+    "views": 125,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 1.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i63tAZsFyu",
+    "final_url": "https://www.coupang.com/vp/products/1478827813?itemId=2540565032&src=1139000&spec=10799999&addtag=400&ctag=1478827813&lptag=AF2089270&itime=20261202181341&pageType=PRODUCT&pageValue=1478827813&wPcid=17905526599079763164544&wRef=&wTime=20261202181341&redirect=landing&traceid=V0-101-734e689faf6834a4&mcid=12377542b98b4d1c87d1c431040d7b3f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1478827813",
+    "title": "마니커 닭터의자연 무항생제 인증 1등급 닭다리살 정육 (냉장), 500g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/474877770759198-4b515c61-a0e9-44f3-a4c6-783ffb4d8533.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/474877770759198-4b515c61-a0e9-44f3-a4c6-783ffb4d8533.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/86340532040857-1bdc70de-2e98-4fa4-8e23-d6d1e8db7ddb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/72435455785807-31894f28-34f3-4bcc-bdc2-0b0b194b904a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/72441283500531-8fc66c54-a1d2-4932-88ad-b02fc23dd38c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/474887985255024-ebd31efc-b0f0-4c91-b2f3-787f40a9aeaf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/155799088376540-3f6e9f19-d1f6-4549-818d-fc842490d754.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/530711927208903-2b4110d7-645b-4658-b731-5dc8cf12a29e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/80751971779721-c35c1f8b-cadb-4b34-80ed-285966ba2669.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i63tAZsFyu"
+    ],
+    "image_path": "images/04_마니커_닭터의자연_무항생제_인증_1등급_닭다리살_정육_(냉장),_500g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "닭다리살 볶음 해먹으려고 꺼냈는데 잡내가 생각보다 없어서 깜짝 놀람. 무항생제라 그런지 먹을 때 괜히 더 안심이 됨. 자취하면서 처음으로 고기 출처 신경 써봤음 🍗",
+    "b": "닭가슴살만 먹다가 다리살로 바꿨더니 식사 시간이 훨씬 즐거워짐. 살이 촉촉하고 풍미가 있어서 양념 없이 구워도 맛있더라. 한 팩에 양도 넉넉해서 든든하게 한 끼 해결됨 😋"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "junghee.8910",
+    "url": "https://www.threads.com/@junghee.8910/post/DgV5pFBATSh",
+    "views": 91,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-30",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i3M4IIWWKO",
+    "final_url": "https://www.coupang.com/vp/products/8342841236?src=1139000&spec=10799999&addtag=400&ctag=8342841236&lptag=AF2510124&itime=20261202181349&pageType=PRODUCT&pageValue=8342841236&wPcid=17905526599079763164544&wRef=&wTime=20261202181349&redirect=landing&traceid=V0-183-ad9bc7965b704a0a&mcid=a86283c81c284d228afe232f2dbc286a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8342841236",
+    "title": "더블하트 모유실감 3세대 PPSU 베이직 트윈팩 160ml+젖꼭지(2입)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/706e/404cc1a5b6b3f26a467bc937b0ec26bef2d6d71a5238f92b992e5d71f226.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/706e/404cc1a5b6b3f26a467bc937b0ec26bef2d6d71a5238f92b992e5d71f226.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i3M4IIWWKO"
+    ],
+    "image_path": "images/05_더블하트_모유실감_3세대_PPSU_베이직_트윈팩_160ml+젖꼭지(2입).jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아기 젖꼭지 거부가 너무 심해서 여러 개 써봤는데 이게 그나마 제일 잘 받아먹음. 두 개 세트라 세척하면서 번갈아 쓰기 편함. 하루 루틴이 훨씬 수월해진 느낌 🍼",
+    "b": "PPSU 소재라 뭔가 더 안심되는 느낌이고 젖꼭지 모양도 꼼꼼하게 만든 티가 남. 외출할 때 두 개 챙기면 여유가 생겨서 좋더라. 처음엔 고민했는데 잘 산 것 같음 👶"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "parksoo11071",
+    "url": "https://www.threads.com/@parksoo11071/post/DgU3CvyCKtz",
+    "views": 91,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-29",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iF6x5h13WC",
+    "final_url": "https://www.coupang.com/vp/products/9391138725?itemId=27888291498&src=1139000&spec=10799999&addtag=400&ctag=9391138725&lptag=AF9906019&itime=20261202181356&pageType=PRODUCT&pageValue=9391138725&wPcid=17905526599079763164544&wRef=&wTime=20261202181356&redirect=landing&traceid=V0-181-5d71cbfa73f57d60&mcid=24991a9f7d43497382a61df9345e94f3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9391138725",
+    "title": "디지털모래시계 제품 탁상 레트로시계 장식 전자 소품 디자인 실용성 인테리어 모래시계",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/be16/5c0a4655ba945f7b014e46a9f136c362a11b248ef0d58b58c7aa1c306acf.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/be16/5c0a4655ba945f7b014e46a9f136c362a11b248ef0d58b58c7aa1c306acf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/475e/3ea9ffa6a31b4de87be4af60c3e4989fd87a43f034eca4b1ce49fc21d7fc.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1872/96f3f8c3b5d9ce30c8ea60a66fad2965c874b9428d388f5a0bb420b6580f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/bd3c/01a548e8919e0adb00d6b4dda25980ec5c9aecaf720f7ba08133b7886630.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0a3e/00928c81099b178cc77dc1e35bd3be19c37a983f95d59c9ba39a6f5d9065.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iF6x5h13WC"
+    ],
+    "image_path": "images/06_디지털모래시계_제품_탁상_레트로시계_장식_전자_소품_디자인_실용성_인테리.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "책상 위에 올려뒀는데 그냥 가만히 봐도 너무 감성 넘침. LED가 모래 떨어지듯 꺼지는 거 보고 있으면 괜히 집중이 더 잘 되는 느낌. 작업할 때 타이머로 쓰기 시작했음 ⏳",
+    "b": "레트로 픽셀 감성인데 디지털이라 신기하고 되게 귀여움. 인테리어 소품인데 타이머 기능까지 되니까 완전 이득. 사고 나서 책상이 더 좋아 보임 ✨"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "jemico16",
+    "url": "https://www.threads.com/@jemico16/post/DgYhb6Mkmem",
+    "views": 85,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 1.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i623inrsSi",
+    "final_url": "https://www.coupang.com/vp/products/8023900926?itemId=22423297869&src=1139000&spec=10799999&addtag=400&ctag=8023900926&lptag=AF9135856&itime=20261202181404&pageType=PRODUCT&pageValue=8023900926&wPcid=17905526599079763164544&wRef=&wTime=20261202181404&redirect=landing&traceid=V0-101-9cf17083c2bbeada&mcid=fecd5804418f46358c50e6ebab9403b2&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8023900926",
+    "title": "헤라 블랙 쿠션 파운데이션 듀오 본품 15g + 리필 15g 세트 - 쿠션/팩트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/coupang/promotion/freebie-merged/91176663125/main_merge_91176663125_1795502323030.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/coupang/promotion/freebie-merged/91176663125/main_merge_91176663125_1795502323030.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/332069677256824-a756260c-6e73-488a-927b-70d97a3d1161.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/316787881485897-181267d8-ca71-4e1f-a09c-80c6f358b930.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/316787917316963-23f16921-004e-4bb4-8594-f7ff0479dd38.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/288831806298640-d19a9ad7-7c98-4c05-ad3a-e3afe981d4a1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/314184591222509-5301f42c-2802-486f-85f1-194f5cfab285.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/314184575966007-57fd4006-3b06-4dbf-9171-e2ada5dabc63.jpg",
+     "https://image.coupangcdn.com/image/coupang/rlux/sdp/badge_19da917b062.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i623inrsSi"
+    ],
+    "image_path": "images/07_헤라_블랙_쿠션_파운데이션_듀오_본품_15g_+_리필_15g_세트_-_쿠.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "쿠션 고민 엄청 했는데 본품에 리필까지 같이 오니까 왠지 뽕 뽑은 기분. 발색이 자연스러워서 화장한 티 없이 정돈된 느낌이 나더라. 출근 전 루틴이 짧아졌음 🖤",
+    "b": "검정 케이스가 너무 고급스러워서 파우치에서 꺼낼 때 기분이 달라짐. 커버력이 과하지 않고 피부에 착 붙어서 하루 종일 덜 뜨는 느낌. 쓰고 나서 다른 쿠션 못 쓸 것 같음 💄"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 1.3,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i7hlepjWhM",
+    "final_url": "https://www.coupang.com/vp/products/6470133507?itemId=14200013674&vendorItemId=73570490174&src=1139000&spec=10799999&addtag=400&ctag=6470133507&lptag=AF3606769&itime=20261202181431&pageType=PRODUCT&pageValue=6470133507&wPcid=17905526599079763164544&wRef=&wTime=20261202181431&redirect=landing&traceid=V0-801-696fa550915dec44&mcid=de669c3cdad64932bf7df5d4464d795f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=04ebd2ac66&subid=&campaigntype=&puid=&ctime=1796090494&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6470133507",
+    "title": "셀리맥스 어성초 BHA 지우개 필링 패드",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1106915598083413-f4712be9-90fe-4d5c-bbfc-fafdf62b4606.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1106915598083413-f4712be9-90fe-4d5c-bbfc-fafdf62b4606.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/251657221021131-8c35ab6c-c966-474d-8304-1fcf85763446.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13703770559860-9d1c4103-86a0-4b6b-9c22-d667678231d7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/107340208025151-e74877cb-2409-457e-af51-3aebabe38065.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13748262118308-a80dcccb-8478-4f76-b6d9-18a6a36e36e9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/107307499090978-b233ca00-29eb-454b-9079-fd3f88e48aee.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/251739483693883-f71cffc1-7d04-4449-b567-21bce43dcc96.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/20993034316302-8d26faa0-c00e-4446-98be-6730b517dfc9.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i7hlepjWhM"
+    ],
+    "image_path": "images/08_셀리맥스_어성초_BHA_지우개_필링_패드.jpg",
+    "my_link": "https://link.coupang.com/a/hlS5a06Ppk",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "세안 후에 이걸로 한 번 닦으면 화장솜에 뭔가 묻어 나와서 괜히 뿌듯해짐. 쓰다 보니 피부 결이 좀 더 매끄러워진 것 같은 느낌이 남. 세안 루틴에 추가한 게 나름 잘 한 것 같음 🌿",
+    "b": "어성초라 자극 걱정했는데 생각보다 순하게 느껴짐. 아침에 세수 대신 이걸로 닦고 나가는 날도 생겼음. 피부 관리 뭔가 하고 있는 사람 된 느낌 나서 기분 좋더라 😌"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "hot.tem.ping",
+    "url": "https://www.threads.com/@hot.tem.ping/post/DgU378OExMj",
+    "views": 58,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-29",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i4HNy01n5M",
+    "final_url": "https://www.coupang.com/vp/products/7828609392?itemId=21285159848&vendorItemId=88345135781&src=1139000&spec=10799999&addtag=400&ctag=7828609392&lptag=AF4147093&itime=20261202181438&pageType=PRODUCT&pageValue=7828609392&wPcid=17905526599079763164544&wRef=&wTime=20261202181438&redirect=landing&traceid=V0-183-36eba85b15b2afe2&mcid=ef92664f17754eaba8bf51f0818f3c1f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7828609392",
+    "title": "코멧 다용도 미니 압축봉",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/13019375043920-dc6cd4b4-f166-441c-81bb-0206f43f4c62.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13019375043920-dc6cd4b4-f166-441c-81bb-0206f43f4c62.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1759699596507-8680afd6-1e65-4c5b-a9b3-c36f71f7280d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13075933810743-e702bdbd-cb57-4b7a-b5c8-3f716a2fcd7a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1759628006643-f21d559d-82cf-4393-9a2b-cfea62ba066c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13075922151765-ec3e4932-19a5-42b2-a5a9-94e84aca2838.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/336168945500589-c53e7c5a-a147-4ded-a717-f756e87a3d7b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1759693871622-b65ec4af-ca66-4826-8cd9-b8be6c216806.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13075897198907-13be6040-c506-430a-a46c-80089b5ce723.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i4HNy01n5M"
+    ],
+    "image_path": "images/09_코멧_다용도_미니_압축봉.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "서랍 안이 뒤섞여서 답답했는데 이거 꽂아뒀더니 구역이 딱 나뉘어짐. 못 안 박아도 압축으로 고정되니까 세입자한테 완전 딱인 아이템. 공간 활용이 이렇게 달라질 줄 몰랐음 👍",
+    "b": "주방 아래 청소 도구 세워두려고 샀는데 생각보다 튼튼하게 버텨줌. 길이 조절도 돼서 좁은 공간에도 잘 맞았음. 압축봉 하나인데 짐이 줄어든 느낌이라 신기함 🏠"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "ggultem_solution",
+    "url": "https://www.threads.com/@ggultem_solution/post/DgUi2bxkjkW",
+    "views": 56,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-29",
+    "age_days": 3.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i4uLbNR5l6",
+    "final_url": "https://www.coupang.com/vp/products/324788226?src=1139000&spec=10799999&addtag=400&ctag=324788226&lptag=AF7929830&itime=20261202181517&pageType=PRODUCT&pageValue=324788226&wPcid=17905526599079763164544&wRef=&wTime=20261202181517&redirect=landing&traceid=V0-183-3edcd694e7edecd4&mcid=b989b5fe275140ab80ed5e824d2a5190&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "324788226",
+    "title": "홈플래닛 초음파 가습기 4L",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922282412009-62e1e3d5-d266-4920-98ce-e38b583a7e89.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922434579419-f30074dd-0b1d-4f11-919e-a4c3fc544df8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26169446712111-b72a596d-d2af-4a2a-a73f-07df3c11df2e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922427260955-bb238f53-215b-4c79-abb6-2350c3664fa2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922433404122-310d3104-8f8e-45d4-afc3-339a9542905f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922437050375-b647a332-efee-4685-8d87-544294f823e2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26169310161526-6a939d8a-2945-4521-9746-9c2114fa85f9.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=9fOFkxVkIl4",
+     "https://www.youtube.com/watch?v=PjcWVLpdd_c"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/i4uLbNR5l6"
+    ],
+    "image_path": "images/10_홈플래닛_초음파_가습기_4L.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울마다 코 막혀서 고생했는데 올해는 틀어놓고 자니까 아침이 좀 달라진 느낌. 4L라 꽉 채워두면 아침까지 버텨줘서 중간에 안 깨도 됨. 이거 하나로 겨울 버티는 중 💧",
+    "b": "디자인이 심플해서 방에 뒀을 때 티 안 나고 깔끔함. 다이얼 돌려서 조절하는 방식이라 직관적이고 쓰기 편함. 가습기 맞나 싶을 정도로 소음도 별로 없어서 좋더라 🌫️"
+   }
+  }
+ ]
+}
