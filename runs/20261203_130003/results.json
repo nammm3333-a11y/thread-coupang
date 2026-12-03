@@ -1,0 +1,464 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-03T13:00:03",
+  "stopped": false,
+  "finished_at": "2026-12-03T13:22:47"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "_k_mandarin",
+    "url": "https://www.threads.com/@_k_mandarin/post/DgXBJ7dkh0B",
+    "views": 1800,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-30",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i56oEt85Lw",
+    "final_url": "https://www.coupang.com/vp/products/8887821844?itemId=25948599101&vendorItemId=92931533857&src=1191000&spec=10999999&addtag=400&ctag=8887821844&lptag=CFM52625584&itime=20261203131551&pageType=PRODUCT&pageValue=8887821844&wPcid=17905526599079763164544&wRef=&wTime=20261203131551&redirect=landing&abTestInfo=&mcid=544b8430b7bc4888a1a1ff1b94d048d0&sharesource=sharebutton&style=&isshortened=Y&settlement=N",
+    "product_id": "8887821844",
+    "title": "코히모 악세사리 보관함 케이스 선물포장 5W0480, 블랙, 10개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/03/15/2/1cb9c287-107d-4ab7-9f8b-53036b2186a1.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/07/03/15/2/1cb9c287-107d-4ab7-9f8b-53036b2186a1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/07/03/15/8/e575e4ca-dfee-4b35-8a48-2536189cbfdc.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/07/03/15/3/d3518600-6a97-4a71-8fc5-379fb6baac9d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/ao7qhflt/060b0c9aa6d6480c980427ffec0d1168.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/07/03/15/0/1d13557a-bc17-40cc-b773-17c93621025c.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i56oEt85Lw"
+    ],
+    "image_path": "images/01_코히모_악세사리_보관함_케이스_선물포장_5W0480,_블랙,_10개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "귀걸이 맨날 어디 뒀는지 몰라서 답답했는데 이거 쓰고부터 해결됨. 블랙 사각 프레임이라 서랍에 올려도 꽤 예쁘고. 선물 포장도 된다길래 친구 생일에 썼더니 반응 좋았음 🖤",
+    "b": "반지 귀걸이 뒤섞였던 화장대가 드디어 정리됨. 10개 세트라 종류별로 나눠 쓸 수 있어서 편하고. 아침에 뭐 낄지 고르는 시간이 짧아진 게 제일 체감돼 ✨"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "f100242026",
+    "url": "https://www.threads.com/@f100242026/post/DgbE2LEEpV9",
+    "views": 664,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 1.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i7QLGBSv2i",
+    "final_url": "https://www.coupang.com/vp/products/9018924687?itemId=26442104551&src=1139000&spec=10799999&addtag=400&ctag=9018924687&lptag=AF2447950&itime=20261203131559&pageType=PRODUCT&pageValue=9018924687&wPcid=17905526599079763164544&wRef=&wTime=20261203131559&redirect=landing&traceid=V0-181-03a213de6ae80f69&mcid=4766b91aefec4be8a12340a8380c71fb&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=f100242026&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9018924687",
+    "title": "달콤무드 다용도 길이조절 방충망 롱 청소솔, 그레이, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/08/26/13/1/e1ba48f7-cc7a-4356-980e-82100078545d.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/1/e1ba48f7-cc7a-4356-980e-82100078545d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/0/5fc0f6d3-ae99-4ea8-817f-cf820872264d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/2/035d4063-762e-4bcf-80dd-2794327d0e1b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/3/48f282d7-b629-479e-8e55-ae0b9e0e027c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/9/9dd6c10d-cf1b-4553-95d5-de4cd738d860.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i7QLGBSv2i"
+    ],
+    "image_path": "images/02_달콤무드_다용도_길이조절_방충망_롱_청소솔,_그레이,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "방충망 청소 1년 미루다가 이거 쓰니까 금방 됐음. 손잡이 길어서 허리 굽히지 않아도 돼서 그게 제일 좋고. 한 번 싹 밀고 나니 다음엔 덜 미룰 것 같음 🧹",
+    "b": "창문 열 때마다 방충망 꼴이 거슬렸는데 한 번에 해결함. 길이 조절되는 게 위쪽까지 닿아서 생각보다 유용하더라. 청소 끝나고 괜히 속 시원한 느낌 생기는 거 공감함 🌿"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "maybeone0908",
+    "url": "https://www.threads.com/@maybeone0908/post/DgYhw0MEsMO",
+    "views": 134,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i63tAZsFyu",
+    "final_url": "https://www.coupang.com/vp/products/1478827813?itemId=2540565032&src=1139000&spec=10799999&addtag=400&ctag=1478827813&lptag=AF2089270&itime=20261203131607&pageType=PRODUCT&pageValue=1478827813&wPcid=17905526599079763164544&wRef=&wTime=20261203131607&redirect=landing&traceid=V0-101-734e689faf6834a4&mcid=11209635d74c435a99366f2aa74efeac&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1478827813",
+    "title": "마니커 닭터의자연 무항생제 인증 1등급 닭다리살 정육 (냉장), 500g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/474877770759198-4b515c61-a0e9-44f3-a4c6-783ffb4d8533.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/474877770759198-4b515c61-a0e9-44f3-a4c6-783ffb4d8533.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/86340532040857-1bdc70de-2e98-4fa4-8e23-d6d1e8db7ddb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/72435455785807-31894f28-34f3-4bcc-bdc2-0b0b194b904a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/72441283500531-8fc66c54-a1d2-4932-88ad-b02fc23dd38c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/474887985255024-ebd31efc-b0f0-4c91-b2f3-787f40a9aeaf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/155799088376540-3f6e9f19-d1f6-4549-818d-fc842490d754.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/530711927208903-2b4110d7-645b-4658-b731-5dc8cf12a29e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/80751971779721-c35c1f8b-cadb-4b34-80ed-285966ba2669.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i63tAZsFyu"
+    ],
+    "image_path": "images/03_마니커_닭터의자연_무항생제_인증_1등급_닭다리살_정육_(냉장),_500g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "닭다리살 볶음 해먹으려고 시켰는데 손질 되어 있어서 바로 쓸 수 있어서 편함. 색도 선명하고 냄새도 없어서 믿고 쓸 수 있겠다 싶었고. 무항생제 신경 쓰기 시작한 뒤로 이것만 사게 됨 🍗",
+    "b": "살이 두툼해서 조리했을 때 양이 꽤 넉넉하게 나오더라. 잡내 거의 없어서 양념 맛이 그대로 살아있는 느낌. 1등급 인증 보고 그냥 넘겼는데 먹어보니 확실히 다른 것 같음 🥩"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "livingit_note",
+    "url": "https://www.threads.com/@livingit_note/post/DgYgLoyEy6h",
+    "views": 133,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i6218isO0y",
+    "final_url": "https://www.coupang.com/vp/products/227477955?itemId=709209756&src=1139000&spec=10799999&addtag=400&ctag=227477955&lptag=AF1045995&itime=20261203131615&pageType=PRODUCT&pageValue=227477955&wPcid=17905526599079763164544&wRef=&wTime=20261203131615&redirect=landing&traceid=V0-101-c1fffb4e85773887&mcid=e90bc02759044d149b167d6b75799f18&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "227477955",
+    "title": "퀸센스 인덕션 센스 양수냄비",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/23fa/a764fe564ec42a5391091dea5a25357107df089e5dab1421fee78444f0e5.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/23fa/a764fe564ec42a5391091dea5a25357107df089e5dab1421fee78444f0e5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0510/2ea8154bd017396930f18289cc741852e2d180ab5e2d4970653c509923ae.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9179/7fc7f15310d7bf2b6b03380d6cf7a7524ba9092dae4e744c3ec79b6b3760.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f86c/63639a12ceb789e4f977ef2232bc02b6b0459c56210b00d2a19b626ed6c0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/dc3d/b0afbaf3ae65cab242272aee6503071aa7e8bf035616b069b430fe261d3a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/aa3e/74953cb800f1c50332ecf43564d2c42c271c48fe7bfbbe2ab394b8ad9e7f.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i6218isO0y"
+    ],
+    "image_path": "images/04_퀸센스_인덕션_센스_양수냄비.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "냄비 세트 바꾸니까 주방이 뭔가 새 집 같은 느낌 나더라. 유리 뚜껑이라 속 보이는 게 이렇게 편한 건 줄 몰랐고. 크기 다양해서 국이랑 소스 동시에 쓸 수 있어서 좋음 🍲",
+    "b": "인덕션 호환 냄비 찾다가 골랐는데 광택이 진짜 예쁨. 양쪽 손잡이라 무거워도 안정적으로 들 수 있어서 국 옮길 때 편하고. 바닥이 균일하게 익는 느낌이라 국물 맛이 좀 달라진 것 같음 ✨"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgCCSxCAf29",
+    "views": 122,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 1.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i8Vt4J6Fyu",
+    "final_url": "https://www.coupang.com/vp/products/7607154755?itemId=13898512841&vendorItemId=86973980450&src=1139000&spec=10799999&addtag=400&ctag=7607154755&lptag=AF3606769&itime=20261203131622&pageType=PRODUCT&pageValue=7607154755&wPcid=17905526599079763164544&wRef=&wTime=20261203131622&redirect=landing&traceid=V0-801-b111b14054bfb384&mcid=6cd5bbc9114846308bc9644326390f0c&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=048d27373a&subid=&campaigntype=&puid=&ctime=1796176255&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7607154755",
+    "title": "메디필 펩타이드9 볼륨 앤 텐션 톡스 크림 프로, 50g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/96b0/04fc2fd7153de92b64188db202466918e2e9e5dd65544e84a9c8df1f2634.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/96b0/04fc2fd7153de92b64188db202466918e2e9e5dd65544e84a9c8df1f2634.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i8Vt4J6Fyu"
+    ],
+    "image_path": "images/05_메디필_펩타이드9_볼륨_앤_텐션_톡스_크림_프로,_50g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "세럼 바르고 이거 덮어씌우는 게 요즘 루틴인데 발림새가 묵직하면서 끈적하지 않아서 좋음. 자고 일어났을 때 피부가 덜 당기는 느낌 있어서 계속 쓰게 되고. 심플한 디자인이라 화장대에 꺼내 뒀음 🌙",
+    "b": "건조한 계절에 크림을 더 무거운 걸로 바꿔봤는데 이게 맞았나봄. 텍스처가 되직해서 조금만 써도 충분하고. 쓴 다음 날 아침 거울 보는 게 좀 기대되더라 🫧"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "jemico16",
+    "url": "https://www.threads.com/@jemico16/post/DgYhb6Mkmem",
+    "views": 98,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i623inrsSi",
+    "final_url": "https://www.coupang.com/vp/products/8023900926?itemId=22423297869&src=1139000&spec=10799999&addtag=400&ctag=8023900926&lptag=AF9135856&itime=20261203131630&pageType=PRODUCT&pageValue=8023900926&wPcid=17905526599079763164544&wRef=&wTime=20261203131630&redirect=landing&traceid=V0-101-9cf17083c2bbeada&mcid=73710b894bb240eab431e72a84cc5ee4&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8023900926",
+    "title": "헤라 블랙 쿠션 파운데이션 듀오 본품 15g + 리필 15g 세트 - 쿠션/팩트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/coupang/promotion/freebie-merged/91176663125/main_merge_91176663125_1795502323030.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/coupang/promotion/freebie-merged/91176663125/main_merge_91176663125_1795502323030.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/332069677256824-a756260c-6e73-488a-927b-70d97a3d1161.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/316787881485897-181267d8-ca71-4e1f-a09c-80c6f358b930.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/316787917316963-23f16921-004e-4bb4-8594-f7ff0479dd38.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/288831806298640-d19a9ad7-7c98-4c05-ad3a-e3afe981d4a1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/314184591222509-5301f42c-2802-486f-85f1-194f5cfab285.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/314184575966007-57fd4006-3b06-4dbf-9171-e2ada5dabc63.jpg",
+     "https://image.coupangcdn.com/image/coupang/rlux/sdp/badge_19da917b062.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i623inrsSi"
+    ],
+    "image_path": "images/06_헤라_블랙_쿠션_파운데이션_듀오_본품_15g_+_리필_15g_세트_-_쿠.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "쿠션 하나 떨어지면 늘 아까워서 긁어 쓰던 사람인데 리필이 같이 오니까 너무 편함. 블랙 케이스가 묵직하고 고급스러워서 가방에서 꺼낼 때 기분이 달라지고. 발색은 써봤으면 알지 싶은 그 헤라 맞음 🖤",
+    "b": "메이크업 별로 안 하는 날도 이것만 탁탁 두드리면 된 느낌 남. 환한 톤이 과하지 않아서 자연스럽게 마무리돼서 좋고. 본품에 리필까지 오니까 한동안 걱정 없이 쓸 수 있겠다 싶었음 ✨"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "g.nuki2",
+    "url": "https://www.threads.com/@g.nuki2/post/DgXLB3wHwzJ",
+    "views": 89,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-30",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5535400&pageKey=8825995173&itemId=25718724508&vendorItemId=92964851481&traceid=V0-153-afe57a305d54adcd&clickBeacon=006bdc00-ec55-11f1-8efe-c2e33de22cfa~3&requestid=20261130092844763035605107&token=31850C%7CMIXED&pt=1&slot=4",
+    "final_url": "https://www.coupang.com/vp/products/8825995173?itemId=25718724508&vendorItemId=92964851481&src=1139000&spec=10799999&addtag=400&ctag=8825995173&lptag=AF5535400&itime=20261203131728&pageType=PRODUCT&pageValue=8825995173&wPcid=17905526599079763164544&wRef=&wTime=20261203131728&redirect=landing&traceid=V0-153-afe57a305d54adcd&mcid=cd65369e88424f80b1b5d01c8937b7fd&pt=1&campaignid=&clickBeacon=006bdc00-ec55-11f1-8efe-c2e33de22cfa~3&imgsize=&slot=4&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=31850C%7CMIXED&impressionid=&requestid=20261130092844763035605107&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8825995173",
+    "title": "스포홀릭 사각 밸런스보드",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/07/07/13/1/71e102be-fcd7-4dc2-8e3f-9245c45ef839.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/07/07/13/1/71e102be-fcd7-4dc2-8e3f-9245c45ef839.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/413801237736809-e83289de-7c8e-4fde-819d-df47f67f9428.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/413850863931736-008f73a4-cf86-4892-bcb1-4b4ea1374122.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/216955030079082-26f83e1f-d070-4828-b2c2-8a34ad22ece6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/db2ezgjg/0f3e67a0b4854e7484ab119ce1d15e2b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/07/07/13/0/84e1da23-fce4-4652-8111-c637aa4a40d7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/07/07/13/9/55da0755-7ef0-4201-be7d-900966dc90c6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/07/07/13/8/b550d146-5ed8-4ec3-b9bd-e0f9f930f7d4.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/re/AFFSDP?lptag=AF5535400&pageKey=8825995173&itemId=25718724508&vendorItemId=92964851481&traceid=V0-153-afe57a305d54adcd&clickBeacon=006bdc00-ec55-11f1-8efe-c2e33de22cfa~3&requestid=20261130092844763035605107&token=31850C%7CMIXED&pt=1&slot=4"
+    ],
+    "image_path": "images/07_스포홀릭_사각_밸런스보드.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "거실에 세워뒀더니 지나가다 자꾸 올라타게 됨ㅋㅋ 처음엔 10초도 버티기 힘들었는데 며칠 하니 조금씩 늘더라고. 나무 소재라 운동 기구 느낌 덜 나서 거실에 있어도 안 거슬림 🪵",
+    "b": "헬스장 대신 집에서 뭔가 하려고 샀는데 중심 잡는 게 보통 일이 아님. TV 보면서 올라타 있으면 시간이 금방 가는 게 신기하고. 균형 잡는 재미 때문에 꾸준히 하게 되는 것 같음 🏄"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "lazy_room77",
+    "url": "https://www.threads.com/@lazy_room77/post/DgbFukrE5gw",
+    "views": 65,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 1.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i8GlL4wmKO",
+    "final_url": "https://www.coupang.com/vp/products/9774131617?itemId=29258483394&vendorItemId=73731783973&src=1139000&spec=10799999&addtag=400&ctag=9774131617&lptag=AF7450929&itime=20261203131736&pageType=PRODUCT&pageValue=9774131617&wPcid=17905526599079763164544&wRef=&wTime=20261203131736&redirect=landing&traceid=V0-181-682e75c097fcd88b&mcid=b046037bf3cf466d9bc48cd6de0992e5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9774131617",
+    "title": "테팔 매트 프라이팬 세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/941245883729726-3ee81dfd-48fc-4563-8c06-04acfcfdf03d.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/941245883729726-3ee81dfd-48fc-4563-8c06-04acfcfdf03d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2021/02/01/12/3/ca9357ba-ec7f-4403-b2e6-9838a2350669.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1708894665659055-84b351cb-c729-402e-b2f4-1cf1e6f14eb4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1708894665664219-de432441-6381-4857-a8e4-80ed6930581c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1707489675295379-1f58ba55-3264-49a2-9644-b1f189d18030.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/8485469377895371-bbe968f0-aae0-4167-95e6-eee82ba00d3d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7874506480290867-22f37cad-dc2b-4b2c-91cb-aebf6a8c3b30.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1408878884703790-b64db4e9-e8db-4a2b-b9a3-ce813f3ce35a.png"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=13z66VPkFPE"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/i8GlL4wmKO"
+    ],
+    "image_path": "images/08_테팔_매트_프라이팬_세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "오래된 프라이팬 버리고 세트로 바꾸니까 주방이 뭔가 새 집 같은 느낌 남. 웍이랑 같이 오니까 볶음이고 계란이고 쓰임새가 딱 맞고. 달궈지면 색 변하는 빨간 점이 처음엔 신기해서 맨날 쳐다봤음 🍳",
+    "b": "계란 프라이가 안 눌어붙는 게 이런 느낌이구나 싶었음. 코팅 덕에 기름 조금만 써도 돼서 요리가 가볍게 느껴지고. 웍으로 볶음밥 하니까 불 조절이 훨씬 편하더라 🔥"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "flirting_wy",
+    "url": "https://www.threads.com/@flirting_wy/post/DgW5CVgH8ZZ",
+    "views": 58,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-11-30",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i5WNFqXt3k",
+    "final_url": "https://www.coupang.com/vp/products/9184068664?itemId=27088571769&src=1139000&spec=10799999&addtag=400&ctag=9184068664&lptag=AF7127487&itime=20261203131744&pageType=PRODUCT&pageValue=9184068664&wPcid=17905526599079763164544&wRef=&wTime=20261203131744&redirect=landing&traceid=V0-101-93145b80e8b34b51&mcid=82ae9be03b7d4a2b87a23ac66199b83e&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9184068664",
+    "title": "누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/12/18/8/39fc1380-311d-492f-82e4-d32f5f15af6c.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/11/12/18/8/39fc1380-311d-492f-82e4-d32f5f15af6c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/y3a2nxdn/020ec783e62f4559b72116319cd07eac.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/zgac8nhw/dbfc9f08e9fb4acb801efaf5ca393ce9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/teevbdab/38e8db0f89d84981b3be081445438ef3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/ezofr5sn/3aaf208f7c4c4f7faca97d05ed26a591.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/58966589256820-f169ada6-7f5d-461f-a78a-9de27623d0e8.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/11/12/18/4/825b852c-be63-403b-8027-c0ae6f85a581.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=bdzQCgzb9mY"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/i5WNFqXt3k"
+    ],
+    "image_path": "images/09_누아트_충전식_양면발열_휴대용_커플_캠핑_듀얼_마그네틱_C타입_양손_손난.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "출근길 너무 추워서 결국 질렀는데 양면이 다 따뜻해지는 게 진짜임. 충전식이라 보조배터리로도 써서 가방이 조금 가벼워진 느낌이고. 화이트베이지 색이 예뻐서 꺼내 들기 싫지 않음 🤍",
+    "b": "카페에서 쥐고 있었더니 옆 사람이 뭐냐고 물어봄ㅋㅋ 생각보다 오래 따뜻하고 가벼워서 주머니에 넣기 좋더라. 커플로 하나씩 들기 딱 좋은 사이즈라는 것도 나중에 알았음 🧡"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "wowit_shop",
+    "url": "https://www.threads.com/@wowit_shop/post/DgYc375EmND",
+    "views": 43,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iOtYp8uc4O",
+    "final_url": "https://www.coupang.com/vp/products/8207856682?src=1139000&spec=10799999&addtag=400&ctag=8207856682&lptag=AF8203676&itime=20261203131751&pageType=PRODUCT&pageValue=8207856682&wPcid=17905526599079763164544&wRef=&wTime=20261203131751&redirect=landing&traceid=V0-181-0cdf8a0b818f8f7b&mcid=022c4c6ec9074f429df50c086db6d591&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8207856682",
+    "title": "도브 센서티브 모이스처라이징 크림 뷰티 바, 106g, 12개입",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/137d/1a8d85bbcfa1a00408098ab05351d3eb2b7bce6beca193a5d006e6183a8b.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/137d/1a8d85bbcfa1a00408098ab05351d3eb2b7bce6beca193a5d006e6183a8b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7cef/317b99e8e338e464f8c463fdebf144f26bf7d9ae16a53d09e8aa1e08b9af.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c97d/03199916bd002c70865aa3d340645f588f29c387155844d9a34d35f46fc0.jpg",
+     "https://image.coupangcdn.com/image/vendor_inventory/0000/banner/MNI_Jikgu_DDP/W26_DDP_PC.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iOtYp8uc4O"
+    ],
+    "image_path": "images/10_도브_센서티브_모이스처라이징_크림_뷰티_바,_106g,_12개입.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "향 없는 비누 찾다가 이걸로 갈아탔는데 세안하고 나서 덜 당기는 느낌 있음. 12개 세트라 한동안 걱정 없이 쓸 수 있어서 마음이 편하고. 화장실 선반에 가득 쌓아두는 거 괜히 뿌듯하더라 🕊️",
+    "b": "피부가 예민해서 성분 보고 고르는 편인데 향 없고 저자극이라는 게 맘에 들었음. 일반 비누보다 거품이 부드럽게 나는 느낌이라 세안할 때 덜 자극적인 것 같고. 아이 목욕에도 쓰고 있는데 거부감 없어서 계속 쓰게 됨 🫧"
+   }
+  }
+ ]
+}
