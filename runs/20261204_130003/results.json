@@ -1,0 +1,443 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-04T13:00:03",
+  "stopped": false,
+  "finished_at": "2026-12-04T13:20:13"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "ppoyou777",
+    "url": "https://www.threads.com/@ppoyou777/post/DgbGJHIj7AR",
+    "views": 21000,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i8IJb4dJ7I",
+    "final_url": "https://www.coupang.com/vp/products/201063136?itemId=585622120&src=1139000&spec=10799999&addtag=400&ctag=201063136&lptag=AF5029102&itime=20261204131559&pageType=PRODUCT&pageValue=201063136&wPcid=17905526599079763164544&wRef=&wTime=20261204131559&redirect=landing&traceid=V0-101-527543fe3556c5d5&mcid=59a7f3249c394d39b936ced7a0bca2f9&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "201063136",
+    "title": "네니아 순살 등심 돈까스 우리밀 20p (냉동)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/33413711923050-0234dae7-46aa-4ed1-9c5a-6a3a1fbdd41b.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/33413711923050-0234dae7-46aa-4ed1-9c5a-6a3a1fbdd41b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/405475840127452-972ef44b-c083-4595-a451-bca775dc8194.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/33421567773448-d96d08ab-23b6-41e5-8f4b-04d9ec7aca1a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/405481284865924-7aa2ddc3-8607-40f3-b596-fda9a6925d21.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/29850517885397-b39a2924-e7cb-4640-ab3e-3773fc840a5a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/98340971273406-6ac2631e-3e85-4de5-9f16-91904257d25a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i8IJb4dJ7I"
+    ],
+    "image_path": "images/01_네니아_순살_등심_돈까스_우리밀_20p_(냉동).jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "냉동 돈까스인데 단면이 꽉 찬 순살이라 한 입 베어 물었을 때 진짜 놀랐음. 20개들이라 넉넉하게 쟁여두고 먹고 있는데 애들이 엄청 좋아함 🍋",
+    "b": "바쁜 날 에어프라이어에 넣었더니 겉은 바삭 속은 촉촉하게 나와서 허탈했음ㅋㅋ 우리밀이라는 것도 왠지 모르게 더 안심되더라 🍽️"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "1oio021_2",
+    "url": "https://www.threads.com/@1oio021_2/post/Dgdm911k3Tp",
+    "views": 4100,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-03",
+    "age_days": 1.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jamdD6UWPc",
+    "final_url": "https://www.coupang.com/vp/products/7992853017?itemId=24378702408&src=1139000&spec=10799999&addtag=400&ctag=7992853017&lptag=AF7424867&itime=20261204131608&pageType=PRODUCT&pageValue=7992853017&wPcid=17905526599079763164544&wRef=&wTime=20261204131608&redirect=landing&traceid=V0-101-d7dfe6cd34d00ac9&mcid=c988a0a0066b4938bea0768f7fcc9a28&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7992853017",
+    "title": "닥터지 바쿠치올 포어젯 세럼, 30ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/209073944103052-ccca97d9-a9c0-4242-9d8e-d30f0afdc2cf.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/209073944103052-ccca97d9-a9c0-4242-9d8e-d30f0afdc2cf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/10/31/9/5/b550df3b-014b-4fdb-938c-2ee93ab92afb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/10/31/9/3/34a9c720-9404-48a9-8789-ae0be57e866a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/78219505290360-98439000-6631-429d-a8d8-ad724457e9bb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/10/31/9/9/e9b153b5-22fb-44b2-8c40-97139565ea3d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/10/31/9/7/14da3992-db87-4b7b-a15a-9918793b4a80.jpg",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_157a53e8-6f71-49e8-abfb-b884230fad81.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jamdD6UWPc"
+    ],
+    "image_path": "images/02_닥터지_바쿠치올_포어젯_세럼,_30ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "레티놀 자극이 걱정돼서 바쿠치올 쪽으로 넘어왔는데 이게 생각보다 나쁘지 않음. 세럼 바르고 나서 피부가 좀 차분해지는 느낌이라 아침에 꼭 쓰게 됨 💜",
+    "b": "용기가 너무 예뻐서 화장대에 올려두는 것만으로 기분이 좋음. 펌프 타입이라 쓸 때마다 양 조절이 편하고 질감도 가볍게 발려서 마음에 들어 🌿"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "bringshome",
+    "url": "https://www.threads.com/@bringshome/post/DgbjPkTHb0G",
+    "views": 737,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i2HylVnrLE",
+    "final_url": "https://www.coupang.com/vp/products/8169364657?src=1139000&spec=10799999&addtag=400&ctag=8169364657&lptag=AF8971644&itime=20261204131616&pageType=PRODUCT&pageValue=8169364657&wPcid=17905526599079763164544&wRef=&wTime=20261204131616&redirect=landing&traceid=V0-183-b38853532e31b476&mcid=cd1c5cb4ee1e4dcc81c3313d1664b7ec&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=bringshome&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8169364657",
+    "title": "선인 판젤라틴 100g / 3개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2338/df5eb0402e2b3476f653003f270bede4fc6c03a6fe6c9946a6eb0d805aaf.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2338/df5eb0402e2b3476f653003f270bede4fc6c03a6fe6c9946a6eb0d805aaf.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i2HylVnrLE"
+    ],
+    "image_path": "images/03_선인_판젤라틴_100g_3개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "집에서 판나코타 만들어보려고 처음 판젤라틴 써봤는데 가루보다 훨씬 편하더라. 100g짜리 세 개 세트라 한동안 걱정 없이 쓸 수 있어서 좋음 🍮",
+    "b": "마트에서 잘 안 팔길래 온라인으로 샀는데 생각보다 쓰기 쉬워서 반함. 묵이나 젤리 만들 때 양 조절이 더 직관적인 것 같아서 계속 쓰게 됨 ✨"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "f100242026",
+    "url": "https://www.threads.com/@f100242026/post/DgbE2LEEpV9",
+    "views": 666,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i7QLGBSv2i",
+    "final_url": "https://www.coupang.com/vp/products/9018924687?itemId=26442104551&src=1139000&spec=10799999&addtag=400&ctag=9018924687&lptag=AF2447950&itime=20261204131625&pageType=PRODUCT&pageValue=9018924687&wPcid=17905526599079763164544&wRef=&wTime=20261204131625&redirect=landing&traceid=V0-181-03a213de6ae80f69&mcid=2690bcb47168484a8c04cafc3b55d130&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=f100242026&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9018924687",
+    "title": "달콤무드 다용도 길이조절 방충망 롱 청소솔, 그레이, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/08/26/13/1/e1ba48f7-cc7a-4356-980e-82100078545d.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/1/e1ba48f7-cc7a-4356-980e-82100078545d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/0/5fc0f6d3-ae99-4ea8-817f-cf820872264d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/2/035d4063-762e-4bcf-80dd-2794327d0e1b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/3/48f282d7-b629-479e-8e55-ae0b9e0e027c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/26/13/9/9dd6c10d-cf1b-4553-95d5-de4cd738d860.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i7QLGBSv2i"
+    ],
+    "image_path": "images/04_달콤무드_다용도_길이조절_방충망_롱_청소솔,_그레이,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "방충망 청소를 한 번도 제대로 못 했었는데 이거 사고 나서 드디어 해봄. 긴 손잡이 덕에 허리 안 굽히고 편하게 닦을 수 있어서 진짜 사길 잘함 🧹",
+    "b": "창틀 사이 먼지가 얼마나 쌓였는지 보고 충격받았는데 이걸로 쓱 밀었더니 생각보다 잘 닦이더라. 길이 조절 돼서 높은 창문도 별 무리 없이 가능함 🪟"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "hing.nyang",
+    "url": "https://www.threads.com/@hing.nyang/post/DgZ4A6XE8uI",
+    "views": 259,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i7VGzBcgO4",
+    "final_url": "https://www.coupang.com/vp/products/8322940215?itemId=24451593474&src=1139000&spec=10799999&addtag=400&ctag=8322940215&lptag=AF0915243&itime=20261204131632&pageType=PRODUCT&pageValue=8322940215&wPcid=17905526599079763164544&wRef=&wTime=20261204131632&redirect=landing&traceid=V0-101-9b7f9a79a0956c57&mcid=2a0124e96cb54f16a05967ec649c66d3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8322940215",
+    "title": "어퓨 과즙팡 글로시 젤리 하이라이터 3.8g, 문라이트, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6a09/c3871bc209d00312d217accf199d7a565e2947d516cabbd6caf31692df45.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6a09/c3871bc209d00312d217accf199d7a565e2947d516cabbd6caf31692df45.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/203464833852153-4f4304b7-e78e-4aa7-85da-9f8d0936afb3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/11/13/15/2/bf407d89-7949-47bc-a45c-425a29e3f906.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/203367914658740-7aaff66f-8285-4eac-b48f-4a36733648aa.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/3267184848348-afe6f8be-dd92-4438-aba8-052da2bec805.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/3281418242099-9a19eaad-c1f8-4606-af9b-915b72cd417b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/11/13/15/3/08f728ab-03c3-4f49-8112-7ef58135e5aa.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/203403272185243-b279b1e8-663b-485b-90f1-e290eee2b004.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i7VGzBcgO4"
+    ],
+    "image_path": "images/05_어퓨_과즙팡_글로시_젤리_하이라이터_3.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "생얼에 이거 조금만 올려도 뭔가 달라 보이는 것 같아서 출근 전에 습관처럼 쓰게 됨. 젤리처럼 말랑한 텍스처가 너무 귀여워서 꺼낼 때마다 기분 좋음 ✨",
+    "b": "파우더 하이라이터 쓰다가 넘어왔는데 발림이 훨씬 자연스럽고 들뜨지 않아서 좋음. 용기 작고 가벼워서 파우치에 넣고 다니기 딱이고 쓸수록 정 가는 중 🫧"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "yeri.home1106",
+    "url": "https://www.threads.com/@yeri.home1106/post/DgZ7q4XGQx7",
+    "views": 190,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i7YakpKtzw",
+    "final_url": "https://www.coupang.com/vp/products/9535505750?itemId=28440030572&src=1139000&spec=10799999&addtag=400&ctag=9535505750&lptag=AF4741839&itime=20261204131641&pageType=PRODUCT&pageValue=9535505750&wPcid=17905526599079763164544&wRef=&wTime=20261204131641&redirect=landing&traceid=V0-181-cd0309bd9c1dc7da&mcid=26ef49723e5744bc94589accf48f31d7&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9535505750",
+    "title": "Uwant 습식 청소기 Y200 15000Pa흡입력 /4가지클리닝방식/셀프클리닝/소음저감설계/올인원물탱크",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/stage/manual/ab7eb0f6a1289b152392aebd61607b0fab294734e29dbef438b887fd6b26_1782366719035.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/stage/manual/ab7eb0f6a1289b152392aebd61607b0fab294734e29dbef438b887fd6b26_1782366719035.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i7YakpKtzw"
+    ],
+    "image_path": "images/06_Uwant_습식_청소기_Y200_15000Pa흡입력_4가지클리닝방식_셀프.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "애 먹이고 나서 바닥이 항상 난리였는데 이거로 한 번 밀면 물기까지 같이 처리되니까 진짜 편함. 셀프클리닝 되는 게 의외로 제일 마음에 드는 기능임 🫧",
+    "b": "습식이라 처음엔 관리가 귀찮을 줄 알았는데 물통 분리해서 비우면 끝이라 오히려 단순함. 쓰면서 청소 텀이 짧아진 거 보면 확실히 손이 가는 물건임 🧹"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "rin.rin2125",
+    "url": "https://www.threads.com/@rin.rin2125/post/DgbTMnknQtb",
+    "views": 163,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i8iGHuODts",
+    "final_url": "https://www.coupang.com/vp/products/6468243213?itemId=14107811138&src=1139000&spec=10799999&addtag=400&ctag=6468243213&lptag=AF6697137&itime=20261204131648&pageType=PRODUCT&pageValue=6468243213&wPcid=17905526599079763164544&wRef=&wTime=20261204131648&redirect=landing&traceid=V0-101-07d26d5aaf0d474e&mcid=9ab8a92a95f0446a811e90eaac193ebf&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6468243213",
+    "title": "[킨더랜드] 유아 다회용 빨대세트(빨대5개입+빨대솔1개)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5a7a/eb7a004fd3ae7b9b7479b21bbbd8863269a0519763e6f2bb9dde41503ccc.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5a7a/eb7a004fd3ae7b9b7479b21bbbd8863269a0519763e6f2bb9dde41503ccc.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ad38/3f46c87a1026563910e3843e29026f569f59f88a1f0fec24731f34e61b33.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/056b/3b285efb97f65930d605162fc1434e2a62cc8ffaf8c16949ba1e5d8d07fd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/36ba/aad09260ce8c2c646289476a6ecbe4ee8455ea7d44b600b57a12cf410e4e.jpg",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_84299766-d43f-4cf6-a711-33a55d0dec61.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i8iGHuODts"
+    ],
+    "image_path": "images/07_[킨더랜드]_유아_다회용_빨대세트(빨대5개입+빨대솔1개).jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "일회용 빨대 계속 사는 게 좀 그래서 이걸로 바꿨는데 애가 오히려 더 잘 쓰더라. 솔이 같이 들어있어서 세척도 어렵지 않고 쓰면서 마음이 편함 🌱",
+    "b": "구부러지는 각도가 애들 입에 맞게 돼 있어서 혼자서도 잘 마시는 모습 보니까 뿌듯함. BPA 프리 확인하고 사서 그냥 맘 놓고 쓰고 있는 중 🍼"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "tripspoon",
+    "url": "https://www.threads.com/@tripspoon/post/DgbwXhJj5Bg",
+    "views": 147,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iCH5276zxQ",
+    "final_url": "https://www.coupang.com/vp/products/9036678837?itemId=26510614829&src=1139000&spec=10799999&addtag=400&ctag=9036678837&lptag=AF2066138&itime=20261204131656&pageType=PRODUCT&pageValue=9036678837&wPcid=17905526599079763164544&wRef=&wTime=20261204131656&redirect=landing&traceid=V0-101-fb4b7fd692a3a8b5&mcid=5daed16df83e4431a41364aa50f4b42b&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9036678837",
+    "title": "조지루시 가열식 가습기 4L",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/09/03/11/0/463e4579-f193-4f5a-863f-5a308d1d2c9d.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/09/03/11/0/463e4579-f193-4f5a-863f-5a308d1d2c9d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/gjruhsmp/fa2969c5ad2a4e71b37f8845f436c47c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/6vpdpgxh/b9eceb62c9174832986869eb5406e9bd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/ocghvdax/b3041c6f5f02497d88031889ebe91e54.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/amzopxcl/15ef7ca3ddaf4b47944c3750069b314a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70701134690680-be0c1650-9d25-467c-9fda-7011eef7f3ec.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/356787822856553-8771316b-101c-471f-9d33-6466a9033894.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70701150516980-377150b2-4321-4249-a5da-12253e0e16ff.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iCH5276zxQ"
+    ],
+    "image_path": "images/08_조지루시_가열식_가습기_4L.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "가열식이라 처음엔 뜨겁지 않을까 걱정했는데 그런 거 없고 방이 금방 촉촉해지더라. 겨울 되고 나서 아침에 목 안 마른 게 이거 쓰기 전이랑 달리 느껴짐 💧",
+    "b": "조지루시 거라 믿고 샀는데 작동 소리가 생각보다 조용해서 취침 중에도 거슬리지 않음. 버튼이 직관적이고 타이머 설정도 간단해서 매일 편하게 쓰고 있음 ☁️"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "hwan_gun3442",
+    "url": "https://www.threads.com/@hwan_gun3442/post/DgZLQtlAdJx",
+    "views": 132,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-01",
+    "age_days": 3.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i7tWqDIFrM",
+    "final_url": "https://www.coupang.com/vp/products/8696552090?itemId=27228111929&vendorItemId=94409537803&src=1191000&spec=10999999&addtag=400&ctag=8696552090&lptag=CFM50297210&itime=20261204131703&pageType=PRODUCT&pageValue=8696552090&wPcid=17905526599079763164544&wRef=&wTime=20261204131703&redirect=landing&abTestInfo=&mcid=920e733863c941a1b8059a69ffb76b3c&sharesource=sharebutton&style=&isshortened=Y",
+    "product_id": "8696552090",
+    "title": "씨알로 네이처 그래놀라, 1개, 1kg",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d03e/f0027733671ed98f415c728c21df8c974c4c22c78f5bfaa268316307bdc1.JPG",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d03e/f0027733671ed98f415c728c21df8c974c4c22c78f5bfaa268316307bdc1.JPG"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i7tWqDIFrM"
+    ],
+    "image_path": "images/09_씨알로_네이처_그래놀라,_1개,_1kg.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아침마다 뭐 먹을지 고민이었는데 요즘 이거에 우유 부어 먹는 걸로 고정됨. 코코넛이랑 씨앗류가 같이 들어있어서 씹는 맛이 있고 질리지가 않음 🥣",
+    "b": "1kg이라 혼자 먹기엔 많지 않나 했는데 한 번 뜯으면 꽤 빠르게 없어짐ㅋㅋ 요거트에 올려 먹으니까 카페 느낌 나서 괜히 기분 좋은 아침이 됨 🌿"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i8Vt4J6Fyu",
+    "final_url": "https://www.coupang.com/vp/products/7607154755?itemId=13898512841&vendorItemId=86973980450&src=1139000&spec=10799999&addtag=400&ctag=7607154755&lptag=AF3606769&itime=20261204131710&pageType=PRODUCT&pageValue=7607154755&wPcid=17905526599079763164544&wRef=&wTime=20261204131710&redirect=landing&traceid=V0-801-b111b14054bfb384&mcid=cfa12f35231f43508441b91b2644bb03&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=048d27373a&subid=&campaigntype=&puid=&ctime=1796176255&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7607154755",
+    "title": "메디필 펩타이드9 볼륨 앤 텐션 톡스 크림 프로, 50g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/96b0/04fc2fd7153de92b64188db202466918e2e9e5dd65544e84a9c8df1f2634.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/96b0/04fc2fd7153de92b64188db202466918e2e9e5dd65544e84a9c8df1f2634.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i8Vt4J6Fyu"
+    ],
+    "image_path": "images/10_메디필_펩타이드9_볼륨_앤_텐션_톡스_크림_프로,_50g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "크림치고 묵직한 텍스처인데 바르고 나면 촉촉한 느낌이 오래 가서 계속 손이 가게 됨. 겨울 들어서부터 세안 후에 꼭 바르는 순서에 자연스럽게 끼게 됨 🫙",
+    "b": "묵직한 항아리 용기인데 뚜껑 열 때마다 왠지 고급진 기분임ㅋㅋ 양도 넉넉하게 들어있어서 아침저녁으로 꾸준히 쓰게 되는 크림임 ❤️"
+   }
+  }
+ ]
+}
