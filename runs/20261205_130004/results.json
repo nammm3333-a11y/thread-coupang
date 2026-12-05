@@ -1,0 +1,471 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-05T13:00:04",
+  "stopped": false,
+  "finished_at": "2026-12-05T13:20:45"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "jongwon3128",
+    "url": "https://www.threads.com/@jongwon3128/post/Dgd37Nsj98w",
+    "views": 430,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-03",
+    "age_days": 2.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/javHcPlcnA",
+    "final_url": "https://www.coupang.com/vp/products/9095169165?itemId=26731583657&src=1139000&spec=10799999&addtag=400&ctag=9095169165&lptag=AF8034289&itime=20261205131526&pageType=PRODUCT&pageValue=9095169165&wPcid=17905526599079763164544&wRef=&wTime=20261205131526&redirect=landing&traceid=V0-101-b27aa1c85083baa1&mcid=3960b8afe9b94870919a0a94b40b8b6e&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9095169165",
+    "title": "로트링 600 샤프 다크스톤 RO2204409, 1개, 0.5mm",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/09/28/15/1/fc009c43-ca95-4bd4-853a-1820415e0486.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/09/28/15/1/fc009c43-ca95-4bd4-853a-1820415e0486.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70019410586860-68f9f2c6-a567-4cfe-a4f8-ff267bef7f96.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/e15acuqj/b3b3c387de5b4fe59d93f0344ae2b060.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/lo8amw9z/db85abe19366427db0b7562535e585fc.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/icjmkyf8/3ecd14961f0d4c929d6837642c254178.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/09/28/15/1/fd6e4c3c-95b0-413d-a0a2-901b540666c8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2400626554396400-3720263c-5dd3-4056-98c5-81b300e5f98f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70014679877916-cd4da380-7124-4077-b7f2-f8cdd1aef923.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/javHcPlcnA"
+    ],
+    "image_path": "images/01_로트링_600_샤프_다크스톤_RO2204409,_1개,_0.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "필기할 때마다 묵직한 느낌이 손에 딱 맞아서 자꾸 집게 돼. 이거 쓰고 나서 다른 샤프는 너무 가볍게 느껴짐. 공부 싫어도 이 샤프 꺼내면 왠지 앉게 됨 ✏️",
+    "b": "원래 싸구려 샤프만 쓰다가 질러버렸는데 진짜 다름. 그립 질감이 미끄럽지 않아서 오래 써도 편하고, 책상에 올려두면 왜 이렇게 간지나냐. 이거 한 번 써보면 못 돌아감 🖊️"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "hing.nyang",
+    "url": "https://www.threads.com/@hing.nyang/post/Dgdra1MkzmR",
+    "views": 284,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-03",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/janURkA9tc",
+    "final_url": "https://www.coupang.com/vp/products/4343134537?itemId=5027953960&src=1139000&spec=10799999&addtag=400&ctag=4343134537&lptag=AF0915243&itime=20261205131535&pageType=PRODUCT&pageValue=4343134537&wPcid=17905526599079763164544&wRef=&wTime=20261205131535&redirect=landing&traceid=V0-101-4ac1e5f48a7122a6&mcid=c64e4ff96ee34b0d906ea29ee7386d8a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "4343134537",
+    "title": "아리얼 스트레스 릴리빙 퓨어풀 클렌징 티슈, 80매입, 4개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/70100312801291-8bb76f8a-c541-4b61-a644-99f99bc6f78e.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70100312801291-8bb76f8a-c541-4b61-a644-99f99bc6f78e.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/product/image/vendoritem/2018/11/15/3026283558/1fea2c4d-43dd-4b9b-bd36-f0e363aedea8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1902888240738422-8fe0119d-d641-43ca-9bcc-64e4463c5d23.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1902889326953230-bedda61a-3050-4f13-a2c4-2009e76819fd.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2055092628991921-7ae92046-ee34-475c-baee-84c8091841c1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2055004203099093-ce45a0cf-790c-45b0-8cf0-75514d84f785.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/472542561110352-0473432a-82ca-4e01-bb53-35c14b2688b6.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/472541523613019-277c723a-55df-453c-a1b4-5478a16e6b4b.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/janURkA9tc"
+    ],
+    "image_path": "images/02_아리얼_스트레스_릴리빙_퓨어풀_클렌징_티슈,_80매입,_4개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "늦게 들어온 날 세안 귀찮을 때 이거 한 장으로 해결하고 있음. 4개 묶음이라 한동안 안 사도 돼서 그것도 편함. 티슈 한 장인데 꽤 넓적해서 쓰기 좋음 👍",
+    "b": "외출 중에 화장 번질 때 가방에서 꺼내 쓰는데 진짜 간편해. 뭔가 상큼한 향도 살짝 나서 기분 전환도 됨. 이제 이거 없이 외출하면 좀 불안할 것 같음 😌"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "dodone_story",
+    "url": "https://www.threads.com/@dodone_story/post/DgcGLEQE2NH",
+    "views": 241,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i9aDYtDks0",
+    "final_url": "https://www.coupang.com/vp/products/9770739291?itemId=29245751752&src=1139000&spec=10799999&addtag=400&ctag=9770739291&lptag=AF2885313&itime=20261205131542&pageType=PRODUCT&pageValue=9770739291&wPcid=17905526599079763164544&wRef=&wTime=20261205131542&redirect=landing&traceid=V0-101-f0d0c12a225b5c63&mcid=cad2858125414ce5aeb4026674df4ee0&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9770739291",
+    "title": "2D만화 세라믹 컵받침 세트 개성 이차원 머그컵 가정 사무실 커피 커플컵 (독특한 만화 디자인으로 분위기 연출), 1개, B흰색",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/4da0/8a53b1f62e4cdd19db4fee69e41ed630c15adb1e810aaa6c5e0ef3899544.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4da0/8a53b1f62e4cdd19db4fee69e41ed630c15adb1e810aaa6c5e0ef3899544.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c5d2/232a3a253ef5da834ce1803f0c05ab960caaa2c0d19c3ba1c66688ffa689.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/baf6/226821496c15a48d010adfedd87ab9cb86dd167410ba0c7d241113ae39d5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/62d5/720a96c3d0e065f633df4103556a23005fda9d327b6b1ee9b55c608e8a4b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7e7f/bb7bb29409a642d0e229c6a218f91cb58b5a7821e026f854c6e2ec60d971.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/fe2d/9742aeb48edb62f12acba75e1fa20c409fff35067c59bf939998d754b8a2.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i9aDYtDks0"
+    ],
+    "image_path": "images/03_2D만화_세라믹_컵받침_세트_개성_이차원_머그컵_가정_사무실_커피_커플컵.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "이거 처음 받았을 때 진짜 만화에서 튀어나온 줄 알았음. 까만 아웃라인이 너무 귀엽고 실제로 커피 마시면서도 계속 보게 됨. 책상 위에 올려두기만 해도 분위기가 달라짐 ☕",
+    "b": "만화 느낌 나는 컵 갖고 싶었는데 이게 딱이었음. 세라믹이라 무게감도 있고 든든해서 쓸수록 좋아짐. 손님한테 커피 줬더니 컵이 뭐냐고 바로 물어봄 🖤"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "byeolha.ai",
+    "url": "https://www.threads.com/@byeolha.ai/post/Dgck_ynGKEu",
+    "views": 172,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i9fSa22KQu",
+    "final_url": "https://www.coupang.com/vp/products/96760?itemId=13431263377&src=1139000&spec=10799999&addtag=400&ctag=96760&lptag=AF1871211&itime=20261205131549&pageType=PRODUCT&pageValue=96760&wPcid=17905526599079763164544&wRef=&wTime=20261205131549&redirect=landing&traceid=V0-101-917d915b9d5cda91&mcid=e9401d20c60c4766afe21207076dc10e&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "96760",
+    "title": "담터 꿀유자차",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/786684447002299-c0459087-7bdf-4a49-8172-9bf6ec51e847.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/786684447002299-c0459087-7bdf-4a49-8172-9bf6ec51e847.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/109319720234905-69aaa1cf-7a2f-4570-aed0-0fa1b7f40dff.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6561828984307-d77a4f21-47a9-4fa3-8fbb-fd3568054df4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6569490852161-05ba0016-f08e-4543-af26-45373b026f2e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/31875290822914-0a8c5133-1e01-45a7-8e41-a89c25a6fc8c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/9628197975501-5354ee37-db5c-42fc-b8cf-e252998342ab.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i9fSa22KQu"
+    ],
+    "image_path": "images/04_담터_꿀유자차.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "날 추워지면 항상 꺼내는 게 이거임. 뜨거운 물에 한 숟갈 떠서 마시면 목이 좀 풀리는 느낌. 큰 병이라 오래 두고 먹을 수 있어서 더 좋음 🍋",
+    "b": "유자 향이 진해서 마실 때마다 기분이 좀 풀리는 것 같음. 단맛이 너무 세지 않아서 아침에도 부담 없이 마심. 냉장고에 두면 없어지는 속도가 진짜 빠름 🍯"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "johnna_guksan",
+    "url": "https://www.threads.com/@johnna_guksan/post/DgeOOhvDY98",
+    "views": 153,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-03",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iEH9nIhihM",
+    "final_url": "https://www.coupang.com/vp/products/9562405149?src=1139000&spec=10799999&addtag=400&ctag=9562405149&lptag=AF4001986&itime=20261205131556&pageType=PRODUCT&pageValue=9562405149&wPcid=17905526599079763164544&wRef=&wTime=20261205131556&redirect=landing&traceid=V0-181-46c20cbf0bf7d10b&mcid=0b4ae7edee7e4b1b8904fb3bde0379f4&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9562405149",
+    "title": "건강곡간 강진 귀리로 만든 국산 오트밀, 600g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/78392284531088-f7296aef-6fed-49f5-b4f5-b37f8a15a9ad.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/78392284531088-f7296aef-6fed-49f5-b4f5-b37f8a15a9ad.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/05/22/11/3/df037222-74a3-4384-9674-ae3772e049b4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/05/22/11/6/380f6209-4504-4b84-a5e1-3711e94e3584.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/05/22/11/9/3c1e5956-8929-462b-9e38-04b9699de178.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/05/22/11/6/076417f6-69f8-415a-8978-c55d669aa4c9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/05/22/11/3/587846c1-e011-49ce-9b77-bb16d95e4b0e.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iEH9nIhihM"
+    ],
+    "image_path": "images/05_건강곡간_강진_귀리로_만든_국산_오트밀,_600g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아침에 뭘 먹어야 할지 몰라서 이거 시작했는데 생각보다 질리지 않음. 국산 귀리라 그런지 냄새도 없고 먹기 편해. 우유랑 같이 먹으면 그냥 그게 아침이 돼버림 🌾",
+    "b": "간편한 아침거리 찾다가 이게 정착된 케이스. 통이 커서 한 번 사놓으면 오래 가고 질감도 너무 퍽퍽하지 않음. 귀찮은 날 아침엔 진짜 얘가 구원투수임 🥣"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "tripspoon",
+    "url": "https://www.threads.com/@tripspoon/post/DgbwXhJj5Bg",
+    "views": 149,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 3.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iCH5276zxQ",
+    "final_url": "https://www.coupang.com/vp/products/9036678837?itemId=26510614829&src=1139000&spec=10799999&addtag=400&ctag=9036678837&lptag=AF2066138&itime=20261205131604&pageType=PRODUCT&pageValue=9036678837&wPcid=17905526599079763164544&wRef=&wTime=20261205131604&redirect=landing&traceid=V0-101-fb4b7fd692a3a8b5&mcid=7799301a528948eb955750e3d98f8dc4&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9036678837",
+    "title": "조지루시 가열식 가습기 4L",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/09/03/11/0/463e4579-f193-4f5a-863f-5a308d1d2c9d.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/09/03/11/0/463e4579-f193-4f5a-863f-5a308d1d2c9d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/gjruhsmp/fa2969c5ad2a4e71b37f8845f436c47c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/6vpdpgxh/b9eceb62c9174832986869eb5406e9bd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/ocghvdax/b3041c6f5f02497d88031889ebe91e54.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/amzopxcl/15ef7ca3ddaf4b47944c3750069b314a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70701134690680-be0c1650-9d25-467c-9fda-7011eef7f3ec.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/356787822856553-8771316b-101c-471f-9d33-6466a9033894.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70701150516980-377150b2-4321-4249-a5da-12253e0e16ff.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iCH5276zxQ"
+    ],
+    "image_path": "images/06_조지루시_가열식_가습기_4L.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울 되면 방이 너무 건조해서 샀는데 가열식이라 따뜻한 수증기가 올라오는 게 눈에 보임. 자기 전에 켜두면 아침에 목이 덜 칼칼한 것 같음. 버튼도 직관적이라 쓰기 어렵지 않음 💧",
+    "b": "초음파 가습기 쓰다가 갈아탔는데 차이가 느껴짐. 위생 걱정이 덜해서 맘이 편하고 조지루시 디자인이 깔끔해서 방에 그냥 두기 좋음. 흰색이라 어디 놔도 안 튀어서 마음에 듦 🌫️"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "my_draw_clouds",
+    "url": "https://www.threads.com/@my_draw_clouds/post/Dgb-qzAk7Dl",
+    "views": 134,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i9hUkgEzoi",
+    "final_url": "https://www.coupang.com/vp/products/9687913375?itemId=28972964876&src=1139000&spec=10799999&addtag=400&ctag=9687913375&lptag=AF5214909&itime=20261205131611&pageType=PRODUCT&pageValue=9687913375&wPcid=17905526599079763164544&wRef=&wTime=20261205131611&redirect=landing&traceid=V0-101-067d9c1826c2d0f3&mcid=195dce3f01874803abeeb33a5c50c991&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9687913375",
+    "title": "지샵 맥세이프 휴대폰 넥마운트 거치대",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/08/10/9/9/3b37900a-c491-4885-984b-aa7a11c63f80.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/10/9/9/3b37900a-c491-4885-984b-aa7a11c63f80.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/10/9/0/f2f6ebe3-71f2-4a96-9641-d7d31430d770.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/10/9/8/fb34928f-f1f4-4cca-a9ea-9c42b43635e6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/10/9/3/8fc292d7-f926-451c-baa5-322f18cd1ca4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/10/9/0/610c7b9f-53d2-4d74-9e94-94cc93adb938.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/10/9/0/b32e815f-2af4-4c2f-8c4e-50f8743e2065.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i9hUkgEzoi"
+    ],
+    "image_path": "images/07_지샵_맥세이프_휴대폰_넥마운트_거치대.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "누워서 유튜브 볼 때마다 팔 아팠는데 이거 쓰고 나서 완전 달라짐. 목에 걸면 양손이 자유로워서 뒹굴면서 보기 딱임. 처음엔 이게 될까 싶었는데 진짜 편함 📱",
+    "b": "집에서 요리하면서 레시피 볼 때 써봤는데 생각보다 꿀이었음. 맥세이프라 착착 붙어서 떨어질 걱정도 없고 각도 조절도 돼서 편함. 이제 이거 없이 요리하기 싫어짐 🍳"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgCCSxCAf29",
+    "views": 122,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-04",
+    "age_days": 1.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jcgAh1wdFY",
+    "final_url": "https://www.coupang.com/vp/products/7755525030?itemId=19601375502&vendorItemId=94966718139&src=1139000&spec=10799999&addtag=400&ctag=7755525030&lptag=AF3606769&itime=20261205131619&pageType=PRODUCT&pageValue=7755525030&wPcid=17905526599079763164544&wRef=&wTime=20261205131619&redirect=landing&traceid=V0-801-085c2e723ea4828e&mcid=b29f9d7908cc4d49b9f05cee5bb4ef4e&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=04f8207454&subid=&campaigntype=&puid=&ctime=1796350140&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7755525030",
+    "title": "메디힐 티트리 트러블 진정 패드, 100매입, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/b2bccb95909f79b7096d2c8747b2dfc6_1794878501894.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/prod/b2bccb95909f79b7096d2c8747b2dfc6_1794878501894.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/20b2/8aa5d663a288dd08427e422962ccc05edfd5ca84afb4ffe09152350870aa.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/24f8/203ce4f6379ee80dde1d47863f0a9fcdd4f626ee717ecbcbf341c5d1c52d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9552/2f50c6d6654fcea4ad90e7a23b74635c81e1dc5c2a50ccf36974325460b5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9935/358f65715e6203e98a483962092759612639d4db5eb925de6363e8a911b3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a87b/6dfc7479d21d89d899d2fcde29126c5b58b57496967d62dc8ff831522891.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/46b9/83703027bf1314118323df2baa9a6367706a971e0482ea3b4848f1b3116a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ee08/7d3f56a255e2ac1226c9860dfd4d491986e9137ffb0077e30959b8b7f318.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jcgAh1wdFY"
+    ],
+    "image_path": "images/08_메디힐_티트리_트러블_진정_패드,_100매입,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "환절기만 되면 피부 올라오는 거 있잖아, 그때 이거 꺼내 씀. 쓰고 나면 피부가 좀 진정된 느낌이 들어서 습관처럼 쓰게 됨. 100매라 오래 쓸 수 있는 것도 맘에 듦 🌿",
+    "b": "세안하고 토너 대신 이거 한 장 쓰는 게 루틴이 됨. 귀찮은 날도 이거 하나면 뭔가 한 거 같은 기분이라 좋음. 초록 통이 화장대에 있으면 왠지 든든함 💚"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "yeramzzing",
+    "url": "https://www.threads.com/@yeramzzing/post/DgcEalTmMJD",
+    "views": 92,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-02",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i9k5jrpGdo",
+    "final_url": "https://www.coupang.com/vp/products/9678724570?itemId=28941500526&src=1139000&spec=10799999&addtag=400&ctag=9678724570&lptag=AF4717562&itime=20261205131626&pageType=PRODUCT&pageValue=9678724570&wPcid=17905526599079763164544&wRef=&wTime=20261205131626&redirect=landing&traceid=V0-101-05680419aad58459&mcid=69827e5e39d042c9b21f36479183b533&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9678724570",
+    "title": "쿠쿠 에코웨일 메가 건조분쇄형 음식물 처리기 가정용 3L",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/302228107043905-24a7f9af-b3e4-4626-8702-3ad112cd33b2.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/302228107043905-24a7f9af-b3e4-4626-8702-3ad112cd33b2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/k5nfe9wj/d4f0e3fa7d0e468cb6cc6a30c8c616be.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/03/15/7/0436aa07-c408-4e6b-86a2-b3584616e255.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/03/15/6/eaacd02f-d144-4e27-994b-2c1b37b50be8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/03/15/9/580213d1-9b87-4efd-910a-ce08999e334d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/03/15/9/65759c66-6aa8-47b9-9239-4bba738c431c.jpg",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_cc691e82-73ed-418e-af56-7d33ebc6f958.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i9k5jrpGdo"
+    ],
+    "image_path": "images/09_쿠쿠_에코웨일_메가_건조분쇄형_음식물_처리기_가정용_3L.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "음식물 쓰레기 버리는 게 제일 귀찮았는데 이거 놓고 나서 그 스트레스가 많이 줄었음. 냄새도 덜하고 용량이 커서 하루 이틀은 그냥 넣어도 됨. 주방이 훨씬 깔끔해진 느낌 🗑️",
+    "b": "디자인이 너무 가전처럼 안 생겨서 주방에 그냥 뒀는데 별로 안 튐. 건조분쇄라 버릴 때 양이 확 줄어드는 게 신기했음. 처음엔 반신반의했는데 지금은 없으면 불편할 것 같음 ✨"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "haruhandeal",
+    "url": "https://www.threads.com/@haruhandeal/post/DgdmPN5EmOS",
+    "views": 74,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-03",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jalw372vw4",
+    "final_url": "https://www.coupang.com/vp/products/7796457341?itemId=23198328468&vendorItemId=90230912049&src=1191000&spec=10999999&addtag=400&ctag=7796457341&lptag=CFM08828890&itime=20261205131634&pageType=PRODUCT&pageValue=7796457341&wPcid=17905526599079763164544&wRef=&wTime=20261205131634&redirect=landing&abTestInfo=&mcid=52227ed8ca3e4a0c9011ccbf08f3649d&sharesource=sharebutton&style=&isshortened=Y",
+    "product_id": "7796457341",
+    "title": "롬앤 글래스팅 컬러 글로스, 07 스프링 피버, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/85922532297384-31afa0bd-8126-4786-bd36-1acf35aa6607.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/85922532297384-31afa0bd-8126-4786-bd36-1acf35aa6607.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/sgi5vfor/e2f5d914739c49ec818bcbb4e5afef3a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/yundfjbe/fde2e4ba71cf40e38a9452cf8bb7ec0c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/486773940453036-e58597dd-69ea-4b41-b0c0-0e0819081d20.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1917120777322201-5b056223-486d-41d2-b630-fdb3ad04274f.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2069235625315091-ee2e85f3-8f86-4b28-94a4-b9bb4ba1837b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2069235742037997-e655f520-6d63-4b53-abee-e70b00a3c6c7.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/486773788625231-7516b391-d057-4795-a5ec-6d451ec3a4d7.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jalw372vw4"
+    ],
+    "image_path": "images/10_롬앤_글래스팅_컬러_글로스,_07_스프링_피버,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "평소에 립 잘 안 바르는데 이거 하나 바르면 화사해 보여서 자꾸 손이 감. 색이 선명한데 너무 튀지 않는 딱 그 색임. 발색도 좋고 촉촉해서 입술 당기는 느낌이 덜함 💄",
+    "b": "봄 느낌 나는 레드핑크인데 겨울에도 괜찮음. 글로스인데 너무 끈적하지 않아서 외출 전에 대충 발라도 됨. 이거 바르고 나가면 왠지 오늘 좀 꾸민 것 같은 기분임 🌸"
+   }
+  }
+ ]
+}
