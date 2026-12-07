@@ -1,0 +1,453 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-07T13:00:05",
+  "stopped": false,
+  "finished_at": "2026-12-07T13:20:18"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "tungbangwi",
+    "url": "https://www.threads.com/@tungbangwi/post/DglWbb4E6bQ",
+    "views": 3800,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-06",
+    "age_days": 1.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jfklXRrgPY",
+    "final_url": "https://www.coupang.com/vp/products/9065679728?itemId=26621569805&src=1139000&spec=10799999&addtag=400&ctag=9065679728&lptag=AF9625167&itime=20261207131611&pageType=PRODUCT&pageValue=9065679728&wPcid=17905526599079763164544&wRef=&wTime=20261207131611&redirect=landing&traceid=V0-101-378e7289cd60b497&mcid=63787f39c6a3495e8d2fbbe1ad3997f3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9065679728",
+    "title": "스마트필름 블라인드 프라이버시 스크린 창문필름 시트지 (82퍼센트) 1400x1924mm",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/86ee/f7c29ea01d72a69e86d6749d3fbadc7eda9a801fddbb341252cd9354d8f5.jpeg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/86ee/f7c29ea01d72a69e86d6749d3fbadc7eda9a801fddbb341252cd9354d8f5.jpeg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/694e/e050ea78bc29f25469f5972166c7fdc7a00a72457aaac16ba78a57e80b43.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7b2c/bba1b07a0fe48944ab8a3aa3f6bf1e384ed50e95d822506a4b645191977c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2682/3299925930f70ef8035d56c3d7211aaa337b85d15374ff7e041f5989418a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2abc/f466ac52c5cb97b158ee4a94faee3579a414cf2d2c3104448adf8d5fec43.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jfklXRrgPY"
+    ],
+    "image_path": "images/01_스마트필름_블라인드_프라이버시_스크린_창문필름_시트지_(82퍼센트)_14.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "창문에 붙이고 나서 맞은편 건물 신경 쓰는 거 완전 없어짐... 반투명하게 가려지는 게 생각보다 훨씬 깔끔해서 진짜 만족 🪟",
+    "b": "커튼 없이도 사생활 지켜지는 느낌이라 낮에 집에 있어도 훨씬 편안해졌어. 붙이기 전이랑 비교하면 확실히 뭔가 다름 ✨"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "sso00415",
+    "url": "https://www.threads.com/@sso00415/post/DgjV4erDsAS",
+    "views": 744,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-05",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jdO1ZXtDMa",
+    "final_url": "https://www.coupang.com/vp/products/9060861622?itemId=26573842085&src=1139000&spec=10799999&addtag=400&ctag=9060861622&lptag=AF9927235&itime=20261207131620&pageType=PRODUCT&pageValue=9060861622&wPcid=17905526599079763164544&wRef=&wTime=20261207131620&redirect=landing&traceid=V0-101-870637de24f13225&mcid=399b715cffd545bd9cc31b9867e324be&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9060861622",
+    "title": "마더케이 베이직 고리 30p",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2707320136454450-95a5fe36-337f-46ee-90b6-38dbf2520e6e.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2707320136454450-95a5fe36-337f-46ee-90b6-38dbf2520e6e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/naxtuj3n/cc0380e02d63403e84a983fb5242148e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/asz51ety/3efc4f47a110485bbb6b93fcdc3c488f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/8y6wcufe/4dcc6f725a864806bedcf958726c48c4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/rjq5jd2q/221f6113f95647fda1cc274a871dc988.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/jq38ex2k/02d28af3424d47c9ba6ac8cab1773c13.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/u75ufpyy/b25a5f8ff81e43438c642669fae095f0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/lg4pcprt/5934829aa22a4494a51e44cff82a3d31.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=d0h884g0x30"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jdO1ZXtDMa"
+    ],
+    "image_path": "images/02_마더케이_베이직_고리_30p.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아기 장난감에 연결해서 쓰는데 파스텔 색 조합이 방에 굴러다녀도 하나도 안 거슬려. 보다 보면 나도 모르게 기분이 좋아짐 🌸",
+    "b": "유모차에도 달고 의자에도 달고 여기저기 너무 유용하게 쓰여. 30개나 돼서 한동안은 걱정 없을 것 같아 🍬"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "oizy.vvv",
+    "url": "https://www.threads.com/@oizy.vvv/post/Dgi_VppEtUC",
+    "views": 290,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-05",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jduTb4SqoC",
+    "final_url": "https://www.coupang.com/vp/products/9835116116?itemId=29459296273&src=1139000&spec=10799999&addtag=400&ctag=9835116116&lptag=AF8218604&itime=20261207131628&pageType=PRODUCT&pageValue=9835116116&wPcid=17905526599079763164544&wRef=&wTime=20261207131628&redirect=landing&traceid=V0-101-fbffaf39e8a0ce7a&mcid=8b08e9ca3691401c91a94e5fbfe872f4&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9835116116",
+    "title": "인사이트샵 텀블러 분리형 마그네틱 고블렛 보온보냉 스텐 와인잔",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e2da/23e98c2ad0a837eff19901bd0be45d375a0a22bbac772464b91e7948806f.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e2da/23e98c2ad0a837eff19901bd0be45d375a0a22bbac772464b91e7948806f.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9aa3/d9758c32831887b218cf014d31eccccb0a0f74176b8fa59ad7f47cf532d2.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3d19/4b066e7b7e0428dba2e804a2bd6923c621bccf53670c3fe1983c104f7db6.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c64e/615998ec096edfa4791bf5dbf1af1b6e5d3498f38466a4bbec40ded01477.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5439/daaaa1483dd65a013b74d74d3d8cacc5f3bb6df0272c1aa348ca2724c32b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f492/4c10d26d32d181b36c487640defb1776260b99dc18f192e2478d034497a0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a794/8889961a0a287ad37e9d4738326b66e27e8e8576fae39e13d89551552ff8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1624/a1302697869027be1186e48c577797a7981bfdc295666acb444f5590e0e8.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=fpL5TGWit1I",
+     "https://www.youtube.com/watch?v=2y3dYxvmPAs",
+     "https://www.youtube.com/watch?v=kjQVbxur7HU"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jduTb4SqoC"
+    ],
+    "image_path": "images/03_인사이트샵_텀블러_분리형_마그네틱_고블렛_보온보냉_스텐_와인잔.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "와인잔 모양인데 보온이 된다는 게 신기해서 질렀는데 집에서 혼술할 때 분위기가 완전 달라짐. 브라운 색이 진짜 고급스러워 🍷",
+    "b": "스텐이라 깨질 걱정 없고 다리 부분이 분리되는 거 처음 봤는데 세척이 훨씬 편해졌어. 쓸수록 뭔가 애착이 생김 🤎"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "appl_e119",
+    "url": "https://www.threads.com/@appl_e119/post/Dgg6Bg_k0wL",
+    "views": 271,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-04",
+    "age_days": 3.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i7BBTJUFLU",
+    "final_url": "https://www.coupang.com/vp/products/6148967073?itemId=11854822315&vendorItemId=79128014047&src=1139000&spec=10799999&addtag=400&ctag=6148967073&lptag=AF7838224&itime=20261207131636&pageType=PRODUCT&pageValue=6148967073&wPcid=17905526599079763164544&wRef=&wTime=20261207131636&redirect=landing&traceid=V0-181-5d0ac4c27a9fd2a9&mcid=6f7aee88c2004d388f9e6d923e3c0452&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6148967073",
+    "title": "로디우스골드 1000g 1kg 포나인 LS 투자용 골드바 선물 소장 재테크",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3297/3c55ea904667928b85544806723450285ff59c6711e48f80a675d399bc1b.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3297/3c55ea904667928b85544806723450285ff59c6711e48f80a675d399bc1b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/314c/50137e98d188ac9dcb3aad27ee6f321343384e54a72654a24d569ca41d32.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d519/75ee8fb66f0dc8515b3a8dcd72f91bacfba6b5583bfdc5f409672a70ef92.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c727/2c0aad8326508138b4363660068b01da9f9427008aff1234474301bd744d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3704/d1f4b5282837c772858859448258e8cc41e4cc134192d7080ab70c4d0496.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/333e/e28c717463c0496ba971fff5f7d2aa197832c7108b38fb655bc7d8e043f0.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i7BBTJUFLU"
+    ],
+    "image_path": "images/04_로디우스골드_1000g_1kg_포나인_LS_투자용_골드바_선물_소장_재테.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "실물로 보니까 묵직한 게 느낌이 남다름... 서랍 열 때마다 뭔가 든든한 기분이 드는 게 묘해 ✨",
+    "b": "선물로 받으면 진짜 감동이겠다 싶었는데 그냥 내가 하나 질러버림... 999.9 각인 보고 있으면 소장 욕구가 차오름 🥇"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "serim_pick",
+    "url": "https://www.threads.com/@serim_pick/post/DghR3gfGlrz",
+    "views": 248,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-04",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i5GLo5cgXk",
+    "final_url": "https://www.coupang.com/vp/products/8489029918?src=1139000&spec=10799999&addtag=400&ctag=8489029918&lptag=AF5774889&itime=20261207131643&pageType=PRODUCT&pageValue=8489029918&wPcid=17905526599079763164544&wRef=&wTime=20261207131643&redirect=landing&traceid=V0-183-4867b2fb4a4fe4f2&mcid=f120313d14a444c4b5ff5876d43da5e7&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=doranruru&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8489029918",
+    "title": "메툴리 그립굿 절삭력 UP 고급 네일 니퍼, 실버, 1세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/12/04/14/8/78bbdaed-f5b8-43b8-9215-eb05693805ec.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/12/04/14/8/78bbdaed-f5b8-43b8-9215-eb05693805ec.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1855935935810-54295cb6-3ae3-4cdc-b942-5582e5abce8a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/29395122993981-4d616a5a-8921-4f36-a64e-9e3b61756a42.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/29401149793456-5516eff9-58ef-4ca7-bd62-4d89ab71b62c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/29405555348392-11bbf78e-7b99-44f1-95c6-cf97465e03b7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/183327411844956-a4c02c06-e33f-42cd-8e34-5e4fa3c5b235.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/315488273240776-4197c3fd-4e5e-4732-bcc5-7e15ca123dc5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/183359060552515-c6cd810b-d9f4-4241-b222-4e495763e280.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i5GLo5cgXk"
+    ],
+    "image_path": "images/05_메툴리_그립굿_절삭력_UP_고급_네일_니퍼,_실버,_1세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "발톱 각질 정리할 때 니퍼 써보니까 완전 다른 세계임... 그전엔 그냥 참았는데 이제 발 관리가 즐거워짐 ✂️",
+    "b": "그립감이 생각보다 편해서 손에 힘 안 줘도 잘 잘려. 안전캡 있어서 보관할 때도 안심되고 그게 또 맘에 들더라 👌"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "lala.salims2",
+    "url": "https://www.threads.com/@lala.salims2/post/DghTj1Hgsi-",
+    "views": 242,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-04",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jcgTBKe912",
+    "final_url": "https://www.coupang.com/vp/products/7564499597?src=1139000&spec=10799999&addtag=400&ctag=7564499597&lptag=AF8946905&itime=20261207131650&pageType=PRODUCT&pageValue=7564499597&wPcid=17905526599079763164544&wRef=&wTime=20261207131650&redirect=landing&traceid=V0-183-6931634bebbd5a09&mcid=1f8c4d071d8d4f5cba071d8e74cf8ad9&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7564499597",
+    "title": "뉴욕 퍼펙트 치즈 쿠키 NEW YORK PERFECT 5개입, 100g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/efdd/88b5689fcbbcbf3aa3c3fbbbaae1dcf757dc7b452840ab0ba507fe0c4afb.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/efdd/88b5689fcbbcbf3aa3c3fbbbaae1dcf757dc7b452840ab0ba507fe0c4afb.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jcgTBKe912"
+    ],
+    "image_path": "images/06_뉴욕_퍼펙트_치즈_쿠키_NEW_YORK_PERFECT_5개입,_100g,.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "얇은 웨하스에 치즈크림 가득 든 게 너무 맛있어서 한 입 먹고 순식간에 다 먹어버림. 혼자 먹기엔 너무 아까운 비주얼임 🍪",
+    "b": "금색 블랙 포장이 고급스러워서 선물로 갖다줬더니 받는 사람이 엄청 좋아하더라. 맛도 맛인데 패키지가 먼저 붙잡음 😋"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "johnna_guksan",
+    "url": "https://www.threads.com/@johnna_guksan/post/DghVWrvHP_p",
+    "views": 232,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-04",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iHMWyLfiF2",
+    "final_url": "https://www.coupang.com/vp/products/8184513122?src=1139000&spec=10799999&addtag=400&ctag=8184513122&lptag=AF4001986&itime=20261207131658&pageType=PRODUCT&pageValue=8184513122&wPcid=17905526599079763164544&wRef=&wTime=20261207131658&redirect=landing&traceid=V0-181-c3922e0060f514bb&mcid=d8ee22945578428592e135c44b7c1813&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8184513122",
+    "title": "우리꽃연구소 유자차 삼각티백",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/045a48c1-0211-4dd5-9ad1-4cfa95539d5b_fixing_v2.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/prod/045a48c1-0211-4dd5-9ad1-4cfa95539d5b_fixing_v2.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iHMWyLfiF2"
+    ],
+    "image_path": "images/07_우리꽃연구소_유자차_삼각티백.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울에 따뜻하게 한 잔 했는데 유자 향이 진해서 기분이 좋아지더라. 삼각 티백이라 우러나는 것도 빠르고 편한 것 같아 🍊",
+    "b": "유리병 패키지가 너무 예뻐서 테이블에 그냥 올려뒀더니 인테리어 역할까지 함. 맛도 맛인데 비주얼이 먼저 붙잡음 🌿"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "geonvly",
+    "url": "https://www.threads.com/@geonvly/post/DghsT8ikaG3",
+    "views": 215,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-04",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jcZJylBBwO",
+    "final_url": "https://www.coupang.com/vp/products/8750360094?itemId=5111289020&src=1139000&spec=10799999&addtag=400&ctag=8750360094&lptag=AF5897595&itime=20261207131705&pageType=PRODUCT&pageValue=8750360094&wPcid=17905526599079763164544&wRef=&wTime=20261207131705&redirect=landing&traceid=V0-101-59e5dba2080e9dde&mcid=88bad60842294acc83f92754016a30f4&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8750360094",
+    "title": "이지베이비 포니 수제 누빔 안장 추가 포대기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2020/11/18/11/3/ed912e46-7da8-4bf1-a4e1-230f8e8ae6e7.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2020/11/18/11/3/ed912e46-7da8-4bf1-a4e1-230f8e8ae6e7.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jcZJylBBwO"
+    ],
+    "image_path": "images/08_이지베이비_포니_수제_누빔_안장_추가_포대기.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "조리원 퇴원하고 나서 진짜 많이 쓰게 됐어... 누빔이라 적당히 따뜻하고 아이가 안정감 있어 보이는 게 좋더라 🐴",
+    "b": "포니 패턴이 너무 귀여워서 그냥 하나 더 샀음... 묶는 끈 부분도 넉넉해서 체형 상관없이 잘 맞아서 편해 🍀"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "f100242026",
+    "url": "https://www.threads.com/@f100242026/post/Dgi531UkdZx",
+    "views": 169,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-05",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jcPBRE1bKS",
+    "final_url": "https://www.coupang.com/vp/products/9738448687?itemId=29145761952&src=1139000&spec=10799999&addtag=400&ctag=9738448687&lptag=AF2447950&itime=20261207131713&pageType=PRODUCT&pageValue=9738448687&wPcid=17905526599079763164544&wRef=&wTime=20261207131713&redirect=landing&traceid=V0-181-17b85824d1983e63&mcid=9a25feed60cb4c54b88de979b08a7c6b&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=f100242026&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9738448687",
+    "title": "다루리온 스텐304 참치캔 기름 분리 채반, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/09/17/9/1/992d9fd1-ee7d-4051-9a86-3023bf412989.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/09/17/9/1/992d9fd1-ee7d-4051-9a86-3023bf412989.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jcPBRE1bKS"
+    ],
+    "image_path": "images/09_다루리온_스텐304_참치캔_기름_분리_채반,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "참치 열면 기름 빼는 게 늘 번거로웠는데 이거 올려두면 그냥 알아서 됨. 주방 서랍에 하나 있으면 진짜 편하다는 거 써보고 알았어 🐟",
+    "b": "스텐이라 냄새도 안 배고 씻기도 쉬워. 작은 건데 없을 때랑 있을 때 차이가 꽤 크더라 ✨"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "rebirth_0501",
+    "url": "https://www.threads.com/@rebirth_0501/post/DghSZxAEiXy",
+    "views": 148,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-04",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jcCBapLSWO",
+    "final_url": "https://www.coupang.com/vp/products/9065620082?itemId=26621377838&vendorItemId=93425561752&src=1139000&spec=10799999&addtag=400&ctag=9065620082&lptag=AF8428236&itime=20261207131721&pageType=PRODUCT&pageValue=9065620082&wPcid=17905526599079763164544&wRef=&wTime=20261207131721&redirect=landing&traceid=V0-183-14b0269e9e73b2fe&mcid=4c9c681ddc6c43e1b83ee2b8ee25a483&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9065620082",
+    "title": "디클펫 반려동물 높이조절 자동급식기 받침대 S1",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/08/27/10/4/0587a7a8-1d21-46b0-a9fb-046b79ff05c9.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/27/10/4/0587a7a8-1d21-46b0-a9fb-046b79ff05c9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/wt4zmozq/f8cdba59fae047debce12572f353ee1c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/iqqancre/7da171bb96eb46dca9d6c96f4abeb018.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/27/10/6/6492ad19-572d-4cce-a394-509f54b09f21.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/27/10/2/35984271-b38c-440a-8228-8d863e0aaab0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/85353730322775-ed12ee13-5366-4d87-b5ab-aafa790e2d5c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/85324292724909-d50449ce-53b4-4cf7-acd7-f2fe38389b44.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/85346665157914-91580e75-bd40-47a7-a7a4-6355c06e8e89.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jcCBapLSWO"
+    ],
+    "image_path": "images/10_디클펫_반려동물_높이조절_자동급식기_받침대_S1.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "강아지 밥그릇 높여줬더니 먹을 때 자세가 훨씬 편해 보여. 서랍도 달려있어서 간식 넣어두기도 딱 좋음 🐾",
+    "b": "흰색이라 주방에 뒀는데 인테리어랑 튀지 않아서 마음에 들어. 높이 조절되는 거라 나중에도 계속 쓸 수 있을 것 같음 🐶"
+   }
+  }
+ ]
+}
