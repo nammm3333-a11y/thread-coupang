@@ -1,0 +1,474 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-08T22:00:03",
+  "stopped": false,
+  "finished_at": "2026-12-08T22:20:43"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "tungbangwi",
+    "url": "https://www.threads.com/@tungbangwi/post/DglWbb4E6bQ",
+    "views": 3800,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-06",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jfklXRrgPY",
+    "final_url": "https://www.coupang.com/vp/products/9065679728?itemId=26621569805&src=1139000&spec=10799999&addtag=400&ctag=9065679728&lptag=AF9625167&itime=20261208221432&pageType=PRODUCT&pageValue=9065679728&wPcid=17905526599079763164544&wRef=&wTime=20261208221432&redirect=landing&traceid=V0-101-378e7289cd60b497&mcid=3791a562654c4c03a3cb9e119cfd0fbb&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9065679728",
+    "title": "스마트필름 블라인드 프라이버시 스크린 창문필름 시트지 (82퍼센트) 1400x1924mm",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/86ee/f7c29ea01d72a69e86d6749d3fbadc7eda9a801fddbb341252cd9354d8f5.jpeg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/86ee/f7c29ea01d72a69e86d6749d3fbadc7eda9a801fddbb341252cd9354d8f5.jpeg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/694e/e050ea78bc29f25469f5972166c7fdc7a00a72457aaac16ba78a57e80b43.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7b2c/bba1b07a0fe48944ab8a3aa3f6bf1e384ed50e95d822506a4b645191977c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2682/3299925930f70ef8035d56c3d7211aaa337b85d15374ff7e041f5989418a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2abc/f466ac52c5cb97b158ee4a94faee3579a414cf2d2c3104448adf8d5fec43.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jfklXRrgPY"
+    ],
+    "image_path": "images/01_스마트필름_블라인드_프라이버시_스크린_창문필름_시트지_(82퍼센트)_14.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "창문에 붙이는 필름인데 밖에서 안이 진짜 안 보임. 커튼 없이도 마음 놓고 돌아다닐 수 있게 됐음. 빛은 그대로 들어와서 방이 어둡지 않은 게 제일 좋더라 🪟",
+    "b": "맨날 블라인드 내려놓고 살다가 이거 붙이고 나서 처음으로 블라인드 걷었음. 반투명이라 낮엔 환하고 밤엔 불 끄면 불투명해지는 게 신기함. 커튼 없어도 집이 훨씬 넓어 보이는 게 뜻밖의 수확 ✨"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "blossom_zip211",
+    "url": "https://www.threads.com/@blossom_zip211/post/Dgm3rXHGtdL",
+    "views": 2100,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-06",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jgiavniFZ6",
+    "final_url": "https://www.coupang.com/vp/products/2534211?itemId=24289845575&src=1139000&spec=10799999&addtag=400&ctag=2534211&lptag=AF6663941&itime=20261208221511&pageType=PRODUCT&pageValue=2534211&wPcid=17905526599079763164544&wRef=&wTime=20261208221511&redirect=landing&traceid=V0-101-936c0477e96953a7&mcid=110c1abff2014e3bb270f364ad49c9bd&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "2534211",
+    "title": "투데이넛 너트한줌 요거트 견과세트 600g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/308513359822038-d05e9981-3c5a-45b3-bbd1-55eb16ef51e4.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/308513359822038-d05e9981-3c5a-45b3-bbd1-55eb16ef51e4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/54792044325917-7b3d05dc-740c-471b-80a2-278abb5eae8b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/54800038239014-c895051f-0c54-4d25-a52a-a1962999b161.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40989108581668-7828267d-06c0-4151-9d2f-5be1614651c5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/72014950653953-d796054e-a307-4599-8d73-806ba2c7c59f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/41111217799189-bc2d7945-7be6-458a-9035-bd3d20780a5f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/41021005131033-fe0738ef-8afc-436c-a019-5ae2f37ddb76.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/54819954570887-e990b3f5-811f-42d0-b64a-74dc9146a2ba.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jgiavniFZ6"
+    ],
+    "image_path": "images/02_투데이넛_너트한줌_요거트_견과세트_600g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아침마다 뭐 먹을지 고민 대신 이거 하나 뜯어먹는 게 루틴이 됨. 요거트 코팅된 건포도랑 견과류 조합이 생각보다 맛있어서 질리지 않음. 소포장이라 가방에 넣고 다니기도 편하더라 🌰",
+    "b": "간식 먹고 싶을 때마다 과자 대신 이거 뜯게 됨. 견과류랑 요거트볼이 섞여 있어서 먹는 재미가 있음. 30개입이라 넉넉해서 한 박스 사두면 한 달은 든든하더라 😋"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "daisso.kr",
+    "url": "https://www.threads.com/@daisso.kr/post/DglVX83klaF",
+    "views": 506,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-06",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jaFDCRiu96",
+    "final_url": "https://www.coupang.com/vp/products/9701018699?itemId=29019774252&src=1139000&spec=10799999&addtag=400&ctag=9701018699&lptag=AF0693269&itime=20261208221519&pageType=PRODUCT&pageValue=9701018699&wPcid=17905526599079763164544&wRef=&wTime=20261208221519&redirect=landing&traceid=V0-101-ad32f99204f9dcc9&mcid=2d681dd80d8243d28e27a763f3a53aee&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9701018699",
+    "title": "양지사 2027 유즈어리 25Se 다이어리",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/08/20/16/8/378930d8-0ad6-4ce0-9643-379063503858.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/20/16/8/378930d8-0ad6-4ce0-9643-379063503858.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/614293741227719-0e08fb55-0100-4bb4-b9ab-17bf61ad3824.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/302454565712204-55806aa4-92f6-4026-b128-02b3810eeebc.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/234738335874966-e94bab07-9240-4ce1-8db0-34ef701720a6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/302466260425834-98985057-49eb-47b0-a9d6-7d4546c976b0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/234747060870531-342d721f-bdde-4953-9a23-895e1a1f9c96.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jaFDCRiu96"
+    ],
+    "image_path": "images/03_양지사_2027_유즈어리_25Se_다이어리.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "내년 다이어리 미리 샀는데 빨간 패브릭 표지가 책상에서 눈에 잘 띔. 두께도 너무 얇지 않아서 꾸준히 쓰기 좋은 느낌. 손에 쥐는 느낌이 좋아서 괜히 자꾸 펼쳐보게 됨 📒",
+    "b": "연말마다 다이어리 고르는 게 큰일인데 올해는 미리 골라서 뿌듯함. 속지가 깔끔해서 꾸미기보다 그냥 쓰기 편한 타입. 2027 숫자가 표지에 딱 박혀있으니까 새해 기분이 미리 나더라 ✏️"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "bbaably_ing",
+    "url": "https://www.threads.com/@bbaably_ing/post/Dgm5dstktPe",
+    "views": 504,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-06",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jgkANgqWlw",
+    "final_url": "https://www.coupang.com/vp/products/7548360292?itemId=19859280784&src=1139000&spec=10799999&addtag=400&ctag=7548360292&lptag=AF4356478&itime=20261208221527&pageType=PRODUCT&pageValue=7548360292&wPcid=17905526599079763164544&wRef=&wTime=20261208221527&redirect=landing&traceid=V0-101-398885550be04a11&mcid=4ccf6aaa4c5c41a18dc37a8f75b6401e&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7548360292",
+    "title": "오뚜기 꼬리까지 가득 찬 팥붕어빵 (냉동)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/326245832318553-dbbbdb80-a1ca-4b75-96e8-036197e3764a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/326245832318553-dbbbdb80-a1ca-4b75-96e8-036197e3764a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/iaep6frj/dfff5de797744245a53f701b3a912896.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/cemq1lq8/245ed62ea3c04ec6adba0864624d842c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/326250197865252-640d6f0e-b23e-4f93-8ced-7a4def391ed8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/319445159138000-d16cdf19-79da-4b2d-8a73-b760423b9b6e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/332760220459633-2cea6103-e278-4263-9487-df936e986705.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/332760282270430-ed4339b9-7c8d-488d-9e9b-584211d9f51e.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jgkANgqWlw",
+     "https://link.coupang.com/a/jgkV9ElbEq"
+    ],
+    "image_path": "images/04_오뚜기_꼬리까지_가득_찬_팥붕어빵_(냉동).jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "에어프라이어에 돌렸더니 길거리 붕어빵 그 맛 그대로임. 꼬리까지 팥이 꽉 차 있어서 한 입 베어 물 때 실망 없음. 겨울에 나가기 귀찮을 때 이거 있으면 진짜 든든하더라 🐟",
+    "b": "냉동이라 의심했는데 팥이 달지 않고 되직해서 취향에 딱 맞음. 에어프라이어 8분이면 겉은 바삭하고 속은 뜨끈하게 됨. 집에서 붕어빵 파티할 수 있다는 게 겨울 최고 행복임 🫘"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "man_go0322",
+    "url": "https://www.threads.com/@man_go0322/post/Dgn-bNUkpyT",
+    "views": 389,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 1.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jg0HGT7vZA",
+    "final_url": "https://www.coupang.com/vp/products/6145211823?itemId=24407222058&src=1139000&spec=10799999&addtag=400&ctag=6145211823&lptag=AF2222073&itime=20261208221535&pageType=PRODUCT&pageValue=6145211823&wPcid=17905526599079763164544&wRef=&wTime=20261208221535&redirect=landing&traceid=V0-101-b397d1e687e2265e&mcid=57f8ee5cf6d84266817a8c392729fed5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6145211823",
+    "title": "AHC 바이탈 골든 콜라겐 크림, 50g, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/102870753204081-6f782edc-b8a1-48dc-aa1a-803018565342.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/102870753204081-6f782edc-b8a1-48dc-aa1a-803018565342.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/94837551869621-24cd0d97-1af8-4d19-a0a8-db3f3d9d0531.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/11022309245498-4916c07f-ecc0-4883-8373-616fc9a23767.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/826531286519964-d6f8193c-10af-4b72-8c7e-f1bc18447ee9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/271999275396493-7d46d790-de52-4cdd-b384-a80073e653b2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/726832561438385-8388d277-46e1-4cde-a6b3-49496d50ee7b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/723010242742725-2ca187ca-bca4-4fd2-a14b-84306c3ecb4a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1843545099347711-2d98dad7-31cd-458f-8e50-3a00159dae65.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jg0HGT7vZA"
+    ],
+    "image_path": "images/05_AHC_바이탈_골든_콜라겐_크림,_50g,_2개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "골든 튜브 두 개 나란히 있으니까 왠지 부자가 된 기분... 세안하고 나서 마지막에 이거 발라주면 다음 날 아침에 피부 덜 당기는 느낌. 꾸준히 쓰다 보니 보습이 좀 더 오래 가는 것 같더라 ✨",
+    "b": "크림이 무거울 것 같아서 망설였는데 발리는 느낌이 생각보다 가벼워서 의외였음. 자기 전에 얇게 펴 발랐더니 아침 피부 느낌이 조금 달라짐. 두 개 세트라서 하나 다 쓰면 바로 갈아타기 편하더라 🌟"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "vita_minn02",
+    "url": "https://www.threads.com/@vita_minn02/post/Dgme3JYiYyt",
+    "views": 317,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-06",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jfHM2Cu9g4",
+    "final_url": "https://www.coupang.com/vp/products/9824007158?itemId=29469389957&src=1139000&spec=10799999&addtag=400&ctag=9824007158&lptag=AF2527014&itime=20261208221614&pageType=PRODUCT&pageValue=9824007158&wPcid=17905526599079763164544&wRef=&wTime=20261208221614&redirect=landing&traceid=V0-101-51a2cf16ac96b870&mcid=9b42d915a8cf479b87bc284e547df04c&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9824007158",
+    "title": "신라면 해물 & 어묵 129g, 8개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4038696747558-1f707a41-1ada-4a72-9c15-617f10dea8c8.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4038696747558-1f707a41-1ada-4a72-9c15-617f10dea8c8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/11/16/14/8/8cfb146b-6920-4a73-8d26-43bae2cd45aa.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/11/16/14/4/b60f4500-17a1-47c2-9073-4df4c4bfa3d7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/11/16/14/0/0a37a5b8-ac5b-49c8-ad32-757790c0db25.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/11/16/14/0/228aa59c-23d6-4316-8ee0-e9b30455ddf6.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jfHM2Cu9g4"
+    ],
+    "image_path": "images/06_신라면_해물_&_어묵_129g,_8개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "신라면인데 해물이랑 어묵 버전 있는 줄 몰랐는데 먹어보니 국물이 더 깊은 느낌임. 어묵이 쫀득하게 들어있어서 그냥 끓이기만 해도 뭔가 더 든든함. 뭐 추가로 넣을 것도 없어서 혼자 먹기 딱 좋더라 🍜",
+    "b": "비 오는 날 이거 하나 끓였더니 집이 얼큰한 해물 냄새로 가득 참. 어묵이 미리 들어있으니까 따로 토핑 없이도 한 끼가 됨. 기존 신라면이랑 살짝 달라서 질릴 때쯤 꺼내 먹기 좋더라 🌊"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "bomi.412",
+    "url": "https://www.threads.com/@bomi.412/post/Dgmeup1EkUL",
+    "views": 315,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-06",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jfFt1jh9LE",
+    "final_url": "https://www.coupang.com/vp/products/9268825386?vendorItemId=94393884184&src=1139000&spec=10799999&addtag=400&ctag=9268825386&lptag=AF9600467&itime=20261208221622&pageType=PRODUCT&pageValue=9268825386&wPcid=17905526599079763164544&wRef=&wTime=20261208221622&redirect=landing&traceid=V0-183-8aca7bee07eda030&mcid=018e3a94562d498a92bb0d34df11b133&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9268825386",
+    "title": "[3년 무상 품질 보증]ANNIBER 정품 초미니 무선 애플 카플레이 안드로이드 오토 2in1 스마트 차량용 무선 카플레이 미러링 동글",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/stage/manual/1eb620b5059c15ee40327c4b9dea0cc47fb4968d401f78d1984e7cc81806_1795078499177.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/stage/manual/1eb620b5059c15ee40327c4b9dea0cc47fb4968d401f78d1984e7cc81806_1795078499177.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6ea7/781e338dd489347323355d12b5c9f89919ca5b10259f86c631adcba82a9b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d9e9/b4a78501910ba36b0a5ce00fc9d0be8709492799c436131b15e9b2edb40a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f063/ae72a4b4cf894b0fc0661ed93f5d298b0ed57d9cade605963276a24372bf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d0a0/de0823d3b263d0ca3d0bb9fccda8b78ade795772f2976249474c6ccfa7d5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b572/0fd6e3f71729e39fe1c58eb9f8c4ac9f36ea1f25ffe471b72ad1ef4ab2f0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/475d/87891f1b8a1355ff07f5c0c6688564fc20b114037736b40709de61fd6622.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/01a9/826455cb86b7a51d8fa81efaefaec87c019f63ed939006b2e6440c0b013f.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=uQElwyOtvpk"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jfFt1jh9LE"
+    ],
+    "image_path": "images/07_[3년_무상_품질_보증]ANNIBER_정품_초미니_무선_애플_카플레이_안.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "유선 카플레이 쓰다가 이거 꽂고 나서 케이블 연결하는 번거로움이 없어짐. 작은 큐브 하나 꽂아두면 폰 들고 타는 순간 자동으로 연결됨. 케이블 없이 카플레이 쓰는 게 이렇게 편한 건지 몰랐음 🚗",
+    "b": "처음 페어링 한 번만 해두면 그 다음부터는 타면서 그냥 연결됨. 조수석에서 폰 충전하면서 카플레이 쓸 수 있게 된 게 제일 좋음. 작은 거 하나 꽂은 것뿐인데 운전이 꽤 달라지더라 📱"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "homefeeltv",
+    "url": "https://www.threads.com/@homefeeltv/post/Dgn7vd7mT6d",
+    "views": 293,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 1.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jfX4iUU1fg",
+    "final_url": "https://www.coupang.com/vp/products/5257981925?src=1139000&spec=10799999&addtag=400&ctag=5257981925&lptag=AF3274899&itime=20261208221630&pageType=PRODUCT&pageValue=5257981925&wPcid=17905526599079763164544&wRef=&wTime=20261208221630&redirect=landing&traceid=V0-183-2ec038d9ec4e10b1&mcid=077540935d36447b98f2d7c493812e00&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "5257981925",
+    "title": "터치필 더블헤드 알콜유성 마카펜 애니메이션용, 80색, 1세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1152310919964370-3134245c-cda2-4bef-9b49-af83648bbcca.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1152310919964370-3134245c-cda2-4bef-9b49-af83648bbcca.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2021/03/19/15/6/e7315d66-2703-4aa6-845d-3d896a4584cf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/265797562459608-572f56b7-094b-49f6-8fe9-c60eeefa3be7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2344349542457490-51ee9bde-1a65-4d5c-9c48-d6b5a2726d6b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/43588561082947-0db96983-1f21-4295-84c6-ac51544340a0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1033046306168416-f4afc198-262b-4d1b-987e-1c7caee762f3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1033046277692267-4bd610bb-b152-447e-9a09-67b836d36cc5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1033046248029912-e4493fd4-5867-49eb-bb86-c6f0ed7cb704.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jfX4iUU1fg"
+    ],
+    "image_path": "images/08_터치필_더블헤드_알콜유성_마카펜_애니메이션용,_80색,_1세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "80색이 케이스에 쫙 꽂혀있으니까 열 때마다 뭔가 설레는 느낌. 일러스트 그릴 때 쓰는데 색이 겹치지 않게 잘 나와서 중간에 멈추기 싫어짐. 더블헤드라 굵은 면 가는 면 번갈아 쓸 수 있어서 펜 여러 개 필요 없더라 🎨",
+    "b": "케이스가 지퍼식이라 들고 다니기도 편하고 색 찾기도 쉬움. 알콜 마카라 색이 선명하게 나와서 채색할 때 만족스럽더라. 80색이다 보니 미세하게 다른 색도 다 있어서 고르는 재미가 있음 ✏️"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "sallimbuff55",
+    "url": "https://www.threads.com/@sallimbuff55/post/DglV6s9E8f4",
+    "views": 282,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-06",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jcjEcAi9GS",
+    "final_url": "https://www.coupang.com/vp/products/8128780805?src=1139000&spec=10799999&addtag=400&ctag=8128780805&lptag=AF1511198&itime=20261208221638&pageType=PRODUCT&pageValue=8128780805&wPcid=17905526599079763164544&wRef=&wTime=20261208221638&redirect=landing&traceid=V0-183-263dfa41eeb25a06&mcid=c87eac3687a048b7a142d373a56359c6&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8128780805",
+    "title": "대한 아이부터 성인까지 함께쓰는 EVA 요가블럭 필라테스 스트레칭 폼블럭",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/344821204147891-5950b7c8-26cb-4cb7-8d9e-408fb8b9c2a9.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/344821204147891-5950b7c8-26cb-4cb7-8d9e-408fb8b9c2a9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/333778116591533-5122459e-b13b-4f25-8dcb-44a6e64ab9a8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/333778592819253-5eb63830-6811-4570-9d25-8d8fcbabbf6a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/333778195915967-3fa6be52-02b7-40f8-b847-43ab8c6e06e9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/333778660329467-2eab64b4-d9f3-465a-8d95-e74abcba20aa.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/333778734063811-107eb1bc-5d28-4020-a858-dca3334bc1c3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/333778367939516-bd19806f-da94-42e1-b1a1-750d89b394f1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/333778442017814-49fa438b-81a7-439b-a535-639fb6545305.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jcjEcAi9GS"
+    ],
+    "image_path": "images/09_대한_아이부터_성인까지_함께쓰는_EVA_요가블럭_필라테스_스트레칭_폼블럭.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "필라테스 할 때 수건 돌돌 말아 쓰던 게 이거 하나로 해결됨. 단단하면서도 가벼워서 스트레칭할 때 받쳐주면 훨씬 편하게 버팀. 집에서 혼자 운동할 때 이게 있고 없고 차이가 꽤 나더라 💜",
+    "b": "요가블럭이 이렇게 쓸모 있는지 처음 알았음. 혼자 집에서 스트레칭할 때 블럭 받쳐두면 자세 잡기가 훨씬 수월해짐. 운동 끝나고 허리 부담이 덜한 것 같아서 계속 꺼내게 되더라 🧘"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "geonvly",
+    "url": "https://www.threads.com/@geonvly/post/Dgm2rn0EZmz",
+    "views": 262,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-06",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jgjzVGqOPs",
+    "final_url": "https://www.coupang.com/vp/products/8288787839?itemId=19213580052&src=1139000&spec=10799999&addtag=400&ctag=8288787839&lptag=AF5897595&itime=20261208221645&pageType=PRODUCT&pageValue=8288787839&wPcid=17905526599079763164544&wRef=&wTime=20261208221645&redirect=landing&traceid=V0-101-5051029eb509d976&mcid=8eebcde107924f8b832603d4c2fc28d5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8288787839",
+    "title": "옳곡 100% 국내산 땅콩버터 스무스, 200g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6197122227286-9822671f-bfb0-47d2-b137-4bc23e44e139.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6197122227286-9822671f-bfb0-47d2-b137-4bc23e44e139.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/95636074847902-85ed1c97-8ec4-4f9a-b923-30a6d36fb9a0.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/122266778946491-f522ca6b-1480-43b2-a54c-9bd0fe6d03bc.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/95664801319822-6ab99ac7-2753-4ab1-b969-bd567b164ed4.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/21781816957902-3d0d0ae3-9a5b-4bca-a59b-60de89a3b347.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6283482682567-36324f9d-dd3f-469d-bc96-5dda6d240622.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6283504152268-9a5211b8-2950-4644-abb5-87b8ad55d33c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/21781914267675-702dd35c-41b9-44fb-abc4-f4b63e2ff34f.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jgjzVGqOPs"
+    ],
+    "image_path": "images/10_옳곡_100%_국내산_땅콩버터_스무스,_200g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "설탕 무첨가라 처음엔 심심할 줄 알았는데 땅콩 맛이 진해서 오히려 이게 더 맛있음. 토스트에 발라먹는데 고소한 향이 올라오면서 아침이 달라지는 기분. 100% 땅콩만 들어갔다는 게 먹으면서도 마음 편한 이유인 것 같더라 🥜",
+    "b": "유리병에 담겨있어서 왠지 더 정성스러운 느낌... 그냥 숟가락으로 퍼먹기도 하는데 스무스 타입이라 목에 걸리는 느낌 없이 넘어감. 한 번 맛보고 나서 과일이나 크래커에 찍어 먹는 게 간식 루틴이 됐음 🍯"
+   }
+  }
+ ]
+}
