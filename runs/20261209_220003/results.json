@@ -1,0 +1,454 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-09T22:00:03",
+  "stopped": false,
+  "finished_at": "2026-12-09T22:21:59"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "eumsanghoe",
+    "url": "https://www.threads.com/@eumsanghoe/post/DgogInQHwLb",
+    "views": 2500,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jhlNFyv9SS",
+    "final_url": "https://www.coupang.com/vp/products/9734510418?itemId=29243313293&vendorItemId=96416055005&src=1139000&spec=10799999&addtag=400&ctag=9734510418&lptag=AF1746730&itime=20261209221554&pageType=PRODUCT&pageValue=9734510418&wPcid=17905526599079763164544&wRef=&wTime=20261209221554&redirect=landing&traceid=V0-183-3f6efa554b6a9741&mcid=acaf4aabec534756a6f64ca2f390269c&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9734510418",
+    "title": "삼양 불닭소스, 6개, 200g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3bf4/206e7091d1142dc38c46785d99b2656a9725905a083daa31604b4c5edfe0.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3bf4/206e7091d1142dc38c46785d99b2656a9725905a083daa31604b4c5edfe0.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jhlNFyv9SS"
+    ],
+    "image_path": "images/01_삼양_불닭소스,_6개,_200g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "계란볶음밥에 이거 뿌려봤는데 조합이 미쳤음... 불닭 라면이랑은 또 다른 맛이라 계속 손이 가더라. 6개 묶음으로 사뒀는데 생각보다 금방 없어짐 🔥",
+    "b": "치킨에 찍어 먹었더니 진짜 소름... 맵긴 한데 계속 먹게 되는 게 문제야. 냉장고에 항상 하나씩 쟁여두는 중 😈"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "holy_forever7",
+    "url": "https://www.threads.com/@holy_forever7/post/DgodvTBkpi4",
+    "views": 552,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jhk5XGOBxI",
+    "final_url": "https://www.coupang.com/vp/products/8163274135?itemId=23282580444&src=1139000&spec=10799999&addtag=400&ctag=8163274135&lptag=AF2204742&itime=20261209221605&pageType=PRODUCT&pageValue=8163274135&wPcid=17905526599079763164544&wRef=&wTime=20261209221605&redirect=landing&traceid=V0-101-8e230b79b60fa73a&mcid=b32bd2f9b1a34a34849a0b68b23b4080&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8163274135",
+    "title": "탐사 LED 후레시 충전식 써치라이트 + 18650 배터리 올인원",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1904530366748656-aa8a05d1-4921-4d8f-b1f2-6a30f36c6aff.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1904530366748656-aa8a05d1-4921-4d8f-b1f2-6a30f36c6aff.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/89626654040990-8de818d2-3654-48c4-a71f-7d48395d8bc3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1904535669455684-bb67effd-ae5c-46f8-b046-5012a9282bb5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/256687250112459-76e05bbc-6e7d-48af-b967-85a2eeaf631f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/828341676789-ffb1dbf1-26fb-487a-9ccd-d5ed9f0ac733.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/256687355656175-5bab706d-0dc5-4768-ac8a-67cda5bff072.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/256687407732080-caca5ddf-e547-4204-85ca-b891f4687382.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/89626899404202-8411c3d8-fa18-4a19-acfb-a32b8e34ac84.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jhk5XGOBxI"
+    ],
+    "image_path": "images/02_탐사_LED_후레시_충전식_써치라이트_+_18650_배터리_올인원.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "캠핑 갔다가 이거 처음 켰을 때 진짜 환한 거에 놀람... USB 충전이라 차에서도 충전할 수 있어서 편하더라. 배터리까지 세트로 들어있는 게 의외로 꿀이었음 🔦",
+    "b": "갑자기 정전됐는데 이거 꺼내서 살았음ㅋㅋ 집에 하나 있으면 비상용으로 진짜 든든해. 케이스까지 있어서 보관도 깔끔함 💡"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "man_go0322",
+    "url": "https://www.threads.com/@man_go0322/post/Dgn-bNUkpyT",
+    "views": 391,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jg0HGT7vZA",
+    "final_url": "https://www.coupang.com/vp/products/6145211823?itemId=24407222058&src=1139000&spec=10799999&addtag=400&ctag=6145211823&lptag=AF2222073&itime=20261209221646&pageType=PRODUCT&pageValue=6145211823&wPcid=17905526599079763164544&wRef=&wTime=20261209221646&redirect=landing&traceid=V0-101-b397d1e687e2265e&mcid=1213302ffdaa4954b64eab9231dff851&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6145211823",
+    "title": "AHC 바이탈 골든 콜라겐 크림, 50g, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/102870753204081-6f782edc-b8a1-48dc-aa1a-803018565342.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/102870753204081-6f782edc-b8a1-48dc-aa1a-803018565342.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/94837551869621-24cd0d97-1af8-4d19-a0a8-db3f3d9d0531.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/11022309245498-4916c07f-ecc0-4883-8373-616fc9a23767.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/826531286519964-d6f8193c-10af-4b72-8c7e-f1bc18447ee9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/271999275396493-7d46d790-de52-4cdd-b384-a80073e653b2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/726832561438385-8388d277-46e1-4cde-a6b3-49496d50ee7b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/723010242742725-2ca187ca-bca4-4fd2-a14b-84306c3ecb4a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1843545099347711-2d98dad7-31cd-458f-8e50-3a00159dae65.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jg0HGT7vZA"
+    ],
+    "image_path": "images/03_AHC_바이탈_골든_콜라겐_크림,_50g,_2개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "세안 후에 이거 바르면 다음날 아침에 덜 당기는 느낌... 환절기에 얼굴이 너무 건조했는데 쓰고 나서 조금 나아진 것 같아. 2개 세트라 여유 있게 쓸 수 있어서 좋음 ✨",
+    "b": "골드 튜브 디자인이 화장대에 올려두면 꽤 고급스러워 보임... 에센스 위에 살짝 올려줬더니 촉촉함이 좀 오래 가더라. 아침 루틴에 추가하고 나서 세팅이 편해진 것 같아 🤍"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "life_key37",
+    "url": "https://www.threads.com/@life_key37/post/DgoeygqE-vL",
+    "views": 354,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jhlq24HvRk",
+    "final_url": "https://www.coupang.com/vp/products/8898672399?itemId=25983028365&src=1139000&spec=10799999&addtag=400&ctag=8898672399&lptag=AF9496727&itime=20261209221654&pageType=PRODUCT&pageValue=8898672399&wPcid=17905526599079763164544&wRef=&wTime=20261209221654&redirect=landing&traceid=V0-101-512410183361f7a1&mcid=226d47eae8034cc3b6263ae8796db838&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8898672399",
+    "title": "코스노리 이지 아이래쉬 펌 키트 5회분, 혼합색상, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/255225941336799-cf9b2cd5-6575-4fa2-812e-4eacc34c9a55.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/255225941336799-cf9b2cd5-6575-4fa2-812e-4eacc34c9a55.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/255257757440796-fcebfbdd-6fd4-407a-9827-797a44d80c0f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/257643963056212-7e313a38-b946-4840-8e0f-094ce5db55eb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/332661068467561-af8c6efd-b24e-4497-8dde-50a610b47041.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/332660985242060-f24e35cb-7074-4ce0-88a8-d2c9b56fc452.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1303616545206519-8d93d28b-8cd0-4ab6-8657-a94114438e6f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/332661363974008-bb573ca2-8c8f-40da-9d88-5d1b7f11e21b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/98612848929025-06e252ae-a435-4938-a401-b95b054e7c63.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jhlq24HvRk"
+    ],
+    "image_path": "images/04_코스노리_이지_아이래쉬_펌_키트_5회분,_혼합색상,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "샵 갈 때마다 돈 나가는 게 너무해서 이거 질렀는데... 처음엔 겁났는데 해보니까 생각보다 간단하더라. 아침에 뷰러 안 써도 돼서 그게 제일 좋음 😲",
+    "b": "5회분이라 한 번 사두면 꽤 오래가서 좋아... 올라간 채로 유지되니까 눈화장이 훨씬 간편해졌어. 뷰러 쓰던 습관이 사라지는 중 🌸"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "homefeeltv",
+    "url": "https://www.threads.com/@homefeeltv/post/Dgn7vd7mT6d",
+    "views": 297,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jfX4iUU1fg",
+    "final_url": "https://www.coupang.com/vp/products/5257981925?src=1139000&spec=10799999&addtag=400&ctag=5257981925&lptag=AF3274899&itime=20261209221703&pageType=PRODUCT&pageValue=5257981925&wPcid=17905526599079763164544&wRef=&wTime=20261209221703&redirect=landing&traceid=V0-183-2ec038d9ec4e10b1&mcid=592bbadb87db40cb93728ece9ba89966&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "5257981925",
+    "title": "터치필 더블헤드 알콜유성 마카펜 애니메이션용, 80색, 1세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1152310919964370-3134245c-cda2-4bef-9b49-af83648bbcca.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1152310919964370-3134245c-cda2-4bef-9b49-af83648bbcca.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2021/03/19/15/6/e7315d66-2703-4aa6-845d-3d896a4584cf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/265797562459608-572f56b7-094b-49f6-8fe9-c60eeefa3be7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2344349542457490-51ee9bde-1a65-4d5c-9c48-d6b5a2726d6b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/43588561082947-0db96983-1f21-4295-84c6-ac51544340a0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1033046306168416-f4afc198-262b-4d1b-987e-1c7caee762f3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1033046277692267-4bd610bb-b152-447e-9a09-67b836d36cc5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1033046248029912-e4493fd4-5867-49eb-bb86-c6f0ed7cb704.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jfX4iUU1fg"
+    ],
+    "image_path": "images/05_터치필_더블헤드_알콜유성_마카펜_애니메이션용,_80색,_1세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "케이스 열었을 때 색깔 가득한 거 보고 진짜 설렜음... 더블헤드라 선 굵기 바꿔가면서 쓸 수 있어서 편하더라. 취미로 그림 그리는 게 훨씬 재밌어졌어 🎨",
+    "b": "애 선물로 샀다가 나도 같이 쓰는 중ㅋㅋ 80색이니까 웬만한 색은 다 있어서 따로 섞을 필요도 없더라. 케이스가 튼튼해서 보관하기도 좋음 🖊️"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "dada.at.home",
+    "url": "https://www.threads.com/@dada.at.home/post/Dgn8_weDDnU",
+    "views": 247,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jf9i9OtezA",
+    "final_url": "https://www.coupang.com/vp/products/9686997115?itemId=28969615928&src=1139000&spec=10799999&addtag=400&ctag=9686997115&lptag=AF9802331&itime=20261209221711&pageType=PRODUCT&pageValue=9686997115&wPcid=17905526599079763164544&wRef=&wTime=20261209221711&redirect=landing&traceid=V0-101-5a8c3e08a0a95ea4&mcid=24c83c9a53bc4ba1a28bf6abd4746e24&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9686997115",
+    "title": "[당일 발송]엠피샵 전동 벽걸이 때밀이 3단 바디 브러쉬 등밀이 헤드 탈부착 가능[무료 사은품 증정]",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c566/007bc8cce5264ba0f0b27558456aa37a714f4694647fc39990f2404da450.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c566/007bc8cce5264ba0f0b27558456aa37a714f4694647fc39990f2404da450.png"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=8ji2tnn7Kw0"
+    ],
+    "all_links": [
+     "http://link.coupang.com/a/jf9i9OtezA"
+    ],
+    "image_path": "images/06_[당일_발송]엠피샵_전동_벽걸이_때밀이_3단_바디_브러쉬_등밀이_헤드_탈.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "등 혼자 못 미는 게 항상 불만이었는데 이거 벽에 붙여두니까 해결됨... 전동이라 힘 안 줘도 되고 샤워 후에 등이 개운한 게 달라. 욕실 공간도 안 차지해서 좋음 🚿",
+    "b": "샤워할 때마다 쓰다 보니 이제 없으면 허전할 것 같음... 헤드 탈부착이 돼서 위생적으로 관리할 수 있더라. 처음에 반신반의했는데 진짜 쓸 만함 🧼"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "f100242026",
+    "url": "https://www.threads.com/@f100242026/post/Dgn8sMlkl6N",
+    "views": 225,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jec6xdgoUe",
+    "final_url": "https://www.coupang.com/vp/products/9814610559?itemId=29394013542&src=1139000&spec=10799999&addtag=400&ctag=9814610559&lptag=AF2447950&itime=20261209221720&pageType=PRODUCT&pageValue=9814610559&wPcid=17905526599079763164544&wRef=&wTime=20261209221720&redirect=landing&traceid=V0-181-3a13a8af56d9a89b&mcid=66b95a48e6e64bdcadb9ae9054d3437d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=f100242026&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9814610559",
+    "title": "일회용 빗자루 커버 부직포 청소포 먼지 머리카락 반려동물 털 청소용, 100개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/4a50/4f7859f82abc64414683ed33aae6fc994071df0abe92ab3488cdf8537573.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4a50/4f7859f82abc64414683ed33aae6fc994071df0abe92ab3488cdf8537573.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2519/f81724193403e2d4c71ad0224c85605b6075fc23839bcc22f3b23a39fb37.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/686b/6b6eebb28fc1f520c59915640c72a03c64955e31197efca8dcbed2018e3e.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/98d9/912d5bb409b35aba4f55e0b5fb4896fbcff8582755da9f117d937e16b6eb.png"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=YPKjre8t3X4"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jec6xdgoUe"
+    ],
+    "image_path": "images/07_일회용_빗자루_커버_부직포_청소포_먼지_머리카락_반려동물_털_청소용,_1.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "고양이 때문에 바닥 털이 너무 많아서 이거 써봤는데 진짜 편함... 쓰고 나서 그냥 뒤집어 버리면 되니까 뒷처리가 완전 깔끔해졌어. 100개라 오래 쓸 수 있어서 든든함 🐾",
+    "b": "머리카락이 빗자루에 엉켜서 치우는 게 더 힘들었는데 이게 해결해줌... 커버만 갈아끼우면 되니까 빗자루 씻는 일이 없어졌어. 이런 거 왜 이제 알았나 싶음 🧹"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "cozy_vibey",
+    "url": "https://www.threads.com/@cozy_vibey/post/Dgn6nz2k5-h",
+    "views": 203,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jgYVJr4AXk",
+    "final_url": "https://www.coupang.com/vp/products/9743085042?itemId=29163859736&src=1139000&spec=10799999&addtag=400&ctag=9743085042&lptag=AF5157285&itime=20261209221728&pageType=PRODUCT&pageValue=9743085042&wPcid=17905526599079763164544&wRef=&wTime=20261209221728&redirect=landing&traceid=V0-101-6ae98ff3b58c41f2&mcid=0c206fc6b93245db9229cb526a39c601&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9743085042",
+    "title": "오프라 슬림 미니 하이라이터 단품",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d894/38fa2bacb3d42b4f16f6052fca3b13b09f69b0f537dd51eda2700afd3dd4.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d894/38fa2bacb3d42b4f16f6052fca3b13b09f69b0f537dd51eda2700afd3dd4.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7167/2225d6952d4a843525f6ea176925e838cf4b159286fb94799b57d872e0ce.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/bad7/471c043de3eb3d5c5e16e64e5a8d7c96550635f9d6a8d286b325d0cbc0a3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8ccf/2ce5da7d0893a212100488ece4ad747e680cacde3920cd7cba8969480953.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e047/a877750bc2d08056c13ff553e5e622b6d5bc31fffaa2e70c73d286b0893c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/caf6/105fe26d2d3b399424adc2c51f1faa2340c491cef5693f6b543d35422f5d.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jgYVJr4AXk"
+    ],
+    "image_path": "images/08_오프라_슬림_미니_하이라이터_단품.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "콧대에 살짝만 얹어도 사진 찍을 때 차이가 느껴짐... 색이 너무 튀지 않아서 일상 메이크업에 부담 없이 쓰기 좋더라. 작아서 파우치에 넣고 다니기도 편함 ✨",
+    "b": "OFRA 하이라이터 처음 써봤는데 광채가 자연스러워서 좋더라... 슬림 사이즈라 가방에 항상 갖고 다니게 됨. 가볍게 터치하는 것만으로 얼굴이 달라 보이는 느낌 💫"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "daily_ondo36.5",
+    "url": "https://www.threads.com/@daily_ondo36.5/post/Dgn8zKkEjbA",
+    "views": 192,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jg0nC8o7mC",
+    "final_url": "https://www.coupang.com/vp/products/9786391086?itemId=29300543902&src=1139000&spec=10799999&addtag=400&ctag=9786391086&lptag=AF6273173&itime=20261209221737&pageType=PRODUCT&pageValue=9786391086&wPcid=17905526599079763164544&wRef=&wTime=20261209221737&redirect=landing&traceid=V0-101-0bbee7acc77e98e0&mcid=8206e77431f645ffb0584355a9766606&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9786391086",
+    "title": "null - 슬리퍼/쪼리",
+    "image_url": "https://image10.coupangcdn.com/image/mobile/v3/img_fb_like.png",
+    "gallery": [],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jg0nC8o7mC"
+    ],
+    "image_path": "images/09_null_-_슬리퍼_쪼리.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "오래 신던 슬리퍼 밑창 닳아서 하나 주문했더니 쿠션감이 생각보다 괜찮더라... 집에서 종일 신고 있어도 발이 덜 피곤한 것 같아. 이제 슬리퍼 하나로 버티려던 습관을 바꿔야 할 것 같음 🩴",
+    "b": "편의점 나갈 때 쪼리 하나 있으면 진짜 편함... 발 쑥 넣고 나가면 되니까 아무 생각 없이 쓰게 돼. 여름 내내 제일 많이 신은 게 이거였어 👟"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "mood.sunny",
+    "url": "https://www.threads.com/@mood.sunny/post/DgpB-a5GTSl",
+    "views": 179,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-07",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jhHCtL1pim",
+    "final_url": "https://www.coupang.com/vp/products/8687771994?src=1139000&spec=10799999&addtag=400&ctag=8687771994&lptag=AF5617534&itime=20261209221811&pageType=PRODUCT&pageValue=8687771994&wPcid=17905526599079763164544&wRef=&wTime=20261209221811&redirect=landing&traceid=V0-183-d66fe0e72ec57049&mcid=4229023c00eb4ec19deed93e71aa029b&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8687771994",
+    "title": "허글리 8IN1 딥 클린 초고농축 캡슐 세탁세제 코튼캔디 향, 2개, 100개입",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/images/8e4aa365-6a4a-436c-b469-0097319a7fe4344458701544552249.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/images/8e4aa365-6a4a-436c-b469-0097319a7fe4344458701544552249.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c633/db4a85dab5c583b8f3ae22916e72be0e60414ef8e284ed8f366833c982e8.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/103a/ebaf4d1478cee77ae12408af8554486e1841bc828b3124cdde0377e96a99.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b944/8e8e3f0a1f2adb6f11413284920448ee22367c2e74f8366c1e55ce862553.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d96e/cd3d30e294ba1379cb0cf0a6b733692d19ebc3732b74157a6ed223b1690d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ed67/de338e9e227a2b635e03cda614dc5961e66c20e0073474c4ad3b64788549.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7789/adcd3339051c4250a02c3c605d23486e9f653e9f44c794d35363e59bd3db.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jhHCtL1pim"
+    ],
+    "image_path": "images/10_허글리_8IN1_딥_클린_초고농축_캡슐_세탁세제_코튼캔디_향,_2개,_1.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "세제 계량하는 게 귀찮아서 캡슐로 바꿨는데 진짜 편해졌음... 하나 넣으면 끝이라 세탁 시작하는 게 덜 귀찮아지더라. 코튼캔디 향이 은은하게 나서 빨래 개는 것도 좀 즐거워짐 🧺",
+    "b": "찬물에도 잘 녹는다고 해서 반신반의했는데 진짜로 녹더라... 2개 세트 100개씩이라 당분간 세제 걱정은 없어서 마음이 편함. 한 번에 사두는 게 맞다는 걸 이제야 알았음 🫧"
+   }
+  }
+ ]
+}
