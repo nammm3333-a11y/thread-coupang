@@ -1,0 +1,422 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-12T08:00:04",
+  "stopped": false,
+  "finished_at": "2026-12-12T08:23:13"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "living.with.you1121",
+    "url": "https://www.threads.com/@living.with.you1121/post/DgtfvGPkW-A",
+    "views": 662,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jkz3s6dR9g",
+    "final_url": "https://www.coupang.com/vp/products/1429972344?itemId=8947188053&src=1139000&spec=10799999&addtag=400&ctag=1429972344&lptag=AF1909827&itime=20261212081854&pageType=PRODUCT&pageValue=1429972344&wPcid=17905526599079763164544&wRef=&wTime=20261212081854&redirect=landing&traceid=V0-101-29cac74b8d7c0b05&mcid=3b5344060c374331893ab35ebb23cbc8&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1429972344",
+    "title": "오스터-마이블렌드 호주 천연 보태니컬 비누 팜오일 코스트코 씨솔트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/f138/c82df38c32704a78780fc7a8cd4b1c007c95462962524319e59d90af8b65.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f138/c82df38c32704a78780fc7a8cd4b1c007c95462962524319e59d90af8b65.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/774b/88b66c31c0642b641fb0380f97b37c801c92ef9cffa58713221d78f247fe.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/aa62/ef0c212f7ae340c0493d0d81b137492f1f2188ce4112c5c46f5eeeae082a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jkz3s6dR9g"
+    ],
+    "image_path": "images/01_오스터-마이블렌드_호주_천연_보태니컬_비누_팜오일_코스트코_씨솔트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "chak_han_deal",
+    "url": "https://www.threads.com/@chak_han_deal/post/DgyRjcZE0Fj",
+    "views": 449,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-11",
+    "age_days": 1.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jnDh7QHVCf",
+    "final_url": "https://www.coupang.com/vp/products/4549505287?itemId=19565589925&vendorItemId=86673467117&src=1139000&spec=10799999&addtag=400&ctag=4549505287&lptag=AF9111886&itime=20261212081903&pageType=PRODUCT&pageValue=4549505287&wPcid=17905526599079763164544&wRef=&wTime=20261212081903&redirect=landing&traceid=V0-181-df9bd95e9e8cb815&mcid=52841660611542cbb77fa06af4f8c819&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "4549505287",
+    "title": "웅진 내사랑 오렌지 드링크팩",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1863813828857162-317be822-667e-4461-8740-8118ee2cc4aa.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1863813828857162-317be822-667e-4461-8740-8118ee2cc4aa.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/product/image/vendoritem/2018/12/11/3047370497/af883c8b-d3df-495c-a648-9d1e03b0e9dd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/product/image/vendoritem/2018/12/11/3047370497/02c7986a-a3e8-4f22-9b7f-ff1048041d7b.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jnDh7QHVCf"
+    ],
+    "image_path": "images/02_웅진_내사랑_오렌지_드링크팩.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "mjkim000000",
+    "url": "https://www.threads.com/@mjkim000000/post/Dgujn6FEptf",
+    "views": 182,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jlgoMecH36",
+    "final_url": "https://www.coupang.com/vp/products/7721381075?itemId=20723520546&src=1139000&spec=10799999&addtag=400&ctag=7721381075&lptag=AF6502426&itime=20261212082011&pageType=PRODUCT&pageValue=7721381075&wPcid=17905526599079763164544&wRef=&wTime=20261212082011&redirect=landing&traceid=V0-101-ab0838bb5463becc&mcid=a83fa9a3905542ff94dd0c0915813ee9&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7721381075",
+    "title": "포켓몬 눈집게 눈피카추 피카츄 눈뭉치기 눈집게 스노우볼 메이커 1p",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/89b4/d947f892eab8fe7cfc8588a3995357aaf64453edbd39a2f8d8b44a864a80.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/89b4/d947f892eab8fe7cfc8588a3995357aaf64453edbd39a2f8d8b44a864a80.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jlgoMecH36"
+    ],
+    "image_path": "images/03_포켓몬_눈집게_눈피카추_피카츄_눈뭉치기_눈집게_스노우볼_메이커_1p.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgCCSxCAf29",
+    "views": 122,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 1.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jmaRyNLbCS",
+    "final_url": "https://www.coupang.com/vp/products/7956093906?itemId=21981802606&src=1139000&spec=10799999&addtag=400&ctag=7956093906&lptag=AF3606769&itime=20261212082021&pageType=PRODUCT&pageValue=7956093906&wPcid=17905526599079763164544&wRef=&wTime=20261212082021&redirect=landing&traceid=V0-101-8ed0859b4a6eca1a&mcid=91fe38a73d434bdbb7cd8f7979a52bf3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7956093906",
+    "title": "달바 세럼 글로우 텐션 커버 쿠션 17g, 21호, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/05/27/20/3/be1a0705-8d05-46d5-8f7b-e68c70be733a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/05/27/20/3/be1a0705-8d05-46d5-8f7b-e68c70be733a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39579222446437-3fdf8766-ffa8-4fe3-8428-60e09d07bff9.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39579146262486-9e8f8090-155e-4d0b-b919-b9410ed569a2.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1287211430868411-cdb4f682-1952-406e-8846-5e2878674cdf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1920673935561381-19861956-227c-4ee6-8e6a-49eb8807e798.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39579030781343-003f4208-35af-4320-9ec7-1531602f4660.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40689099829661-bd11dcac-6cf7-47f2-a242-bfd6391ac435.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1231441009922669-a11b2120-6692-459a-94a8-2aaaee4fdaf5.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jmaRyNLbCS"
+    ],
+    "image_path": "images/04_달바_세럼_글로우_텐션_커버_쿠션_17g,_21호,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "asby_vvv",
+    "url": "https://www.threads.com/@asby_vvv/post/DguMgYoGpMw",
+    "views": 109,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1pM8nGOaq",
+    "final_url": "https://www.coupang.com/vp/products/8969415411?itemId=26260518259&src=1139000&spec=10799999&addtag=400&ctag=8969415411&lptag=AF1484324&itime=20261212082029&pageType=PRODUCT&pageValue=8969415411&wPcid=17905526599079763164544&wRef=&wTime=20261212082029&redirect=landing&traceid=V0-101-e8cf7247cdc8e7ae&mcid=511e46b63c834bdcbae61e3f17b148a0&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8969415411",
+    "title": "[백화점매장판] 살로몬 운동화 런닝화 XT-6 GTX 고어텍스 더블 블랙 실버 L47450600 + 살로몬 쇼핑백",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2e19/1705f0d1787e61275cc25042171a62688385bb2d8d36e0f1607c83956eb9.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2e19/1705f0d1787e61275cc25042171a62688385bb2d8d36e0f1607c83956eb9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0c5e/649767c9250a07b0ea116a66624285af43b84dff76dc13f0f29a0d148512.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6122/d7b6e639dc95cbc1f4b3868a5255502455bf525fcb238c4b0327f22acfc7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0da2/ea4547c4876fdc2f97000321ae489c4b1e6463e0f3a35afd79cfe8f68f30.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/195f/0c05ce05d410604cb892bdd8d31fb71e135a7a54cb5274d9cb86692fe35f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1629/5a99817ed65345ed72105dcc17b13f1ea98203f3d4fb61a3af509101b862.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d41a/bcd17f5b6d25030d6b7aa030fad89a8b8699b1f534f84983ecac09a548eb.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1pM8nGOaq"
+    ],
+    "image_path": "images/05_[백화점매장판]_살로몬_운동화_런닝화_XT-6_GTX_고어텍스_더블_블랙.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "starhouseitem",
+    "url": "https://www.threads.com/@starhouseitem/post/DgtoTFoDeac",
+    "views": 67,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jjr3fQJ3XE",
+    "final_url": "https://www.coupang.com/vp/products/9548673536?itemId=28488327305&src=1139000&spec=10799999&addtag=400&ctag=9548673536&lptag=AF1604871&itime=20261212082107&pageType=PRODUCT&pageValue=9548673536&wPcid=17905526599079763164544&wRef=&wTime=20261212082107&redirect=landing&traceid=V0-183-f2d856cf6af58eb6&mcid=994ad9659a194e45ac6d54d43e687e02&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=threads&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9548673536",
+    "title": "데스크픽 말랑쌀알 팜레스트 키보드 마우스 손목 받침대",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d349/862d5e983331dc3b9212ece10f7efb2b6a6544217d6304766853cfd62903.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d349/862d5e983331dc3b9212ece10f7efb2b6a6544217d6304766853cfd62903.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3d23/c659b2df58428ce029ce5ea36797da942939afe09a8db70c9810bcfc3bd1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a792/6d38d11a3cbddfe8f412ed86e3f11170d6d47b9e587cdfe4636b99fe63bf.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6e0e/8642127e5c5004268d0c502d56240cb10e19f4b2f5bbc4e67b05a6a615dd.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ec47/d267ca9d5bfae85f12a5db415a45c745ab5da0e32e6f2a8af9528b7ad504.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/776a/07948db2a41acb41f027be7b97eeb526bf9b676b7789be34014187f8eea6.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5dde/ae7bfed52f1c5bdf269f74f4b5b9ccb6bff41a989a7eecae518893d1b499.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5902/95cb96840cc75eb8d509c4e6b5fac36bbd00a45607170149112ffc3d8903.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jjr3fQJ3XE"
+    ],
+    "image_path": "images/06_데스크픽_말랑쌀알_팜레스트_키보드_마우스_손목_받침대.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "doongmk2",
+    "url": "https://www.threads.com/@doongmk2/post/DgtpvfdI_tV",
+    "views": 56,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jkFXnlbACi",
+    "final_url": "https://www.coupang.com/vp/products/8900273788?itemId=29200060805&vendorItemId=96120499711&src=1139000&spec=10799999&addtag=400&ctag=8900273788&lptag=AF1902605&itime=20261212082115&pageType=PRODUCT&pageValue=8900273788&wPcid=17905526599079763164544&wRef=&wTime=20261212082115&redirect=landing&traceid=V0-181-5fbd4d7ec98da4aa&mcid=8e24c27287e54975bab0275a13a5a7e1&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8900273788",
+    "title": "키텐실 샐러드팟 과일 1단 도시락통 + 소스통 + 포크 세트, 핑크라임, 3세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/95eeff1f-2a43-42a7-be8b-2b5590d63e1d288838348741372333.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/95eeff1f-2a43-42a7-be8b-2b5590d63e1d288838348741372333.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/423627401604151-91612074-1cb6-46bb-8dc6-0e21ec9c8a29.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/po5bfrkf/a6881674344e431b910c940b4658d3b5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4762259535537-132185d0-98a6-4cd4-b617-c9e2f8a6c836.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/81407086453245-21b17dd5-6880-4e0b-997b-7d10ce3761ef.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/z0shndnx/bdc37e68e64c4a66a9906971f81a296c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/7pxtcenf/0fb81e0f49bc49b4a305268c018bf013.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/wr9na4pq/ab3262c9a04344f89565d9b1184b8422.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=YnF_r2gIBvQ"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jkFXnlbACi"
+    ],
+    "image_path": "images/07_키텐실_샐러드팟_과일_1단_도시락통_+_소스통_+_포크_세트,_핑크라임,.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "platypus.33791052",
+    "url": "https://www.threads.com/@platypus.33791052/post/DguMpktGENS",
+    "views": 56,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i1oQmMjqWi",
+    "final_url": "https://www.coupang.com/vp/products/9234644524?itemId=27309255555&src=1139000&spec=10799999&addtag=400&ctag=9234644524&lptag=AF1484324&itime=20261212082123&pageType=PRODUCT&pageValue=9234644524&wPcid=17905526599079763164544&wRef=&wTime=20261212082123&redirect=landing&traceid=V0-101-9d2a97f740e431e8&mcid=4cd7360777e147b19beee873ce07a04d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9234644524",
+    "title": "오호라 내추럴 글로우 밀크시럽 네일 강화제 체리블라썸, 3개, 15ml",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/169446067971075-530dbbd5-8530-4be7-9965-538750e3f987.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/169446067971075-530dbbd5-8530-4be7-9965-538750e3f987.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/swa2ir6s/a517ecd8497e466785091b590e9af496.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/moqge54g/47fc282bf4ed40aa8f4043d27e7f125e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/bxd5aytd/23f880d9d295417594d3fe029fa72b4f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/12/10/12/0/dc790c40-2165-4e98-bd92-8c23311441f8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/12/10/12/1/3d595bdf-6f7f-44b5-9bb0-208f07c38d9b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/57014358291424-63b75f63-18d0-446c-be5b-83583eac6761.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/315751485554211-610acae3-9818-4d92-865d-5f6413076410.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i1oQmMjqWi"
+    ],
+    "image_path": "images/08_오호라_내추럴_글로우_밀크시럽_네일_강화제_체리블라썸,_3개,_15ml.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "jhjhand6451",
+    "url": "https://www.threads.com/@jhjhand6451/post/DguMxLFG-aW",
+    "views": 54,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jkuPKgvmMK",
+    "final_url": "https://www.coupang.com/vp/products/8011542256?itemId=22352360578&src=1139000&spec=10799999&addtag=400&ctag=8011542256&lptag=AF5860430&itime=20261212082201&pageType=PRODUCT&pageValue=8011542256&wPcid=17905526599079763164544&wRef=&wTime=20261212082201&redirect=landing&traceid=V0-101-7f6cfbab0a4feb13&mcid=a5b466c750474a47adc71fe097c6541a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8011542256",
+    "title": "삼성전자 0.3m 케이블 포함 C타입 PD PPS 유선 3포트 초고속 충전 보조배터리 45W",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/147d/6ab8cbe9d796e57194eafa46377cd6978d61081e86c49cc94ceb5a48ff57.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/147d/6ab8cbe9d796e57194eafa46377cd6978d61081e86c49cc94ceb5a48ff57.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/200813452218501-f11de903-b9a2-4037-95e9-cc9e39b41252.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/04/05/17/8/f1fb145d-7caf-4251-a1b6-25c03cef3fc9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/16616222289167-64313ec3-7392-4b03-95d1-a81446c30fa2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/200803505466180-202865d8-caa3-4541-8a12-4a61c70f9def.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/04/05/17/5/129e87c2-0c29-4dca-bcac-e3a94a8b390a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jkuPKgvmMK"
+    ],
+    "image_path": "images/09_삼성전자_0.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "geniusjeeoon",
+    "url": "https://www.threads.com/@geniusjeeoon/post/DguMd3yEWaH",
+    "views": 48,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jiJWxqE7Ay",
+    "final_url": "https://www.coupang.com/vp/products/8702868124?itemId=25273283140&src=1139000&spec=10799999&addtag=400&ctag=8702868124&lptag=AF8909284&itime=20261212082209&pageType=PRODUCT&pageValue=8702868124&wPcid=17905526599079763164544&wRef=&wTime=20261212082209&redirect=landing&traceid=V0-101-b1b6b48025f8c55e&mcid=362b243616f04485a46b42514f3187c6&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8702868124",
+    "title": "샤지 디스크 초미니 M.2 2230 SSD전용 인클로저 외장하드",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/02/24/11/8/38a919d9-da23-47ca-b3d0-58f546d37a37.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/02/24/11/8/38a919d9-da23-47ca-b3d0-58f546d37a37.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/02/24/11/7/ebc85c2f-2a47-42bc-a030-ee2be54590ac.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/du1rreba/b352ba28653d4ac580a6879eba2e8f5d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/63wcdmho/39b8c804680e41ffba0533847820f1d1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/yfwivgqq/b6c5350af14d401a900358fdb6fac4ac.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/02/24/11/2/a07cb3fc-e986-4487-bef0-927dac8b59c9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/465644982592495-fd80d2ab-79dd-4d3e-b624-db72fda8308e.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/465644979564700-99adc1ba-b619-4d7a-9939-aa64f123530c.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jiJWxqE7Ay"
+    ],
+    "image_path": "images/10_샤지_디스크_초미니_M.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  }
+ ]
+}
