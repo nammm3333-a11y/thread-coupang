@@ -1,0 +1,456 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-11T18:00:03",
+  "stopped": false,
+  "finished_at": "2026-12-11T18:15:42"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "living.with.you1121",
+    "url": "https://www.threads.com/@living.with.you1121/post/DgtfvGPkW-A",
+    "views": 662,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.3,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jkz3s6dR9g",
+    "final_url": "https://www.coupang.com/vp/products/1429972344?itemId=8947188053&src=1139000&spec=10799999&addtag=400&ctag=1429972344&lptag=AF1909827&itime=20261211180951&pageType=PRODUCT&pageValue=1429972344&wPcid=17905526599079763164544&wRef=&wTime=20261211180951&redirect=landing&traceid=V0-101-29cac74b8d7c0b05&mcid=65b873690efb494a98298f66443a1e0e&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1429972344",
+    "title": "오스터-마이블렌드 호주 천연 보태니컬 비누 팜오일 코스트코 씨솔트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/f138/c82df38c32704a78780fc7a8cd4b1c007c95462962524319e59d90af8b65.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f138/c82df38c32704a78780fc7a8cd4b1c007c95462962524319e59d90af8b65.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/774b/88b66c31c0642b641fb0380f97b37c801c92ef9cffa58713221d78f247fe.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/aa62/ef0c212f7ae340c0493d0d81b137492f1f2188ce4112c5c46f5eeeae082a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jkz3s6dR9g"
+    ],
+    "image_path": "images/01_오스터-마이블렌드_호주_천연_보태니컬_비누_팜오일_코스트코_씨솔트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "샤워할 때마다 바다 냄새 나는 비누라니 처음엔 반신반의했는데 써보니 거품도 풍성하고 뽀득뽀득해서 계속 쓰게 됨. 씨솔트 향이 은은해서 아침 샤워에 딱이더라. 욕실에 두기만 해도 분위기 달라짐 🌊🧼",
+    "b": "비누 하나로 이렇게 기분이 달라질 줄 몰랐음. 호주 보태니컬 성분이라 그런지 쓰고 나서 피부가 당기는 느낌이 없어서 좋더라. 민트빛 색깔도 예뻐서 욕실 비주얼도 같이 올라감 🌿"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "star.tacs",
+    "url": "https://www.threads.com/@star.tacs/post/DgtDpwiE07U",
+    "views": 587,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i10eUqtFCu",
+    "final_url": "https://www.coupang.com/vp/products/9337076782?itemId=27687716802&src=1139000&spec=10799999&addtag=400&ctag=9337076782&lptag=AF9750288&itime=20261211181004&pageType=PRODUCT&pageValue=9337076782&wPcid=17905526599079763164544&wRef=&wTime=20261211181004&redirect=landing&traceid=V0-101-c3a0c00899ca30fb&mcid=b5cc5aa9616d4ffeafcbd17fc0929c13&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9337076782",
+    "title": "2026 주식투자 무작정 따라하기 개정판",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/27/14/7/4ba0a2a6-b98e-48ce-ab0f-0192a14cda7e.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/27/14/7/4ba0a2a6-b98e-48ce-ab0f-0192a14cda7e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/162884238076903-1384b4b1-97e6-4ed7-81ca-6e2c7e65a52d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/162884254032874-594139aa-33a6-4983-9c34-4ad17bba170a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/162884237747515-af66cf9d-c0f3-41dd-ba49-fc5bb94f66b2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1107212213414844-0c880396-2e68-4990-911f-154f6cdf1ef0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/162884237747578-bb6a7e04-9958-431a-be11-da821453704e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1109630152162187-e26e15a7-4fcd-4ba7-8517-5bf47697effb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1107212220888284-7245a6e3-2f54-40da-bc77-86b6562adce0.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i10eUqtFCu"
+    ],
+    "image_path": "images/02_2026_주식투자_무작정_따라하기_개정판.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "주식 용어가 뭔지 하나도 몰라서 집어 든 책인데 진짜 쉽게 써져 있어서 중간에 막히는 느낌이 없었음. 2026 개정판이라 AI, 방위산업 테마주까지 다루고 있어서 요즘 흐름 잡는 데 도움됨. 혼자 공부하기엔 딱인 것 같음 📈",
+    "b": "차트 보면 뭔가 알 것 같으면서도 항상 헷갈렸는데 이 책 보고 나서 좀 달라짐. 사례 위주로 설명해줘서 읽으면서 고개 끄덕이게 되더라. 주린이한테 꽤 괜찮은 입문서 📚"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "moodhantem",
+    "url": "https://www.threads.com/@moodhantem/post/DgsD9z3ADtj",
+    "views": 231,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-08",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jjkCjnqaWW",
+    "final_url": "https://www.coupang.com/vp/products/9737290533?itemId=29141766950&src=1139000&spec=10799999&addtag=400&ctag=9737290533&lptag=AF9636230&itime=20261211181013&pageType=PRODUCT&pageValue=9737290533&wPcid=17905526599079763164544&wRef=&wTime=20261211181013&redirect=landing&traceid=V0-101-2e8627c8e8e67d0a&mcid=1cee00494c6c43cfaa05f697ca54a3bb&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9737290533",
+    "title": "[욤킷] 차량용 시트 틈새 수납함 콘솔 사이드포켓 2P 세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/19b5/2a94096ec694a58304568295eb0de57af163ac5842e6318643b6cffe1549.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/19b5/2a94096ec694a58304568295eb0de57af163ac5842e6318643b6cffe1549.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b192/a48bc738f325af57afeb0fab033c375da1474427b1fcf7f9778bf26c777d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2bef/9cf640c0eb49a5b80f47565f9104346e18d7a7edeb1fc243e11c4c1a89cd.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/36e0/6177dd348ba29f1760165bdc088a84be3e3de68efa9057ed240eb16f9f7f.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b6c0/cf74279e162d81c05e6ad7f3012e9b6af152c1a2982ebd8bc7eee4aa8037.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d908/e9283f02cbe5572f5c17f9ed613739629b9ef109b3e2bcdc3fb3ef9663f9.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e395/735c0f67604b68b587bd140ead8b27217f4a0ac9a618cf1f14284b5a0435.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jjkCjnqaWW"
+    ],
+    "image_path": "images/03_[욤킷]_차량용_시트_틈새_수납함_콘솔_사이드포켓_2P_세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "운전하다가 카드나 동전이 시트 틈에 빠질 때마다 얼마나 스트레스였는지 몰라... 이거 꽂고 나서 그 짜증이 완전 사라짐. 가죽 소재라 차 안에 있어도 전혀 튀지 않음 🚗",
+    "b": "시트 틈 수납함인데 음료컵 꽂는 자리까지 있어서 활용도가 생각보다 높더라. 2개 세트라 운전석 조수석 양쪽 다 쓸 수 있고, 없었을 때로 돌아가기 싫음. 차 안이 훨씬 깔끔해짐 🖤"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "hot_itemnote",
+    "url": "https://www.threads.com/@hot_itemnote/post/DgsA-qDk0Hm",
+    "views": 195,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-08",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jcdPJ5Y6Ka",
+    "final_url": "https://www.coupang.com/vp/products/9784543084?itemId=29294343228&vendorItemId=96210307578&src=1191000&spec=10999999&addtag=400&ctag=9784543084&lptag=CFM24969329&itime=20261211181022&pageType=PRODUCT&pageValue=9784543084&wPcid=17905526599079763164544&wRef=&wTime=20261211181022&redirect=landing&abTestInfo=&mcid=2b3245bd1069443f8508def95af7bab8&sharesource=sharebutton&style=&isshortened=Y&settlement=N",
+    "product_id": "9784543084",
+    "title": "신발 뒤꿈치 수선패드 6p 반달형 운동화 구두 로퍼 뒤축 까짐 헤짐 부착형 간편한 보수 패치 신발안쪽 마모 덧댐 발뒤꿈치 쓸림 보호 쿠션, 1세트, 블랙",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c6bf/2a45932b0725fea3aeffb6e489258f1a8fc69f7331b53d24828314978da8.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c6bf/2a45932b0725fea3aeffb6e489258f1a8fc69f7331b53d24828314978da8.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jcdPJ5Y6Ka"
+    ],
+    "image_path": "images/04_신발_뒤꿈치_수선패드_6p_반달형_운동화_구두_로퍼_뒤축_까짐_헤짐_부착.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아끼는 운동화 뒤꿈치가 까져서 버릴까 고민했는데 이 패드 붙이고 살려냄. 붙이기도 어렵지 않고 떨어지지도 않아서 그냥 계속 신게 되더라. 발뒤꿈치 쓸림도 한결 나아짐 👟",
+    "b": "로퍼 뒤축이 헤져서 반쯤 포기했었는데 이 패드 붙이고 다시 꺼냄. 6개들이라 여러 켤레 돌려 쓸 수 있어서 활용도 꽤 되더라. 신발 오래 신고 싶은 사람한테 진짜 유용함 🖤"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgCCSxCAf29",
+    "views": 122,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 1.3,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jmaRyNLbCS",
+    "final_url": "https://www.coupang.com/vp/products/7956093906?itemId=21981802606&src=1139000&spec=10799999&addtag=400&ctag=7956093906&lptag=AF3606769&itime=20261211181030&pageType=PRODUCT&pageValue=7956093906&wPcid=17905526599079763164544&wRef=&wTime=20261211181030&redirect=landing&traceid=V0-101-8ed0859b4a6eca1a&mcid=1f80df8dedc94ccdb257c1f9dd00e3a3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7956093906",
+    "title": "달바 세럼 글로우 텐션 커버 쿠션 17g, 21호, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/05/27/20/3/be1a0705-8d05-46d5-8f7b-e68c70be733a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/05/27/20/3/be1a0705-8d05-46d5-8f7b-e68c70be733a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39579222446437-3fdf8766-ffa8-4fe3-8428-60e09d07bff9.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39579146262486-9e8f8090-155e-4d0b-b919-b9410ed569a2.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1287211430868411-cdb4f682-1952-406e-8846-5e2878674cdf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1920673935561381-19861956-227c-4ee6-8e6a-49eb8807e798.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39579030781343-003f4208-35af-4320-9ec7-1531602f4660.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40689099829661-bd11dcac-6cf7-47f2-a242-bfd6391ac435.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1231441009922669-a11b2120-6692-459a-94a8-2aaaee4fdaf5.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jmaRyNLbCS"
+    ],
+    "image_path": "images/05_달바_세럼_글로우_텐션_커버_쿠션_17g,_21호,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아침에 급하게 쿠션 하나로 끝낼 때 이게 떠 보이지 않아서 좋더라. 세럼 쿠션이라 그런지 발랐을 때 답답하지 않고 가볍게 마무리됨. 케이스도 고급스러워서 가방에서 꺼낼 때 기분 좋음 ✨",
+    "b": "쿠션 여러 개 써봤는데 이건 발색이 너무 떡지지 않아서 자연스럽게 쓰기 좋음. 오후에도 그렇게 심하게 무너지지 않아서 덜 신경 쓰이더라. 달바 제품 중에 제일 자주 손이 가는 것 같음 🤍"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "starhouseitem",
+    "url": "https://www.threads.com/@starhouseitem/post/DgtoTFoDeac",
+    "views": 67,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jjr3fQJ3XE",
+    "final_url": "https://www.coupang.com/vp/products/9548673536?itemId=28488327305&src=1139000&spec=10799999&addtag=400&ctag=9548673536&lptag=AF1604871&itime=20261211181038&pageType=PRODUCT&pageValue=9548673536&wPcid=17905526599079763164544&wRef=&wTime=20261211181038&redirect=landing&traceid=V0-183-f2d856cf6af58eb6&mcid=848ee71f58014848adcd38b558a58d09&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=threads&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9548673536",
+    "title": "데스크픽 말랑쌀알 팜레스트 키보드 마우스 손목 받침대",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d349/862d5e983331dc3b9212ece10f7efb2b6a6544217d6304766853cfd62903.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d349/862d5e983331dc3b9212ece10f7efb2b6a6544217d6304766853cfd62903.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3d23/c659b2df58428ce029ce5ea36797da942939afe09a8db70c9810bcfc3bd1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a792/6d38d11a3cbddfe8f412ed86e3f11170d6d47b9e587cdfe4636b99fe63bf.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6e0e/8642127e5c5004268d0c502d56240cb10e19f4b2f5bbc4e67b05a6a615dd.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ec47/d267ca9d5bfae85f12a5db415a45c745ab5da0e32e6f2a8af9528b7ad504.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/776a/07948db2a41acb41f027be7b97eeb526bf9b676b7789be34014187f8eea6.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5dde/ae7bfed52f1c5bdf269f74f4b5b9ccb6bff41a989a7eecae518893d1b499.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5902/95cb96840cc75eb8d509c4e6b5fac36bbd00a45607170149112ffc3d8903.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jjr3fQJ3XE"
+    ],
+    "image_path": "images/06_데스크픽_말랑쌀알_팜레스트_키보드_마우스_손목_받침대.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "타이핑 오래 하면 손목이 뻐근했는데 이거 올려두고 나서 훨씬 나음. 쌀알처럼 말랑한 감촉이 소름 돋게 좋아서 괜히 자꾸 만지게 됨. 책상 위에 있으면 비주얼도 깔끔함 🤍",
+    "b": "하루 종일 컴퓨터 앞에 앉아있는데 손목 받침대가 이렇게 말랑할 수 있구나 싶었음. 자리에 앉으면 자연스럽게 손이 가고, 없었을 때로 돌아가기 싫더라. 마우스 받침이랑 세트로 쓰면 딱임 🖱️"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "doongmk2",
+    "url": "https://www.threads.com/@doongmk2/post/DgtpvfdI_tV",
+    "views": 56,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jkFXnlbACi",
+    "final_url": "https://www.coupang.com/vp/products/8900273788?itemId=29200060805&vendorItemId=96120499711&src=1139000&spec=10799999&addtag=400&ctag=8900273788&lptag=AF1902605&itime=20261211181048&pageType=PRODUCT&pageValue=8900273788&wPcid=17905526599079763164544&wRef=&wTime=20261211181048&redirect=landing&traceid=V0-181-5fbd4d7ec98da4aa&mcid=5e78aed6fa1d4739af635737e5866e01&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8900273788",
+    "title": "키텐실 샐러드팟 과일 1단 도시락통 + 소스통 + 포크 세트, 핑크라임, 3세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/95eeff1f-2a43-42a7-be8b-2b5590d63e1d288838348741372333.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/95eeff1f-2a43-42a7-be8b-2b5590d63e1d288838348741372333.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/423627401604151-91612074-1cb6-46bb-8dc6-0e21ec9c8a29.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/po5bfrkf/a6881674344e431b910c940b4658d3b5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4762259535537-132185d0-98a6-4cd4-b617-c9e2f8a6c836.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/81407086453245-21b17dd5-6880-4e0b-997b-7d10ce3761ef.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/z0shndnx/bdc37e68e64c4a66a9906971f81a296c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/7pxtcenf/0fb81e0f49bc49b4a305268c018bf013.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/wr9na4pq/ab3262c9a04344f89565d9b1184b8422.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=YnF_r2gIBvQ"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jkFXnlbACi"
+    ],
+    "image_path": "images/07_키텐실_샐러드팟_과일_1단_도시락통_+_소스통_+_포크_세트,_핑크라임,.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "과일 싸갈 때 항상 지퍼백 썼는데 이거 쓰고 나서 그게 좀 민망해짐. 소스통이랑 포크까지 세트라 그냥 담아서 가방에 넣기만 하면 돼서 너무 편함. 핑크라임 색깔이 진짜 귀여움 🍓",
+    "b": "사무실에 과일 들고 다니기 애매했는데 이 통 쓰고 나서 도시락 싸는 게 습관이 됨. 뚜껑 열기도 편하고 세척도 어렵지 않아서 매일 꺼내 씀. 없던 도시락 루틴이 생겨버림 🌿"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "di_stella09",
+    "url": "https://www.threads.com/@di_stella09/post/Dgr0GJ4Ek9w",
+    "views": 54,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-08",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jjuuxX6X5o",
+    "final_url": "https://www.coupang.com/vp/products/7355586558?itemId=26060440349&vendorItemId=91924207849&src=1191000&spec=10999999&addtag=400&ctag=7355586558&lptag=CFM94526459&itime=20261211181057&pageType=PRODUCT&pageValue=7355586558&wPcid=17905526599079763164544&wRef=&wTime=20261211181057&redirect=landing&abTestInfo=&mcid=406f14564a2a4fbd88b988e2fe79f6d6&sharesource=sharebutton&style=&isshortened=Y&settlement=N",
+    "product_id": "7355586558",
+    "title": "비비베르데 유기농 렌틸콩, 400g, 5개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/ffcb/6203c537748e15297978ea77ea785bf6d1d9568133b928b35a814aaeb405.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ffcb/6203c537748e15297978ea77ea785bf6d1d9568133b928b35a814aaeb405.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0abd/ee8366109b66f23c2df82ae3466746ced4e301a22572cc14e18ac99a655e.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jjuuxX6X5o"
+    ],
+    "image_path": "images/08_비비베르데_유기농_렌틸콩,_400g,_5개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "렌틸콩 먹어보려고 여러 번 사놓고 귀찮아서 방치했는데 캔이라서 따로 불릴 필요 없이 바로 열어 쓸 수 있음. 고소하고 담백해서 샐러드에 얹거나 밥 지을 때 같이 넣게 됨. 활용도가 생각보다 높더라 🫘",
+    "b": "건강하게 먹고 싶어서 집어 들었는데 캔이라서 진짜 꾸준히 쓰게 됨. 볶음밥이나 수프에 그냥 넣으면 돼서 요리 귀찮을 때도 활용하기 편함. 렌틸콩 처음인데 이 정도면 계속 살 것 같음 🌱"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "geniusjeeoon",
+    "url": "https://www.threads.com/@geniusjeeoon/post/DguMd3yEWaH",
+    "views": 48,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jiJWxqE7Ay",
+    "final_url": "https://www.coupang.com/vp/products/8702868124?itemId=25273283140&src=1139000&spec=10799999&addtag=400&ctag=8702868124&lptag=AF8909284&itime=20261211181138&pageType=PRODUCT&pageValue=8702868124&wPcid=17905526599079763164544&wRef=&wTime=20261211181138&redirect=landing&traceid=V0-101-b1b6b48025f8c55e&mcid=73e96b32347b49b080921dbacc042598&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8702868124",
+    "title": "샤지 디스크 초미니 M.2 2230 SSD전용 인클로저 외장하드",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/02/24/11/8/38a919d9-da23-47ca-b3d0-58f546d37a37.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/02/24/11/8/38a919d9-da23-47ca-b3d0-58f546d37a37.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/02/24/11/7/ebc85c2f-2a47-42bc-a030-ee2be54590ac.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/du1rreba/b352ba28653d4ac580a6879eba2e8f5d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/63wcdmho/39b8c804680e41ffba0533847820f1d1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/yfwivgqq/b6c5350af14d401a900358fdb6fac4ac.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/02/24/11/2/a07cb3fc-e986-4487-bef0-927dac8b59c9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/465644982592495-fd80d2ab-79dd-4d3e-b624-db72fda8308e.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/465644979564700-99adc1ba-b619-4d7a-9939-aa64f123530c.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jiJWxqE7Ay"
+    ],
+    "image_path": "images/09_샤지_디스크_초미니_M.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "노트북에서 빼낸 SSD를 외장으로 쓰고 싶었는데 이 인클로저 진짜 작아서 깜짝 놀람. 꽂자마자 바로 인식되고 주머니에 넣어도 모를 만큼 가벼움. 노란색이라 잃어버릴 걱정도 없음 💛",
+    "b": "M.2 2230 사이즈라 맞는 인클로저 찾기 힘들었는데 이건 딱 맞음. 케이블도 달려 있어서 별도로 챙길 것 없이 그냥 꽂으면 돼서 편함. 맨날 가방에 넣고 다니게 됨 ⚡"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "chottalle",
+    "url": "https://www.threads.com/@chottalle/post/DgtA6Zvghkr",
+    "views": 47,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jdGa9GBzLE",
+    "final_url": "https://www.coupang.com/vp/products/9743312023?itemId=29164755249&src=1139000&spec=10799999&addtag=400&ctag=9743312023&lptag=AF9572192&itime=20261211181145&pageType=PRODUCT&pageValue=9743312023&wPcid=17905526599079763164544&wRef=&wTime=20261211181145&redirect=landing&traceid=V0-101-54b4c64e4cc13b3b&mcid=8d7145ff28e64e8595989ce74dba1f0f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9743312023",
+    "title": "서주 말랑한 고양이 발바닥 모양 젤리 집사야 나 여깄다냥 젤리 젤리 선물세트 대용량 젤리 개별포장 젤리, 1세트, 336g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e72b/1a449abf5183c1c46e5218781a7e81eaaf153296a369eefefaa2139d72fe.PNG",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e72b/1a449abf5183c1c46e5218781a7e81eaaf153296a369eefefaa2139d72fe.PNG"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jdGa9GBzLE"
+    ],
+    "image_path": "images/10_서주_말랑한_고양이_발바닥_모양_젤리_집사야_나_여깄다냥_젤리_젤리_선물.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "고양이 발바닥 모양인 거 보자마자 집어 들었는데 진짜 말랑하고 귀여워서 혼자 먹기 아까움. 복숭아, 포도 맛 섞여 있어서 먹는 재미가 있더라. 개별 포장이라 조금씩 꺼내 먹기 딱 좋음 🐾",
+    "b": "집사 친구한테 선물로 사줬더니 반응이 진짜 좋았음. 발바닥 모양이 디테일하게 잘 돼 있어서 귀엽고, 말랑한 식감이 중독성 있더라. 나도 결국 한 봉지 더 뜯어버림 😸"
+   }
+  }
+ ]
+}
