@@ -1,0 +1,424 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-12T18:00:03",
+  "stopped": false,
+  "finished_at": "2026-12-12T18:20:50"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "chak_han_deal",
+    "url": "https://www.threads.com/@chak_han_deal/post/DgxP2eXkVD4",
+    "views": 723,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 1.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jmZUyDXDIi",
+    "final_url": "https://www.coupang.com/vp/products/9304032433?itemId=23695638878&vendorItemId=91009003594&src=1139000&spec=10799999&addtag=400&ctag=9304032433&lptag=AF9111886&itime=20261212181555&pageType=PRODUCT&pageValue=9304032433&wPcid=17905526599079763164544&wRef=&wTime=20261212181555&redirect=landing&traceid=V0-181-a3bed459deb690e6&mcid=d24045fe78e0446c867d8da3e2c1abbe&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9304032433",
+    "title": "세타필 모이스춰라이징 크림, 226g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/92528426018638-c25c88dc-acff-41cd-aca8-4dab45c3e12c.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/92528426018638-c25c88dc-acff-41cd-aca8-4dab45c3e12c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1615688774797300-ea3af476-e690-49b3-818b-ddf9d6cd91fb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1615688871135949-c7f0c001-078b-4586-9e9d-74d0eea1da4b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1615688789713589-c613bfec-4315-4263-8b1e-ec63ea1200c3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2571694586386-d595ab79-425e-4aa2-adbb-8677e21f315b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/92540764086717-8fad2d2e-93c0-4400-aa6d-77dea9834d68.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/83047447339892-e34f0521-2f02-4dcd-a713-fa4d2408a1ce.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jmZUyDXDIi"
+    ],
+    "image_path": "images/01_세타필_모이스춰라이징_크림,_226g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "mjkim000000",
+    "url": "https://www.threads.com/@mjkim000000/post/Dgujn6FEptf",
+    "views": 182,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jlgoMecH36",
+    "final_url": "https://www.coupang.com/vp/products/7721381075?itemId=20723520546&src=1139000&spec=10799999&addtag=400&ctag=7721381075&lptag=AF6502426&itime=20261212181636&pageType=PRODUCT&pageValue=7721381075&wPcid=17905526599079763164544&wRef=&wTime=20261212181636&redirect=landing&traceid=V0-101-ab0838bb5463becc&mcid=97992e965634402c8594113a43e8f2ac&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7721381075",
+    "title": "포켓몬 눈집게 눈피카추 피카츄 눈뭉치기 눈집게 스노우볼 메이커 1p",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/89b4/d947f892eab8fe7cfc8588a3995357aaf64453edbd39a2f8d8b44a864a80.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/89b4/d947f892eab8fe7cfc8588a3995357aaf64453edbd39a2f8d8b44a864a80.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jlgoMecH36"
+    ],
+    "image_path": "images/02_포켓몬_눈집게_눈피카추_피카츄_눈뭉치기_눈집게_스노우볼_메이커_1p.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 1.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jmaRyNLbCS",
+    "final_url": "https://www.coupang.com/vp/products/7956093906?itemId=21981802606&src=1139000&spec=10799999&addtag=400&ctag=7956093906&lptag=AF3606769&itime=20261212181643&pageType=PRODUCT&pageValue=7956093906&wPcid=17905526599079763164544&wRef=&wTime=20261212181643&redirect=landing&traceid=V0-101-8ed0859b4a6eca1a&mcid=ec1448980481497c80ed4457def44c4d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7956093906",
+    "title": "달바 세럼 글로우 텐션 커버 쿠션 17g, 21호, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/05/27/20/3/be1a0705-8d05-46d5-8f7b-e68c70be733a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/05/27/20/3/be1a0705-8d05-46d5-8f7b-e68c70be733a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39579222446437-3fdf8766-ffa8-4fe3-8428-60e09d07bff9.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39579146262486-9e8f8090-155e-4d0b-b919-b9410ed569a2.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1287211430868411-cdb4f682-1952-406e-8846-5e2878674cdf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1920673935561381-19861956-227c-4ee6-8e6a-49eb8807e798.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39579030781343-003f4208-35af-4320-9ec7-1531602f4660.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40689099829661-bd11dcac-6cf7-47f2-a242-bfd6391ac435.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1231441009922669-a11b2120-6692-459a-94a8-2aaaee4fdaf5.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jmaRyNLbCS"
+    ],
+    "image_path": "images/03_달바_세럼_글로우_텐션_커버_쿠션_17g,_21호,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "ksj7900",
+    "url": "https://www.threads.com/@ksj7900/post/Dgwo9gRDvJm",
+    "views": 64,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 2.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jmBvhkDX0m",
+    "final_url": "https://www.coupang.com/vp/products/9814932413?itemId=29395133306&vendorItemId=96306268168&src=1139000&spec=10799999&addtag=400&ctag=9814932413&lptag=AF4635479&itime=20261212181721&pageType=PRODUCT&pageValue=9814932413&wPcid=17905526599079763164544&wRef=&wTime=20261212181721&redirect=landing&traceid=V0-181-db514af2ec1de595&mcid=36f945ba68644d3d92ba56ab745e9afc&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9814932413",
+    "title": "캔디형 먼지떨이 의용 보푸라기 제거기 긁기 겸용 세척 가능 미니 휴대용 먼지 제거 털 제거기, 1개, 분홍색",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8897/993a067d53aef92649469b25a4996a7c80804a08b0f015280af817b62789.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8897/993a067d53aef92649469b25a4996a7c80804a08b0f015280af817b62789.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9405/a83b95e02808fd4f59fa37c27d7341ca338e227b6122ff0efbbd535e866a.jpeg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/94d4/4906ba945b5f6f97337363ea74d392ae31a4c4027a6a153db1e1ab02657a.jpeg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8758/8ca5e9644b56c4eac306fde33a349ce768b66796561d0f0133f6f616da7e.jpeg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9a26/1b94c8140622846e1b434a9dd8bf72cc9474027ee1194a4a4bc835a68ab7.jpeg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8c1f/ab9986f380c06778fef61bc218d30755d56f1363b6ff7fbb0acdde457c18.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jmBvhkDX0m"
+    ],
+    "image_path": "images/04_캔디형_먼지떨이_의용_보푸라기_제거기_긁기_겸용_세척_가능_미니_휴대용_.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "maru.youjin336",
+    "url": "https://www.threads.com/@maru.youjin336/post/Dgwtj3_Gc86",
+    "views": 52,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jj7SHo3bI4",
+    "final_url": "https://www.coupang.com/vp/products/9766119770?itemId=29230092897&src=1139000&spec=10799999&addtag=400&ctag=9766119770&lptag=AF1360837&itime=20261212181800&pageType=PRODUCT&pageValue=9766119770&wPcid=17905526599079763164544&wRef=&wTime=20261212181800&redirect=landing&traceid=V0-183-2431abd121d66140&mcid=8dac22948b8043148c8fa3c107304a8a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9766119770",
+    "title": "null - BB/CC크림",
+    "image_url": "https://image10.coupangcdn.com/image/mobile/v3/img_fb_like.png",
+    "gallery": [],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jj7SHo3bI4"
+    ],
+    "image_path": "images/05_null_-_BB_CC크림.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "ggultem2ya",
+    "url": "https://www.threads.com/@ggultem2ya/post/DgwQ7E0jB8z",
+    "views": 52,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jmlUqfxrzw",
+    "final_url": "https://www.coupang.com/vp/products/8059364752?itemId=22634263413&src=1139000&spec=10799999&addtag=400&ctag=8059364752&lptag=AF4433624&itime=20261212181834&pageType=PRODUCT&pageValue=8059364752&wPcid=17905526599079763164544&wRef=&wTime=20261212181834&redirect=landing&traceid=V0-101-8c9ba83b015710f2&mcid=0a1bbf699710499781e48299e4572988&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8059364752",
+    "title": "페넬로페 프르미에 마누카 아기물티슈 캡형",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1422052402559538-762c007c-29f0-4b0e-a88b-c3763dc8d597.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1422052402559538-762c007c-29f0-4b0e-a88b-c3763dc8d597.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/11008266180772-df36c758-55b3-48f1-b28a-e8e29f3115d4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/11008264883232-a93e1036-6aa9-4305-925c-04ce850ad5f5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/47358226988273-9cac9038-b26f-4a35-826c-2d1f6de7f67a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/47358232628634-1cb2575e-d0f1-4681-831c-67f4a64b55f4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13217894912065-deb1d874-87f3-4bb6-a545-cc03aa2d12b5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/47358258834590-1a97d0db-8eeb-4604-a4eb-f46485149a1d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/11008275716517-760863c7-4992-442d-8a07-5618dd89bbdc.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jmlUqfxrzw",
+     "https://link.coupang.com/a/jmlP7Qcbu0",
+     "https://link.coupang.com/a/jmlRFybWoe",
+     "https://link.coupang.com/a/jmlVvPLZHU",
+     "https://link.coupang.com/a/jmlXgqqRhI"
+    ],
+    "image_path": "images/06_페넬로페_프르미에_마누카_아기물티슈_캡형.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "racertony007",
+    "url": "https://www.threads.com/@racertony007/post/DgxG8hJE-Tz",
+    "views": 51,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 1.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jjKfwWvgLA",
+    "final_url": "https://www.coupang.com/vp/products/8844776597?itemId=25780705359&src=1139000&spec=10799999&addtag=400&ctag=8844776597&lptag=AF6259305&itime=20261212181842&pageType=PRODUCT&pageValue=8844776597&wPcid=17905526599079763164544&wRef=&wTime=20261212181842&redirect=landing&traceid=V0-101-7431cfa24dee1024&mcid=b88deca091c047409ee4fe020cbb81c5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8844776597",
+    "title": "엔더 잘붙는 전선정리 고정 클립, 30개, 투명",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/06/16/17/3/1f2e9a33-d393-4585-bcaf-a104687884a0.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/06/16/17/3/1f2e9a33-d393-4585-bcaf-a104687884a0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/06/16/18/4/cdaf7c82-cc6b-4268-b00b-fad9847ec4e7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/330662824594669-3da5c0db-37d9-47ad-9b46-31a96345abef.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/245140639499537-15d0a58e-4081-4404-b0e8-a6b8dcedf675.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/245140718006684-072899b1-68fb-4ce0-8bc0-0795d56f1d17.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/06/16/18/6/a6f0a632-e965-44fd-a4a5-784d9c71642c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/330645389467782-ae1c961b-1fcb-4af3-808f-3b18e91fc2ba.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/06/16/18/4/54da2868-ce8d-489d-8eda-f1d15f67c4ad.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jjKfwWvgLA"
+    ],
+    "image_path": "images/07_엔더_잘붙는_전선정리_고정_클립,_30개,_투명.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "johnna_guksan",
+    "url": "https://www.threads.com/@johnna_guksan/post/DgwPyp2ERHp",
+    "views": 42,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/inGPkftsmy",
+    "final_url": "https://www.coupang.com/vp/products/2250438861?src=1139000&spec=10799999&addtag=400&ctag=2250438861&lptag=AF4001986&itime=20261212181849&pageType=PRODUCT&pageValue=2250438861&wPcid=17905526599079763164544&wRef=&wTime=20261212181849&redirect=landing&traceid=V0-181-8c2bd697b7ae61bf&mcid=50ed3bc125f44c279601ccc301dcc9c5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "2250438861",
+    "title": "도미솔식품 절임배추 6.5kg + 김장전용 중부식 양념",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5904598976456-75c758b9-e13c-43e6-b0fb-5ae9f95d35e3.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/5904598976456-75c758b9-e13c-43e6-b0fb-5ae9f95d35e3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/23213348653809-c08accd4-df48-4178-8872-86be6328d5a7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/287582887590785-3691281c-a6fd-47d2-b0b2-5016fb5076c1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/287585941452822-a6ee6521-cc31-4942-938e-0428096d0395.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/18839073671738-2a045abd-53e5-482a-95fd-b576b123dba3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/5510679691883-23a184c2-8c0c-41f8-8135-483683e1eeb8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/18855220547728-f116b53c-7ed5-4420-a748-5ab08f435761.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/287613725296252-ec5e4083-0e1a-458e-8191-805ef28bb25f.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/inGPkftsmy"
+    ],
+    "image_path": "images/08_도미솔식품_절임배추_6.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "mood.sunny",
+    "url": "https://www.threads.com/@mood.sunny/post/Dgwvig8mcyn",
+    "views": 38,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-10",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jmFOOwyKUS",
+    "final_url": "https://www.coupang.com/vp/products/9670640433?src=1139000&spec=10799999&addtag=400&ctag=9670640433&lptag=AF5617534&itime=20261212181927&pageType=PRODUCT&pageValue=9670640433&wPcid=17905526599079763164544&wRef=&wTime=20261212181927&redirect=landing&traceid=V0-183-a45cdfb27ae468e2&mcid=050d4113bfae4db28822b90787f999e1&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9670640433",
+    "title": "키루에 투명창 서랍 다용도 펜트리 수납 정리함 리빙박스 서랍 정리함 수납함 팬트리 정리함, 투명, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6579/29b82a6bc54ca1f15fdf75d28f7b695730c54c7e7269fbfef839fa375972.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6579/29b82a6bc54ca1f15fdf75d28f7b695730c54c7e7269fbfef839fa375972.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a511/fa3c9ae4a9b6537202ac75171e23fd83be295fa77f87aeda7d8a8d4d92cd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5be4/39f9d66a9fad818f0bce58e62436edeabfcfdfbd4ff306aaef0dd8eb2a48.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1c22/c218b3b5451c5a73c374a308a8a48e3130d7397fa88fce3fa35d4239d611.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/493c/6c1b3c4bb9190b6ea43021602a342f0c8af4e5e694d5fc353d611cea0df6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ef31/ae1367bd4778c3e7cc8e69af163d5fe5a285192ada1fb4fcfcf44ee99a75.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b366/60da04d2b85f2fd149e09754b49ab948bc0cc66daf1d40dcc8e1f4ddeff4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2eaf/aca92329443aac280275a3ba4f66d76710fc6ae58a72fc718e6c9afff37f.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jmFOOwyKUS"
+    ],
+    "image_path": "images/09_키루에_투명창_서랍_다용도_펜트리_수납_정리함_리빙박스_서랍_정리함_수납.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "pickandrichtem",
+    "url": "https://www.threads.com/@pickandrichtem/post/DgunlNVk3dO",
+    "views": 36,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-09",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5347846&pageKey=9136175999&itemId=26888674278&vendorItemId=95659756260&traceid=V0-153-a46d1ac7a4b8b701&requestid=20261209202925419275835777&token=31850C%7CGM&pt=0&slot=2",
+    "final_url": "https://www.coupang.com/vp/products/9136175999?itemId=26888674278&vendorItemId=95659756260&src=1139000&spec=10799999&addtag=400&ctag=9136175999&lptag=AF5347846&itime=20261212181935&pageType=PRODUCT&pageValue=9136175999&wPcid=17905526599079763164544&wRef=&wTime=20261212181935&redirect=landing&traceid=V0-153-a46d1ac7a4b8b701&mcid=4c00c5993b8546bca97b642e53d3f7fa&pt=0&campaignid=&clickBeacon=&imgsize=&slot=2&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=31850C%7CGM&impressionid=&requestid=20261209202925419275835777&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9136175999",
+    "title": "laderive 자동차 트렁크 정리 수납함 폴딩형 차량용 정리함",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/4120/a0538ca3a9d926535880dc6d15199cc9da8d6b6a7bd1adc6163c6f57c10c.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4120/a0538ca3a9d926535880dc6d15199cc9da8d6b6a7bd1adc6163c6f57c10c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8861/4fcf84f23642fd4d73e28bf47c8fc0ce5013cc4339bc17560e8af3cd64fb.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ceb1/d5a9393fa2b6513da96eeb16add83b77a911dc942cd3b552cba65dc3030d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5e62/5f8c1c2da225ab7b83f0f35b0c55011b624eacd6ba8bb3c16e03ec0444c1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ebb1/d5a58b2bac17083453dc9569a768008117aa0248cb71c5bc39b50425b88c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a8b6/22640498bfe4a1492dfc291535db3f563dd19d0d40e1cf150cced696268b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d492/68a8c1790dca64b3affb1737a4e13d55d60b930db58a80238d1df7d640a1.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/re/AFFSDP?lptag=AF5347846&pageKey=9136175999&itemId=26888674278&vendorItemId=95659756260&traceid=V0-153-a46d1ac7a4b8b701&requestid=20261209202925419275835777&token=31850C%7CGM&pt=0&slot=2"
+    ],
+    "image_path": "images/10_laderive_자동차_트렁크_정리_수납함_폴딩형_차량용_정리함.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore"
+  }
+ ]
+}
