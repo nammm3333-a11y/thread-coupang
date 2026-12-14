@@ -1,0 +1,462 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-15T08:00:04",
+  "stopped": false,
+  "finished_at": "2026-12-15T08:24:41"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "tlrhfrkskel",
+    "url": "https://www.threads.com/@tlrhfrkskel/post/Dg1WqHVFjR3",
+    "views": 7600,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-12",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jjcitwQvuK",
+    "final_url": "https://www.coupang.com/vp/products/9400687912?itemId=27923211425&src=1139000&spec=10799999&addtag=400&ctag=9400687912&lptag=AF1718864&itime=20261215081842&pageType=PRODUCT&pageValue=9400687912&wPcid=17905526599079763164544&wRef=&wTime=20261215081842&redirect=landing&traceid=V0-101-c076d4e5daea5792&mcid=5633be0d526e4e4ab685822a623bd991&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9400687912",
+    "title": "스미스필드 크림 치즈",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/252693479471744-b28c11ed-31ff-46fa-a2b5-3d659d55ac1a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/252693479471744-b28c11ed-31ff-46fa-a2b5-3d659d55ac1a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/249642258811999-8a2e6390-6804-497b-8aab-3b71eb26314d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/249642271205793-83e74821-dc9c-4fc5-8c9b-1349154a16c9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/529846665777370-67d0b920-6a62-4d7a-af84-61cb680fa15a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/249642254206467-cfd77730-0112-4656-986c-829472827a57.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jjcitwQvuK"
+    ],
+    "image_path": "images/01_스미스필드_크림_치즈.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "베이글에 이거 발라먹는 아침이 생겨서 요즘 출근이 나쁘지 않음... 텍스처 엄청 부드러워서 빵에 잘 펴지고 고소한 맛이 진해. 카페 굳이 안 가도 될 것 같음 🥯",
+    "b": "크림치즈 파스타 만들려고 샀다가 그냥 크래커에 올려먹는 게 너무 맛있어서 크래커만 계속 사고 있음 ㅋㅋ 한 번 열면 금방 없어지는 양이 문제인데 그게 또 맛있다는 거잖아 🧀"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "hajs1237",
+    "url": "https://www.threads.com/@hajs1237/post/Dg3aPfOE0WB",
+    "views": 6400,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jqT77wA44G",
+    "final_url": "https://www.coupang.com/vp/products/8550093642?itemId=23408241410&src=1139000&spec=10799999&addtag=400&ctag=8550093642&lptag=AF2970278&itime=20261215081850&pageType=PRODUCT&pageValue=8550093642&wPcid=17905526599079763164544&wRef=&wTime=20261215081850&redirect=landing&traceid=V0-101-479e52b226a9b4a1&mcid=98bc5b8cd7004d36808896485d52974d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8550093642",
+    "title": "투쿨포스쿨 아트클래스 프로타주 펜슬, 09쉬어누드, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/1055/7cbafe3009d6e872e2507bda21c973f7781b49f2997cba69179aadb6654f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1055/7cbafe3009d6e872e2507bda21c973f7781b49f2997cba69179aadb6654f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1997776678253108-ebb0a670-7b9e-408e-b7d9-b9a22fd27059.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/183533939939561-0c29cd48-be16-4d4a-aed6-1724a4dea917.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1845898851328736-656bf0b1-cad1-4156-be25-1c3f06278848.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/415314953884986-8b243fb8-8643-4a8d-8f7b-9a08b9ddba75.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1997776642159254-10a68d53-0ca5-49d4-86b5-bdcba6eb5ca4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/415314956169231-bfd867c9-37a8-415a-a4df-c7686e5c0534.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1845661703952403-f8b795e5-6edd-4165-b80b-387acebc4b20.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jqT77wA44G"
+    ],
+    "image_path": "images/02_투쿨포스쿨_아트클래스_프로타주_펜슬,_09쉬어누드,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아이홀에 살짝 쓸어주면 그냥 빛나는 느낌이라 민낯 같은 메이크업할 때 이것만 써도 충분함. 쉬어누드 색상이 내 눈 색이랑 잘 어울려서 하루 종일 거슬리는 게 없었음 ✨",
+    "b": "아이섀도우 팔레트 사놓고 결국 안 쓰다가 이 펜슬로 넘어왔는데 발색이 딱 은은하게 나와서 내 취향임. 연필형이라 파우치에 굴러다녀도 쓰기 편하고 좋음 🩷"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "aefdanann.77",
+    "url": "https://www.threads.com/@aefdanann.77/post/Dg7W6Y1E5AA",
+    "views": 2000,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-12",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtv1STH52a",
+    "final_url": "https://www.coupang.com/vp/products/6496339013?itemId=14282717682&src=1139000&spec=10799999&addtag=400&ctag=6496339013&lptag=AF3210956&itime=20261215081859&pageType=PRODUCT&pageValue=6496339013&wPcid=17905526599079763164544&wRef=&wTime=20261215081859&redirect=landing&traceid=V0-101-d8579be5ed9e4ecb&mcid=870dbe64819e42c7bd4f37f5bb343e96&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6496339013",
+    "title": "해표 압착 올리브유, 500ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/342189808848341-6f209aae-d058-4fb3-8538-91cacd61f0b8.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/342189808848341-6f209aae-d058-4fb3-8538-91cacd61f0b8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1671965942064474-fc99fe04-a0de-4949-8f40-e859bbcc91bc.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2801438847495514-854c931d-9300-4494-aff0-ae5fe4dfd23a.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2801438859099759-373db669-90f1-4dd4-ba2d-c6f404d2ea93.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4075655818269767-522a7acd-83b7-4376-b534-1e843ad50232.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/453278308168378-aeef0336-8b7c-4567-802b-1016b0a9916a.png",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_af800509-b1f9-414b-a734-eb34e22dae21.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtv1STH52a"
+    ],
+    "image_path": "images/03_해표_압착_올리브유,_500ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "식용유 대신 쓰기 시작했는데 볶음 요리 냄새가 뭔가 달라지는 것 같아서 신기함. 향이 너무 강하지 않아서 어디에 써도 잘 어울리고 이제 없으면 아쉬운 기름이 됨 🫒",
+    "b": "샐러드에 소금이랑 이거 뿌리는 게 요즘 제일 자주 먹는 조합임. 드레싱 굳이 살 필요가 없어진 것 같아서 주방 살림이 조금 단순해진 느낌 🫒"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "supergenie76",
+    "url": "https://www.threads.com/@supergenie76/post/Dg3bwZhkl3y",
+    "views": 172,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jqiHe9N1lQ",
+    "final_url": "https://www.coupang.com/vp/products/8413979573?itemId=24300608940&vendorItemId=91343033238&src=1139000&spec=10799999&addtag=400&ctag=8413979573&lptag=AF1597034&itime=20261215081907&pageType=PRODUCT&pageValue=8413979573&wPcid=17905526599079763164544&wRef=&wTime=20261215081907&redirect=landing&traceid=V0-181-c36bd4a9d072b4b0&mcid=e1dca7ec3e324aaa9382fc2983abc721&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8413979573",
+    "title": "[코스트코]ALLI&ROSE 크로아상 바이트, 2개, 260g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/92b3/5f53ee3a0db52249d71faad8d01e08f3893a078c09fdf9612e5aa7e7eeb0.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/92b3/5f53ee3a0db52249d71faad8d01e08f3893a078c09fdf9612e5aa7e7eeb0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a7bf/fd648715e67155b48b33916658263cf2edbbb9edc1454e35cf6956ff1636.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jqiHe9N1lQ"
+    ],
+    "image_path": "images/04_[코스트코]ALLI&ROSE_크로아상_바이트,_2개,_260g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "코스트코에서 그냥 집어 들었는데 카라멜이랑 소금 조합이 진짜 너무 맛있음... 며칠 아껴먹겠다고 했다가 그날 혼자 한 봉지 다 해치워버림 😂",
+    "b": "출근 간식으로 가방에 넣어다녔는데 바삭한 식감이 과자 같으면서 크루아상 결이 살아있어서 자꾸 손이 가더라. 이게 중독이구나 싶었음 🥐"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "mood.sunny",
+    "url": "https://www.threads.com/@mood.sunny/post/Dg1WzFKGVWn",
+    "views": 141,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-12",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jpEbDMLT3I",
+    "final_url": "https://www.coupang.com/vp/products/8761163185?src=1139000&spec=10799999&addtag=400&ctag=8761163185&lptag=AF5617534&itime=20261215081914&pageType=PRODUCT&pageValue=8761163185&wPcid=17905526599079763164544&wRef=&wTime=20261215081914&redirect=landing&traceid=V0-183-03e0b63854da9379&mcid=2ef4074304bb4736aceaa653637c9389&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8761163185",
+    "title": "모던하우스 온 스마일 접시 4종 세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/14c7/e0121ad1d466b11b16a4b8cdf5ad1ce3b704e68b78c308a47e97de10183d.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/14c7/e0121ad1d466b11b16a4b8cdf5ad1ce3b704e68b78c308a47e97de10183d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/kygtv37d/3b6539f0949b44b090b565c8cef429d8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/8r761e40/1224ce727d3447e5ade911243b49f09f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/4qevg3xv/5219cb83ea3c44ac9fff0b92cd53c7f9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/zpz0mv3w/da86ae5757f444d4ab47c0967a7cfd82.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/pvs5uj6l/71be929f88524164bd23fa645a37f2be.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/buzgvxhr/e0d6b5f0c8c64fb0a2bf3c7da2cf727e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/nudrbcek/95b034cfbf4e4a0db8b0937f96d3cfc6.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jpEbDMLT3I"
+    ],
+    "image_path": "images/05_모던하우스_온_스마일_접시_4종_세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "접시인데 'GOOD VIBES' 써있으니까 밥 먹을 때 괜히 기분이 좀 달라짐 ㅋㅋ 이거 꺼내 쓰면서 밥상 차리는 게 더 즐거워진 것 같음 🍽️",
+    "b": "선물용으로 샀는데 받은 사람이 너무 좋아해서 나도 하나 더 질렀음. 흰 바탕에 노랑 파랑 포인트가 귀엽고 소소하게 기분 올려주는 느낌 😊"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "hyun_j_e__",
+    "url": "https://www.threads.com/@hyun_j_e__/post/Dg1YIRtALMT",
+    "views": 116,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-12",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jpEOws0cMe",
+    "final_url": "https://www.coupang.com/vp/products/9408207770?itemId=27951993835&vendorItemId=96242616626&src=1191000&spec=10999999&addtag=400&ctag=9408207770&lptag=CFM31891088&itime=20261215081922&pageType=PRODUCT&pageValue=9408207770&wPcid=17905526599079763164544&wRef=&wTime=20261215081922&redirect=landing&abTestInfo=&mcid=30aa170e27e54e07938ffc707ebfa46a&sharesource=sharebutton&style=&isshortened=Y",
+    "product_id": "9408207770",
+    "title": "티야드ㄱ자 간단한 행거 철제 튼튼한 스탠드 옷걸이",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e6ae/9146274645e3a581f9e414439719b21469d9bfd27ed4a7916e64ed27a139.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e6ae/9146274645e3a581f9e414439719b21469d9bfd27ed4a7916e64ed27a139.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/bad1/fce817ca7b2ffd4a1fb173a9333b1c39a24f77a5518cc08bc389fbb6f638.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9380/dee2ab3585fe1f5c16dca04e6775d7e2d144ed4994b66c8537b6c8d28c0f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/efaa/002d157a323dc26ae84aa712158c8cd8902d81958faabfa09a059b9f0dd7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/faf8/65df4457a6a4427eab2652eb8a4230861443b86348e21bdeac3974bc0284.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7541/8e8870a06ef0482107ca0061653f0cbc7e8066c351944202b89c9563cb73.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/28d6/c9997cd73ae55d9123d53f3cc1e50f99b5843be43eb901663afc119e4d8e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/41ac/1ac6260e9c275746b8a5ca6e5e30b0a6ba9df8d161d2190ad5251b5c1b63.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jpEOws0cMe"
+    ],
+    "image_path": "images/06_티야드ㄱ자_간단한_행거_철제_튼튼한_스탠드_옷걸이.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "방에 행거 두면 지저분해 보일 것 같아서 망설였는데 흰 철제 디자인이 오히려 방 분위기를 살려줌. 아래 바구니에 가방이랑 소품 같이 올려두니까 훨씬 정리가 편해졌음 🤍",
+    "b": "원룸이라 옷장이 없어서 늘 고민이었는데 이거 하나 놓으니까 오히려 옷 꺼내 입기가 더 편해졌음. 바퀴 달려있어서 위치 바꾸기도 쉽고 흔들림 없이 튼튼함 👕"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 1.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jrbEqofAyq",
+    "final_url": "https://www.coupang.com/vp/products/6492007298?itemId=14692254&vendorItemId=3002041112&src=1139000&spec=10799999&addtag=400&ctag=6492007298&lptag=AF3606769&itime=20261215081929&pageType=PRODUCT&pageValue=6492007298&wPcid=17905526599079763164544&wRef=&wTime=20261215081929&redirect=landing&traceid=V0-801-eb2821742fa4b493&mcid=d5a63abd5f224ebbb1225f9fef11472f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=04a479f5fc&subid=&campaigntype=&puid=&ctime=1797126843&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6492007298",
+    "title": "피지오겔 데일리 모이스쳐 테라피 페이셜 크림, 150ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/300735434372872-0555c2cb-b5a5-4a98-ae97-2301028f02ba.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/300735434372872-0555c2cb-b5a5-4a98-ae97-2301028f02ba.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/221482978553869-2edf667e-74e2-429d-baa3-9a7005833ed5.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/97996726451902-d10784e1-7c64-4af7-a0ef-b6a8dfc6d69d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/221485814056998-a40ecbed-937d-4563-b73b-c07fe9589770.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/58960814644505-e2b797f4-31ef-45f6-8523-5bb110014ee6.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/221485825371473-65e0a6bc-39b7-4f8a-8a1f-9deff9a3965c.png",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_157a53e8-6f71-49e8-abfb-b884230fad81.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jrbEqofAyq"
+    ],
+    "image_path": "images/07_피지오겔_데일리_모이스쳐_테라피_페이셜_크림,_150ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "피부 예민해서 이것저것 쓰다가 여기서 멈췄음. 발랐을 때 당기거나 자극 없이 편안한 게 피부가 잘 받아들이는 느낌이더라. 아침에 이거 하나면 충분한 날이 많아짐 🤍",
+    "b": "세안하고 이거 하나만 바르고 나가는 날이 생겼는데 그게 가능하더라. 여러 개 겹겹이 올리는 것보다 이거 하나가 더 편할 때가 있어서 루틴이 단순해짐 💙"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "salrim_daramz",
+    "url": "https://www.threads.com/@salrim_daramz/post/Dg3ZRA3AcGo",
+    "views": 61,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/ixax6PP5Ai",
+    "final_url": "https://www.coupang.com/vp/products/8309095244?itemId=23974693993&src=1139000&spec=10799999&addtag=400&ctag=8309095244&lptag=AF5477761&itime=20261215082009&pageType=PRODUCT&pageValue=8309095244&wPcid=17905526599079763164544&wRef=&wTime=20261215082009&redirect=landing&traceid=V0-101-1bf621e77d9c940d&mcid=783b16c0724a40ca8baf66d7c1a0b257&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=threads3min&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8309095244",
+    "title": "제트스트림 라이트 터치 잉크 볼펜 SXN-LS 0.7mm, 오프블랙, 10개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/135577865511580-e5f76499-489a-4c6e-b3b9-7f06e775bd7f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/135577865511580-e5f76499-489a-4c6e-b3b9-7f06e775bd7f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1402450933972679-ebb1804e-7440-4b87-bfd8-3b0151cca282.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2713754155007276-6518245c-8ca2-4b86-bd92-8ba64fc110bc.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/412993214890773-848952cf-b93d-4111-abf2-d4dbdc3d9121.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1402450945418209-55dd015c-7580-4282-987d-a12461215803.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/ixax6PP5Ai"
+    ],
+    "image_path": "images/08_제트스트림_라이트_터치_잉크_볼펜_SXN-LS_0.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "오래 필기하는 날 손이 덜 피곤해진 게 체감될 정도라 이제 다른 볼펜 못 쓸 것 같음. 오프블랙 색이 새까만 것보다 눈에 덜 피곤해서 그것도 마음에 든 포인트임 🖊️",
+    "b": "10개 묶음으로 샀는데 같이 일하는 사람들이 다 뺏어감 ㅋㅋ 본인들도 쓱 써지는 느낌이 좋은지 돌려줄 생각을 안 함 ✏️"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "pickandrich",
+    "url": "https://www.threads.com/@pickandrich/post/Dg1BK7cD_Hb",
+    "views": 49,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-12",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5347846&pageKey=8723575963&itemId=25348904957&vendorItemId=92343363070&traceid=V0-153-3995630a417722a3&requestid=20261211205334396209544940&token=31850C%7CGM&pt=0&slot=3",
+    "final_url": "https://www.coupang.com/vp/products/8723575963?itemId=25348904957&vendorItemId=92343363070&src=1139000&spec=10799999&addtag=400&ctag=8723575963&lptag=AF5347846&itime=20261215082048&pageType=PRODUCT&pageValue=8723575963&wPcid=17905526599079763164544&wRef=&wTime=20261215082048&redirect=landing&traceid=V0-153-3995630a417722a3&mcid=762b7eaa7271473e96dae2ca38bb3e8f&pt=0&campaignid=&clickBeacon=&imgsize=&slot=3&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=31850C%7CGM&impressionid=&requestid=20261211205334396209544940&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8723575963",
+    "title": "재밌는 과자양말 재미있는선물 웃기는선물 어이없는선물 쓸데없는 쓸모없는 여행선물 웃긴선물 온가족양말 연말선물 새해선물 단체선물 초등학생선물 크리스마스선물 여성양말 남성양말",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/7e089c33-2e2e-4f13-8c54-7dc0b2ec143a_fixing_v2.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/prod/7e089c33-2e2e-4f13-8c54-7dc0b2ec143a_fixing_v2.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/23ee/f877aeb3734ec9f1fe410e3d5b3a3fde09ed82b5db0c27c7271645ceef88.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/fdee/8d5605aa48ba12f8542dac04dc15a5696c154e7614e8fb85bcd1482bf33b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/665f/2ae50470aadcdb1f8f0c974e141a08020a73d49f9735639d5413fb8126c9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b469/b3e939f77c3a2deab4b3c9f9ab93e027437eab2995c9077effcfad5fb521.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/18d6/0a83be95ea707dedeb5825e4f1a9b50c23df28c2fe581a360e360041e38b.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/re/AFFSDP?lptag=AF5347846&pageKey=8723575963&itemId=25348904957&vendorItemId=92343363070&traceid=V0-153-3995630a417722a3&requestid=20261211205334396209544940&token=31850C%7CGM&pt=0&slot=3"
+    ],
+    "image_path": "images/09_재밌는_과자양말_재미있는선물_웃기는선물_어이없는선물_쓸데없는_쓸모없는_여.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "연말 선물 고민하다가 이거 보내줬더니 화상통화로 신어보고 웃다가 쓰러짐 ㅋㅋ 포카칩이랑 새우깡 디자인이 진짜 똑같이 생겨서 처음엔 나도 소름이었음 🧦",
+    "b": "받는 사람 표정 보려고 선물하는 거라 이게 진짜 선물이지 싶음. 나도 하나 신어봤는데 불닭 디자인이 너무 웃겨서 혼자 착용하기 미묘한 기분이었음 😂"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "whchdaud",
+    "url": "https://www.threads.com/@whchdaud/post/Dg32B8nHYIi",
+    "views": 43,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 1.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iArhelP9CC",
+    "final_url": "https://www.coupang.com/vp/products/7699571298?itemId=22121454597&vendorItemId=90040543298&src=1139000&spec=10799999&addtag=400&ctag=7699571298&lptag=AF3704167&itime=20261215082128&pageType=PRODUCT&pageValue=7699571298&wPcid=17905526599079763164544&wRef=&wTime=20261215082128&redirect=landing&traceid=V0-183-2f5dca225edbdaae&mcid=e0f9f66f38934179b1b618b2f82fa16a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7699571298",
+    "title": "테라브레스 구강청결제 마일드민트, 473ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e222/7ece7051bf7a4d4d6d2daafbdd74f7bd6cbd8f24591c1a09a3f1d092855c.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e222/7ece7051bf7a4d4d6d2daafbdd74f7bd6cbd8f24591c1a09a3f1d092855c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/68311962717101-f297e8f9-6219-41a6-8297-0cad19eb90bd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/68154010180411-b01aef3e-05c1-4a6b-b586-b28b58be5df4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/179062841503171-8468362f-e0f3-4bd3-90dc-e4944f17a10c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/417556880385920-6fa887a6-a573-4526-971a-788b99ca4cf4.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2000023611372004-4f74d3be-e05d-419a-a40c-4fde38dc1bef.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iArhelP9CC"
+    ],
+    "image_path": "images/10_테라브레스_구강청결제_마일드민트,_473ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "알코올 없는 구강청결제 찾다가 이거 써봤는데 자극이 없어서 양치 후 마무리로 쓰기 딱 좋음. 아침에 이거 하고 나가면 하루가 왠지 더 개운하게 시작되는 느낌이 생김 🌿",
+    "b": "민트 향이 세지 않아서 처음엔 좀 허전했는데 쓰다 보니 그게 오히려 편하더라. 자기 전에 써도 자극 없이 개운해서 지금은 없으면 허전한 루틴이 됨 🫧"
+   }
+  }
+ ]
+}
