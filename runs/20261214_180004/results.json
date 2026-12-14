@@ -1,0 +1,454 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-14T18:00:04",
+  "stopped": false,
+  "finished_at": "2026-12-14T18:18:04"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "hajs1237",
+    "url": "https://www.threads.com/@hajs1237/post/Dg3aPfOE0WB",
+    "views": 6400,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 1.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jqT77wA44G",
+    "final_url": "https://www.coupang.com/vp/products/8550093642?itemId=23408241410&src=1139000&spec=10799999&addtag=400&ctag=8550093642&lptag=AF2970278&itime=20261214181314&pageType=PRODUCT&pageValue=8550093642&wPcid=17905526599079763164544&wRef=&wTime=20261214181314&redirect=landing&traceid=V0-101-479e52b226a9b4a1&mcid=c4b084c7f7c243449527240c7b50c719&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8550093642",
+    "title": "투쿨포스쿨 아트클래스 프로타주 펜슬, 09쉬어누드, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/1055/7cbafe3009d6e872e2507bda21c973f7781b49f2997cba69179aadb6654f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1055/7cbafe3009d6e872e2507bda21c973f7781b49f2997cba69179aadb6654f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1997776678253108-ebb0a670-7b9e-408e-b7d9-b9a22fd27059.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/183533939939561-0c29cd48-be16-4d4a-aed6-1724a4dea917.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1845898851328736-656bf0b1-cad1-4156-be25-1c3f06278848.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/415314953884986-8b243fb8-8643-4a8d-8f7b-9a08b9ddba75.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1997776642159254-10a68d53-0ca5-49d4-86b5-bdcba6eb5ca4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/415314956169231-bfd867c9-37a8-415a-a4df-c7686e5c0534.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1845661703952403-f8b795e5-6edd-4165-b80b-387acebc4b20.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jqT77wA44G"
+    ],
+    "image_path": "images/01_투쿨포스쿨_아트클래스_프로타주_펜슬,_09쉬어누드,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "립에 살짝 얹어봤는데 진짜 내 입술인 척 녹아드는 색이야. 평소 화장 별로 안 하는 날에도 이것만 발라도 충분하더라. 쉬어 누드가 이렇게 편한 색인 줄 몰랐음 🫶",
+    "b": "아이홀에 살살 문질렀더니 은은한 누드빛이 딱 나더라. 색조 부담스러울 때 이거 하나면 충분한 것 같아. 아침에 빠르게 나가는 날 제일 많이 찾게 됨 ✨"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "chak_han_deal",
+    "url": "https://www.threads.com/@chak_han_deal/post/Dg0zXtyk-vw",
+    "views": 484,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-12",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jphy11pJ4S",
+    "final_url": "https://www.coupang.com/vp/products/6630857404?itemId=19225554517&vendorItemId=86342198405&src=1139000&spec=10799999&addtag=400&ctag=6630857404&lptag=AF9111886&itime=20261214181325&pageType=PRODUCT&pageValue=6630857404&wPcid=17905526599079763164544&wRef=&wTime=20261214181325&redirect=landing&traceid=V0-181-5f0c565abd28397f&mcid=292d0481ff154de8a44527f75834a9be&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6630857404",
+    "title": "널담 마카롱 감동세트 8종 (냉동)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/6982207469104381-4e8df4e2-ca97-4a0f-b543-63b4458fe08e.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6982207469104381-4e8df4e2-ca97-4a0f-b543-63b4458fe08e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1522197702715166-9265424d-ca38-4550-8092-036bb9aaa1ba.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6982520748772560-c53444c2-c5ce-417e-8e4c-b74a3f927c70.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6982169233104052-23ce8c8e-5c74-42be-8dcb-856edd6049aa.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6982169251815483-dace2efc-0610-4b75-8f11-48937c305269.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1311743768254734-01a7630e-26d3-4e63-9575-d4e40e7224ab.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2805926835188180-3d8566d9-d726-4798-a015-773782d8ae25.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/401697341530609-7e27f36f-4a1b-41c6-970f-3eb16871cbcb.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jphy11pJ4S"
+    ],
+    "image_path": "images/02_널담_마카롱_감동세트_8종_(냉동).jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "냉동 마카롱이라 별 기대 안 했는데 진짜 반해버렸어. 8가지 색이 다 달라서 하나씩 고르는 재미도 있음. 오늘 초록색 먹었는데 그게 제일 좋았어 🌈",
+    "b": "선물 받고 좋아서 나도 나한테 주문해버렸음. 4.5cm라 한입에 쏙 들어가는 크기가 딱이야. 혼자 다 먹기엔 뭔가 아깝다는 생각이 자꾸 드는 중 🍵"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "my.selmood_zip",
+    "url": "https://www.threads.com/@my.selmood_zip/post/Dgzxe5TE6kM",
+    "views": 421,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-11",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/joC3xGLbYO",
+    "final_url": "https://www.coupang.com/vp/products/6450976849?itemId=16470580544&src=1139000&spec=10799999&addtag=400&ctag=6450976849&lptag=AF7435655&itime=20261214181332&pageType=PRODUCT&pageValue=6450976849&wPcid=17905526599079763164544&wRef=&wTime=20261214181332&redirect=landing&traceid=V0-101-2318127724446d8e&mcid=83e560c0ade0459fb1a0542769b1e06a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6450976849",
+    "title": "박준뷰티랩 프리미엄 살롱 헤어 컬러 염모제 패키지 300ml GN7, 라이트브라운, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c2d9/30178b63a919c5d48c237330a01396fc80a279134372d4b4318e9a65e965.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c2d9/30178b63a919c5d48c237330a01396fc80a279134372d4b4318e9a65e965.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/joC3xGLbYO",
+     "https://link.coupang.com/a/joDeP11xcG"
+    ],
+    "image_path": "images/03_박준뷰티랩_프리미엄_살롱_헤어_컬러_염모제_패키지_300ml_GN7,_라.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "집에서 셀프 염색 했는데 색이 생각보다 고급스럽게 나왔어. 미용실 갔다 온 것 같다고 얘기 들어서 혼자 뿌듯함. GN7 라이트브라운 진짜 절묘한 색임 😂",
+    "b": "300ml라 머리 긴 나도 양이 충분했음. 염색 후 머릿결 걱정했는데 생각보다 괜찮더라. 셀프로 이 정도면 나쁘지 않다 싶어서 계속 이거만 쓰게 됨 🤍"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "yooyooi05",
+    "url": "https://www.threads.com/@yooyooi05/post/Dgztnr-Em1L",
+    "views": 180,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-11",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/joBIgSJBg4",
+    "final_url": "https://www.coupang.com/vp/products/9151671888?itemId=26948003106&src=1139000&spec=10799999&addtag=400&ctag=9151671888&lptag=AF5522187&itime=20261214181343&pageType=PRODUCT&pageValue=9151671888&wPcid=17905526599079763164544&wRef=&wTime=20261214181343&redirect=landing&traceid=V0-101-c2ff16f1f9b6bbdb&mcid=ca306d4dd75e41da9fc88b9302aeed3e&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9151671888",
+    "title": "브리델 포션 버터 16개입, 160g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/771hdfcm/04dac6160b6443e8a33d53ded1cccf0a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/771hdfcm/04dac6160b6443e8a33d53ded1cccf0a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/bllouvgn/3782480f3c69477c9ff683d78fe7ee9d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/gybrxl5c/1d9396b0463d4a2d9f5e6d8012fd1373.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/l4edmtog/f113bf4a89c74635aadcea13b6fb1f19.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/041pb8vd/e56ea579d71b49abb2972d4a183c923d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/ckix8him/d071bb8c4a444f23a449fea9c8d6042d.jpg",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_824bfa34-5eae-457c-a998-a308b10bc38c.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/joBIgSJBg4"
+    ],
+    "image_path": "images/04_브리델_포션_버터_16개입,_160g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "빵이랑 먹으려고 샀는데 금박 포장이 너무 예뻐서 열기가 아까웠음. 하나씩 떼어 발라먹는 맛이 진짜 있더라. 그 뒤로 아침 토스트가 작은 낙이 됨 🧈",
+    "b": "10g씩 소분돼 있어서 혼자 쓰기에 딱 맞아. 프렌치 버터 향이 뭔가 다른데 그게 또 좋더라. 한 번 맛보고 나서 그냥 버터로 돌아가기 싫어짐 ☀️"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "supergenie76",
+    "url": "https://www.threads.com/@supergenie76/post/Dg3bwZhkl3y",
+    "views": 170,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 1.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jqiHe9N1lQ",
+    "final_url": "https://www.coupang.com/vp/products/8413979573?itemId=24300608940&vendorItemId=91343033238&src=1139000&spec=10799999&addtag=400&ctag=8413979573&lptag=AF1597034&itime=20261214181350&pageType=PRODUCT&pageValue=8413979573&wPcid=17905526599079763164544&wRef=&wTime=20261214181350&redirect=landing&traceid=V0-181-c36bd4a9d072b4b0&mcid=e8466541387b486b848df46ba88ae633&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8413979573",
+    "title": "[코스트코]ALLI&ROSE 크로아상 바이트, 2개, 260g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/92b3/5f53ee3a0db52249d71faad8d01e08f3893a078c09fdf9612e5aa7e7eeb0.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/92b3/5f53ee3a0db52249d71faad8d01e08f3893a078c09fdf9612e5aa7e7eeb0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a7bf/fd648715e67155b48b33916658263cf2edbbb9edc1454e35cf6956ff1636.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jqiHe9N1lQ"
+    ],
+    "image_path": "images/05_[코스트코]ALLI&ROSE_크로아상_바이트,_2개,_260g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "과자 봉지 뜯고 멈추질 못했음... 카라멜에 씨솔트 조합이 진짜 미친 거야. 넷플 켜놓고 먹다가 그냥 한 봉지 없어짐 🙃",
+    "b": "식감이 진짜 크로아상 레이어 그대로여서 놀랐어. 오래 두려고 했는데 사흘 만에 비워버림. 이거 한 번 먹으면 왜 코스트코 가는지 알게 되는 것 같아 🥐"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 1.3,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jrbEqofAyq",
+    "final_url": "https://www.coupang.com/vp/products/6492007298?itemId=14692254&vendorItemId=3002041112&src=1139000&spec=10799999&addtag=400&ctag=6492007298&lptag=AF3606769&itime=20261214181359&pageType=PRODUCT&pageValue=6492007298&wPcid=17905526599079763164544&wRef=&wTime=20261214181359&redirect=landing&traceid=V0-801-eb2821742fa4b493&mcid=d4f2affded9a455789dd0516d68553b3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=04a479f5fc&subid=&campaigntype=&puid=&ctime=1797126843&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6492007298",
+    "title": "피지오겔 데일리 모이스쳐 테라피 페이셜 크림, 150ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/300735434372872-0555c2cb-b5a5-4a98-ae97-2301028f02ba.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/300735434372872-0555c2cb-b5a5-4a98-ae97-2301028f02ba.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/221482978553869-2edf667e-74e2-429d-baa3-9a7005833ed5.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/97996726451902-d10784e1-7c64-4af7-a0ef-b6a8dfc6d69d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/221485814056998-a40ecbed-937d-4563-b73b-c07fe9589770.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/58960814644505-e2b797f4-31ef-45f6-8523-5bb110014ee6.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/221485825371473-65e0a6bc-39b7-4f8a-8a1f-9deff9a3965c.png",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_157a53e8-6f71-49e8-abfb-b884230fad81.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jrbEqofAyq"
+    ],
+    "image_path": "images/06_피지오겔_데일리_모이스쳐_테라피_페이셜_크림,_150ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "환절기마다 얼굴이 당기고 난리였는데 이거 쓰고 아침이 달라졌어. 향도 없고 자극도 없어서 편해. 세수하고 바르는 루틴이 이제 하나도 귀찮지 않음 🤍",
+    "b": "예민한 피부라 뭘 사도 걱정부터 했는데 이건 별 반응 없이 잘 맞더라. 150ml라 꽤 오래 쓸 수 있어서 아직도 절반 남음. 한동안 다른 거 안 써봐도 될 것 같은 느낌 🌿"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "daegu.haru.memo",
+    "url": "https://www.threads.com/@daegu.haru.memo/post/Dgzu-_1INRb",
+    "views": 71,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-11",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/joBM2J7gnQ",
+    "final_url": "https://www.coupang.com/vp/products/9150828084?itemId=23742814865&vendorItemId=70964612101&src=1139000&spec=10799999&addtag=400&ctag=9150828084&lptag=AF6360489&itime=20261214181407&pageType=PRODUCT&pageValue=9150828084&wPcid=17905526599079763164544&wRef=&wTime=20261214181407&redirect=landing&traceid=V0-181-f97adfce32a80899&mcid=587a37c0b04b479a9f1ff0c77cedc841&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=daeguharumemo&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9150828084",
+    "title": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8763/ce7500950a2aeb406682772ae23e468842d3e37373ba4adc6ceb527044b2.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8763/ce7500950a2aeb406682772ae23e468842d3e37373ba4adc6ceb527044b2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/625087324103418-22b89738-21e5-45d3-9817-17da680cc3a5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/559670551280921-11c1dd81-0853-45b3-9f03-6398e256708d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/233992901573959-ef0f778e-5f3f-4592-afea-010b5462f892.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/625087335060095-b6f815b9-f4d3-4077-b3ed-9e866b2f363e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1063142957648650-d95e50f0-2cd2-4dc1-9af2-71f550e70e62.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/559670689249430-690ae93f-face-464c-bdba-12af06090684.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/233993035875485-5be001f0-cd91-44bb-b4f4-681bde926f1b.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=uwMiA1SFJIQ"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/joBM2J7gnQ"
+    ],
+    "image_path": "images/07_HanilMedical_탄소열선_고급_전기요_HL-D205(25).jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울만 되면 이불 밖이 무서웠는데 이거 깔고 자니까 침대에서 못 나오겠음. 북극곰 패턴이 너무 귀여워서 디자인도 마음에 들어. 아침에 알람 무시하는 횟수가 늘어난 것 같기도 🐻‍❄️",
+    "b": "탄소열선이라 좀 다른가 반신반의했는데 발부터 따뜻해지는 게 느껴지더라. 이거 쓰고 나서 전기장판 생각이 없어짐. 겨울 필수템 목록에 올려버렸어 🌙"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "alttul_house",
+    "url": "https://www.threads.com/@alttul_house/post/DgzoKbaDDeh",
+    "views": 69,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-11",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jmSypizxGm",
+    "final_url": "https://www.coupang.com/vp/products/8668863568?itemId=25163351320&src=1139000&spec=10799999&addtag=400&ctag=8668863568&lptag=AF6273173&itime=20261214181415&pageType=PRODUCT&pageValue=8668863568&wPcid=17905526599079763164544&wRef=&wTime=20261214181415&redirect=landing&traceid=V0-101-14ee3122d23c25ae&mcid=c4e9c4f2e4b542f8bec73ad2521e070b&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8668863568",
+    "title": "호사 아트필드 입체 퍼피 페인트 6색 - 57632 1183762",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/e77f/dde96a37661af838a4485a4736edfe21edc22f0a9e2388aec6c95768bc36.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e77f/dde96a37661af838a4485a4736edfe21edc22f0a9e2388aec6c95768bc36.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jmSypizxGm"
+    ],
+    "image_path": "images/08_호사_아트필드_입체_퍼피_페인트_6색_-_57632_1183762.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "애한테 짜줬더니 열 가해야 부푼다는 걸 모르고 계속 짜다가 부풀어오르는 거 보고 소리 질렀음. 첫 반응이 너무 귀여웠어. 색도 선명해서 결과물이 생각보다 예쁨 😄",
+    "b": "6색이 다 선명하고 애가 한 시간은 집중해서 그렸어. 완성된 거 보면서 뿌듯해하는 표정이 진짜 볼 만함. 엄마도 같이 그리고 싶어지는 도구임 🎨"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "mong_survival",
+    "url": "https://www.threads.com/@mong_survival/post/Dgzq-A_I2H9",
+    "views": 67,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-11",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/joyLIR5DWe",
+    "final_url": "https://www.coupang.com/vp/products/9317281021?itemId=25573516360&src=1139000&spec=10799999&addtag=400&ctag=9317281021&lptag=AF8537215&itime=20261214181422&pageType=PRODUCT&pageValue=9317281021&wPcid=17905526599079763164544&wRef=&wTime=20261214181422&redirect=landing&traceid=V0-101-612a9c93d242c95d&mcid=a6566454b1c94957a4234d2464861a09&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9317281021",
+    "title": "TWG 티테디 젤리 곰젤리티 오렌지 시나몬, 1개, 200g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/a79f/7cecf0910cf801e0bd2729593fe762e2a7a02ca8ce6f78b65547185f1493.JPG",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a79f/7cecf0910cf801e0bd2729593fe762e2a7a02ca8ce6f78b65547185f1493.JPG",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/950f/ee6853a43b3e31e009c614ed8d2cbfdf6fab92bb6d33ca48526df7705f1e.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/joyLIR5DWe"
+    ],
+    "image_path": "images/09_TWG_티테디_젤리_곰젤리티_오렌지_시나몬,_1개,_200g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "선물용으로 샀다가 나도 하나 뜯어봤는데 오렌지 시나몬 향이 진짜 따뜻하고 좋더라. 겨울에 이 향 맡으니까 기분이 올라가는 것 같아. 통 디자인도 너무 예뻐서 버리기 아까움 🐻",
+    "b": "곰 모양이라 먹기 아까웠는데 한 번 먹고 나서 멈추질 못했음. 쫄깃한 식감에 시나몬이 은은하게 나는 게 묘하게 중독성 있어. 선물로도 좋을 것 같아서 또 살 것 같음 ✨"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "johnna_guksan",
+    "url": "https://www.threads.com/@johnna_guksan/post/Dg2QUbwAEsf",
+    "views": 53,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-12",
+    "age_days": 1.9,
+    "hot_score": 0.0,
+    "tab": "최근",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i021wmKaKO",
+    "final_url": "https://www.coupang.com/vp/products/9720746301?src=1139000&spec=10799999&addtag=400&ctag=9720746301&lptag=AF4001986&itime=20261214181430&pageType=PRODUCT&pageValue=9720746301&wPcid=17905526599079763164544&wRef=&wTime=20261214181430&redirect=landing&traceid=V0-181-1799edfca484964e&mcid=80e7c168c26a4a80b15ba41a177ba825&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9720746301",
+    "title": "싸리재 유기가공식품 인증 발아 현미 떡국떡 (냉동)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/bx1x9b3b/adef40ae4b654f6db12bfe5be0e7883c.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/bx1x9b3b/adef40ae4b654f6db12bfe5be0e7883c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/174584383437762-e531810d-aff4-4ae2-b417-0a429a1802e1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/mlzdkq0a/ff4f88d3c531439da04e92b904d14812.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/gk7dtcor/a6a4c8771ea34561902bb202f6baddc0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/466220693927310-86c3a478-c0bd-4a7f-b410-b124f4d4588b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/7js9fpws/618f0256fa904d0fad749b04c0ce8d78.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/269386416598648-667b3d93-1601-4bd4-a3db-bad89385da1d.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i021wmKaKO"
+    ],
+    "image_path": "images/10_싸리재_유기가공식품_인증_발아_현미_떡국떡_(냉동).jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "명절 아니어도 떡국 생각나서 냉동으로 쟁여놨는데 진짜 잘한 것 같아. 발아 현미라 뭔가 더 든든한 느낌이 드는 것 같더라. 이제 떡국은 이걸로만 먹을 것 같음 🍲",
+    "b": "국물에 넣으면 모양이 잘 안 풀리고 살짝 쫀득한 게 좋아. 유기 인증이라 아이들 간식으로도 마음이 편하더라. 떡볶이로도 해봤는데 그것도 의외로 잘 됨 😄"
+   }
+  }
+ ]
+}
