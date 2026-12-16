@@ -1,0 +1,444 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-16T13:00:03",
+  "stopped": false,
+  "finished_at": "2026-12-16T13:20:44"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "cossolab",
+    "url": "https://www.threads.com/@cossolab/post/Dg45eG1Eqk2",
+    "views": 4400,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jrDlwgqaFE",
+    "final_url": "https://www.coupang.com/vp/products/9707571461?itemId=29043103368&vendorItemId=95970160861&src=1139000&spec=10799999&addtag=400&ctag=9707571461&lptag=AF5768123&itime=20261216131357&pageType=PRODUCT&pageValue=9707571461&wPcid=17905526599079763164544&wRef=&wTime=20261216131357&redirect=landing&traceid=V0-181-5981cc150c2426c6&mcid=da992575b0ca4939b780e96c31d8eef5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9707571461",
+    "title": "도깨비방망이 헤리티지 베이비 핸드블렌더",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/08/25/17/1/1e890baf-1e66-4ceb-8d3d-ff79e2e035b4.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/25/17/1/1e890baf-1e66-4ceb-8d3d-ff79e2e035b4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/25/17/9/49a7ec3a-5961-4630-9b3d-243644208c1d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/25/17/7/05c14576-d93f-40c9-999a-aeb57fc33b67.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/25/17/0/4da06dc9-5607-46d8-98ef-47e9b7e1c82e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/25/17/3/c43f7fdc-9a63-4763-8196-73504f059226.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/mswgpo49/c0e5432f142a4e8facf7f4976af320e6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/25/17/3/e2ea6fd5-cbd8-4a88-af3b-181e71f55bbc.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/08/25/17/4/17418b40-870a-4c22-8541-9554ee05f2f9.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jrDlwgqaFE"
+    ],
+    "image_path": "images/01_도깨비방망이_헤리티지_베이비_핸드블렌더.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "이유식 만들려고 샀는데 생각보다 너무 편해서 애 거 아니라 내 거 된 것 같음ㅋㅋ 묵직하지 않고 손에 딱 잡히는 느낌이라 요즘 매일 꺼내게 됨 🍼",
+    "b": "핸드블렌더 뭐 살까 고민하다 이거 질렀는데 컵이랑 같이 오니까 바로 갈아 마실 수 있어서 편함 세척도 생각보다 간단해서 부담 없이 쓰게 됨 🌿"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "jjinhomeitem",
+    "url": "https://www.threads.com/@jjinhomeitem/post/Dg4fMMREXdp",
+    "views": 2900,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jqfdSeApRQ",
+    "final_url": "https://www.coupang.com/vp/products/9871177198?itemId=29570782329&vendorItemId=96475433229&src=1139000&spec=10799999&addtag=400&ctag=9871177198&lptag=AF4313488&itime=20261216131408&pageType=PRODUCT&pageValue=9871177198&wPcid=17905526599079763164544&wRef=&wTime=20261216131408&redirect=landing&traceid=V0-181-f21dc9f88c47bfb8&mcid=f49a0e9a679b4c9b9fe3ec06520c823f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9871177198",
+    "title": "벚꽃 에디션 차량용 음료 워머&쿨러 컵 홀더",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/0c8f/6508d986b8f3d13d9301e8b744d704b4a14ac1bf25f96b9c050d0f5ab96b.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0c8f/6508d986b8f3d13d9301e8b744d704b4a14ac1bf25f96b9c050d0f5ab96b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/fbd9/8ca336ca0ef64644a759b180a6fadcc06a7b1d5e22b9215f4250149ee7ce.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6605/8e4c973ac9e28ab700d81d9e1a3949be3c2c2beaddc1d2b165ad2ff9e91b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/58db/48a482599f31b23a8dc6562c90aaee0542c80ba7b52ec37458cb4148f6d4.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1d00/97ede89cd4fe3cf1a008fb65f9ef4f07b3420624160091ea87e7714e82f9.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jqfdSeApRQ"
+    ],
+    "image_path": "images/02_벚꽃_에디션_차량용_음료_워머&쿨러_컵_홀더.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "출근길에 커피 식는 게 싫어서 꽂아뒀는데 온도 숫자가 실시간으로 뜨니까 왜인지 더 믿음직스럽고 차 안이 갑자기 카페 같아짐 🌸",
+    "b": "핑크에 하트 패턴이 너무 귀여워서 충동구매 했는데 아이스 음료도 꽤 시원하게 유지해줘서 여름에도 쓸 수 있겠다 싶어서 더 만족스러움 ☕🩷"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "jenniferha0851",
+    "url": "https://www.threads.com/@jenniferha0851/post/Dg43TWLEvbm",
+    "views": 821,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jrUfQHnuDc",
+    "final_url": "https://www.coupang.com/vp/products/5191845167?itemId=7210828472&src=1139000&spec=10799999&addtag=400&ctag=5191845167&lptag=AF6774503&itime=20261216131417&pageType=PRODUCT&pageValue=5191845167&wPcid=17905526599079763164544&wRef=&wTime=20261216131417&redirect=landing&traceid=V0-101-2121be2dbec311c8&mcid=752ad7deef0549a6b8eaac801e3b6bca&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=jenspickthreads&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "5191845167",
+    "title": "국내산 공심채, 150g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/00c5/faecad011550b53e9120be5e6506b84fdc018d5330ce43101cdd8698e1d1.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/1025_amir_coupang_oct_80k/00c5/faecad011550b53e9120be5e6506b84fdc018d5330ce43101cdd8698e1d1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1364283099246633-7e4f0d57-0c83-4e9d-ac38-d44a02b21057.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1364283156967452-eb027924-0693-4bfd-8495-d3a6f5c5d459.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1364283124753917-792e05d7-0088-4dca-b804-ed49d5c8e168.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1365688142645490-04a5baab-b2bb-4dd3-95e9-0d9bb4ee444a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/457952086875724-e38a834c-7cd2-4371-8387-39352937c222.png",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_f8068a76-fd36-4345-bb0e-255b2ec642f6.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jrUfQHnuDc"
+    ],
+    "image_path": "images/03_국내산_공심채,_150g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "공심채 볶음 먹고 싶어서 처음 시켜봤는데 줄기가 아삭하고 향이 좋아서 깜짝 놀람 마늘이랑 볶기만 했는데 밥 한 공기 뚝딱이었음 🌿",
+    "b": "태국 음식점에서만 먹던 공심채를 집에서 해먹는 날이 올 줄이야 색도 선명하고 양도 넉넉해서 볶고 나면 접시가 괜히 고급스러워 보임 😮"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "hot_itemnote",
+    "url": "https://www.threads.com/@hot_itemnote/post/Dg4488Xk1K6",
+    "views": 178,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jjJMqPbfQ4",
+    "final_url": "https://www.coupang.com/vp/products/9784543084?itemId=29294343228&vendorItemId=96210307578&src=1191000&spec=10999999&addtag=400&ctag=9784543084&lptag=CFM24969329&itime=20261216131559&pageType=PRODUCT&pageValue=9784543084&wPcid=17905526599079763164544&wRef=&wTime=20261216131559&redirect=landing&abTestInfo=&mcid=7a905463e7df43e29a82c3fb387c29e2&sharesource=sharebutton&style=&isshortened=Y&settlement=N",
+    "product_id": "9784543084",
+    "title": "신발 뒤꿈치 수선패드 6p 반달형 운동화 구두 로퍼 뒤축 까짐 헤짐 부착형 간편한 보수 패치 신발안쪽 마모 덧댐 발뒤꿈치 쓸림 보호 쿠션, 1세트, 블랙",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c6bf/2a45932b0725fea3aeffb6e489258f1a8fc69f7331b53d24828314978da8.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c6bf/2a45932b0725fea3aeffb6e489258f1a8fc69f7331b53d24828314978da8.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jjJMqPbfQ4"
+    ],
+    "image_path": "images/04_신발_뒤꿈치_수선패드_6p_반달형_운동화_구두_로퍼_뒤축_까짐_헤짐_부착.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "좋아하는 운동화 뒤꿈치 까져서 버릴 뻔 했는데 이거 붙이고 나서 멀쩡해져서 진짜 살았다 싶었음 반달 모양이 딱 맞게 붙어서 티도 거의 안 남 👟",
+    "b": "로퍼 뒤축 헤져서 고민이었는데 이거 발견하고 바로 씀 6개들이라 여러 켤레에 쓸 수 있고 붙이는 것도 간단해서 버려야 할 신발이 살아남음 🖤"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "nana_nannan_",
+    "url": "https://www.threads.com/@nana_nannan_/post/Dg43OpQlION",
+    "views": 174,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jrUfDXpPDE",
+    "final_url": "https://www.coupang.com/vp/products/8616495484?itemId=25048859714&src=1139000&spec=10799999&addtag=400&ctag=8616495484&lptag=AF5202834&itime=20261216131608&pageType=PRODUCT&pageValue=8616495484&wPcid=17905526599079763164544&wRef=&wTime=20261216131608&redirect=landing&traceid=V0-101-0dcfc8bdfbbb2a04&mcid=6fe0c7fb37c04324915fa273fafb79cd&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8616495484",
+    "title": "바리스타룰스 로어슈거 에스프레소 라떼, 3개, 250ml",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/324031396282110-9f120db9-cf7d-4e89-8da3-eb1d946ff014.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/324031396282110-9f120db9-cf7d-4e89-8da3-eb1d946ff014.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/230953290483749-f17b06d7-315d-4216-aee3-a630d035cb94.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/230956642796850-9081473d-5dff-4b58-9703-e10da8eedf7a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/230959928117593-15609e93-11ed-4d94-9434-0686e66821b5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/329327594849556-ac420eca-9785-425b-a1d5-5e61cb56f4e0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/329331997543229-1dc688e3-ebfa-49c8-b7c6-d5f625103239.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jrUfDXpPDE"
+    ],
+    "image_path": "images/05_바리스타룰스_로어슈거_에스프레소_라떼,_3개,_250ml.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아침에 커피 뽑기 귀찮을 때 이거 하나 까서 마시면 딱인데 달달하지 않아서 질리지 않고 계속 손이 가는 맛임 요즘 냉장고에 쟁여두고 있음 ☕",
+    "b": "편의점 커피 대신 이걸로 갈아탔는데 에스프레소 향이 살아있어서 의외로 만족스럽고 로어슈거라 오후에 마셔도 덜 부담스러워서 좋음 💚"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "cozy_vibey",
+    "url": "https://www.threads.com/@cozy_vibey/post/Dg59Bxwk2YI",
+    "views": 172,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-14",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jr2aJWeawS",
+    "final_url": "https://www.coupang.com/vp/products/9536088012?itemId=28442007062&src=1139000&spec=10799999&addtag=400&ctag=9536088012&lptag=AF5157285&itime=20261216131615&pageType=PRODUCT&pageValue=9536088012&wPcid=17905526599079763164544&wRef=&wTime=20261216131615&redirect=landing&traceid=V0-101-c59b5b2348277f6b&mcid=a1855888a6d04fa9a5e3c4014da24d34&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9536088012",
+    "title": "아워글래스 언리얼 리퀴드 하이라이터 - 하이라이터/쉐딩",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1519539497108209-08a6c202-1e9e-4039-a60f-6ad1720de617.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1519539497108209-08a6c202-1e9e-4039-a60f-6ad1720de617.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/05/08/17/6/2f9ca621-2cd1-4c3a-8dd7-5d56d0cfd582.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/05/08/17/1/f0b5d497-4d20-4af1-a05a-e176b39ee737.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/05/08/17/4/0520fa34-5182-4afd-bd63-b4a9b7a5cec9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/05/08/17/0/c2cd18c0-c517-4fbc-b3d1-b12487bf4c06.jpg",
+     "https://image.coupangcdn.com/image/coupang/rlux/sdp/badge_19da917b062.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jr2aJWeawS"
+    ],
+    "image_path": "images/06_아워글래스_언리얼_리퀴드_하이라이터_-_하이라이터_쉐딩.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "파운데이션이랑 섞어서 쓰는 날 뭔가 얼굴이 달라 보이는 느낌인데 주변에서 오늘 왜 이렇게 좋아 보이냐고 해서 그날부터 고정템 됨 ✨",
+    "b": "액체 타입이라 처음엔 어색했는데 광이 자연스럽게 퍼지고 떠있는 느낌이 없어서 출근 메이크업에 무조건 한 방울 섞게 됨 💛"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "joha_4949",
+    "url": "https://www.threads.com/@joha_4949/post/Dg430H-EyKT",
+    "views": 163,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/iDZGjM8G0i",
+    "final_url": "https://www.coupang.com/vp/products/9182542512?itemId=3276498009&vendorItemId=71263495369&src=1139000&spec=10799999&addtag=400&ctag=9182542512&lptag=AF3273548&itime=20261216131642&pageType=PRODUCT&pageValue=9182542512&wPcid=17905526599079763164544&wRef=&wTime=20261216131642&redirect=landing&traceid=V0-181-0e7cb89527feefed&mcid=39b40f48b24a432391fb4216c172e833&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9182542512",
+    "title": "세잔느 내추럴치크N 팩트 블러셔 3.5g, 18 로즈베이지, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1488704512532465-110e0cfe-0e36-487f-8f73-30e961e07f88.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1488704512532465-110e0cfe-0e36-487f-8f73-30e961e07f88.jpg",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_157a53e8-6f71-49e8-abfb-b884230fad81.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/iDZGjM8G0i"
+    ],
+    "image_path": "images/07_세잔느_내추럴치크N_팩트_블러셔_3.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "이 로즈베이지 색 진짜 뭐든 잘 어울려서 외출할 때 무조건 얹고 나가게 됨 발색이 자연스러워서 과하게 뜰 일 없고 실패가 없음 🌸",
+    "b": "블러셔 비싼 거 쓰다가 이거 써봤는데 솔이 같이 있어서 따로 안 챙겨도 되고 파우치에 쏙 들어가는 크기라 가방 들고 다닐 때 진짜 편함 🍑"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "oneul_found23",
+    "url": "https://www.threads.com/@oneul_found23/post/Dg4dHNHAMiK",
+    "views": 151,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jlhF0NOUwe",
+    "final_url": "https://www.coupang.com/vp/products/9661609457?itemId=28883260526&src=1139000&spec=10799999&addtag=400&ctag=9661609457&lptag=AF9304220&itime=20261216131650&pageType=PRODUCT&pageValue=9661609457&wPcid=17905526599079763164544&wRef=&wTime=20261216131650&redirect=landing&traceid=V0-101-4ab3cdc225680a02&mcid=ba1c521ed12e4906a8f566724aebf363&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9661609457",
+    "title": "거름망 튀김집게",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2070/86b346ac70ee0393db57bb130032421d6c49544ebf55c8763117b1db1ca2.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2070/86b346ac70ee0393db57bb130032421d6c49544ebf55c8763117b1db1ca2.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jlhF0NOUwe"
+    ],
+    "image_path": "images/08_거름망_튀김집게.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "튀김 건질 때 기름 뚝뚝 떨어지는 게 싫었는데 거름망 집게 쓰고 나서 훨씬 깔끔해짐 집에서 튀김 하는 게 덜 번거로워진 느낌이라 자주 꺼냄 🍳",
+    "b": "돈가스 튀기다가 이거 없으면 어쩔 뻔 했나 싶어짐 집게랑 거름망이 한 번에 되니까 뒤집기도 편하고 스테인리스라 씻기도 수월함 🥢"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "alttul_house",
+    "url": "https://www.threads.com/@alttul_house/post/Dg42HSBGcPn",
+    "views": 135,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jmWysBSRbg",
+    "final_url": "https://www.coupang.com/vp/products/9820970636?itemId=29414175844&src=1139000&spec=10799999&addtag=400&ctag=9820970636&lptag=AF6273173&itime=20261216131658&pageType=PRODUCT&pageValue=9820970636&wPcid=17905526599079763164544&wRef=&wTime=20261216131658&redirect=landing&traceid=V0-101-2d60d57b936fb04e&mcid=629ac21275e94bb197a469c352c42780&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9820970636",
+    "title": "무인양품 무지 틈새청소 시리즈 주걱 청소솔 청소브러쉬",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2071/b389bb8b7c378a2c8bff24c70b7661c3b3fd58d3c3ce91e29e7ef3ca76bd.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2071/b389bb8b7c378a2c8bff24c70b7661c3b3fd58d3c3ce91e29e7ef3ca76bd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5341/b8a2905fc743823e0803d0aab8e4ebbd2e18f565218ec3950744a437f442.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/cf08/5f00725cd95e55b990d8c3e3244a0a670402a614d25cca232236d4464491.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jmWysBSRbg"
+    ],
+    "image_path": "images/09_무인양품_무지_틈새청소_시리즈_주걱_청소솔_청소브러쉬.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "세면대 틈새 닦으려고 샀는데 얇고 긴 주걱 모양이 딱 맞게 들어가서 묵은 때 닦고 나니 괜히 화장실이 새것 같아진 느낌 🧹",
+    "b": "욕실 타일 줄눈 청소할 때 꺼냈는데 못 닦던 데가 닦이니까 이상하게 뿌듯함 무지 특유의 군더더기 없는 디자인이라 꺼내 놔도 보기 좋음 🤍"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "sunnysoo.sunny",
+    "url": "https://www.threads.com/@sunnysoo.sunny/post/Dg46sPjFOIq",
+    "views": 83,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-13",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jrVD0m2JLU",
+    "final_url": "https://www.coupang.com/vp/products/9869358260?itemId=29564686712&vendorItemId=96469616820&src=1139000&spec=10799999&addtag=400&ctag=9869358260&lptag=AF2185675&itime=20261216131736&pageType=PRODUCT&pageValue=9869358260&wPcid=17905526599079763164544&wRef=&wTime=20261216131736&redirect=landing&traceid=V0-181-ec27671eb5ce4e6a&mcid=8769966d9e354fa1bc9a6ede785614a4&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9869358260",
+    "title": "제주 홍매향 홍미향 동백향 미하야 홍귤",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/abb5/7bb05b08bf0a5a075fafec44fe5cbd62a2491e8293f87fff3ab8208e275e.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/abb5/7bb05b08bf0a5a075fafec44fe5cbd62a2491e8293f87fff3ab8208e275e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7dcc/de8965ff0960c90fe7f1551c837f0717fca2fdefdc989121f46ab25a8ab5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/cd98/7ca5af3bb64484e5288724aa1d39fcaeca8fbc28ba24cf847eb9468fd5e2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0582/b32a2fbab42b2510ffac948c4378f2ace1c40990b1ad0fc94a96d6ac19ca.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3036/3f330755ba88c98803206fa5353bb7c65769cdc11ba8fe2d8de270e6853d.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jrVD0m2JLU"
+    ],
+    "image_path": "images/10_제주_홍매향_홍미향_동백향_미하야_홍귤.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "귤인데 색이 주황빛 돌아서 괜히 더 고급스러워 보임 한 알 먹어봤는데 향이 진하고 달아서 멈추기 힘들었음 🍊",
+    "b": "겨울 귤 사는 게 낙인데 홍매향은 처음 먹어봤는데 껍질이 얇아 까기도 쉽고 맛이 꽤 진해서 보통 귤보다 더 손이 가게 됨 🌿🍊"
+   }
+  }
+ ]
+}
