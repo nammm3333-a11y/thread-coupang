@@ -1,0 +1,467 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-17T18:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-17T18:19:47"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "aefdanann.77",
+    "url": "https://www.threads.com/@aefdanann.77/post/Dg7W6Y1E5AA",
+    "views": 99000,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-14",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtv1STH52a",
+    "final_url": "https://www.coupang.com/vp/products/6496339013?itemId=14282717682&src=1139000&spec=10799999&addtag=400&ctag=6496339013&lptag=AF3210956&itime=20261217181311&pageType=PRODUCT&pageValue=6496339013&wPcid=17905526599079763164544&wRef=&wTime=20261217181311&redirect=landing&traceid=V0-101-d8579be5ed9e4ecb&mcid=fa5da5778a2e4a50972df5def7f091cd&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6496339013",
+    "title": "해표 압착 올리브유, 500ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/342189808848341-6f209aae-d058-4fb3-8538-91cacd61f0b8.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/342189808848341-6f209aae-d058-4fb3-8538-91cacd61f0b8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1671965942064474-fc99fe04-a0de-4949-8f40-e859bbcc91bc.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2801438847495514-854c931d-9300-4494-aff0-ae5fe4dfd23a.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2801438859099759-373db669-90f1-4dd4-ba2d-c6f404d2ea93.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4075655818269767-522a7acd-83b7-4376-b534-1e843ad50232.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/453278308168378-aeef0336-8b7c-4567-802b-1016b0a9916a.png",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_af800509-b1f9-414b-a734-eb34e22dae21.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtv1STH52a"
+    ],
+    "image_path": "images/01_해표_압착_올리브유,_500ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "집에 올리브유 항상 이거만 집게 됨. 볶음 요리할 때 넣으면 뭔가 더 고소한 것 같아서 계속 쓰게 되더라. 다른 거 써보려다 결국 또 이거 집었어 🫒",
+    "b": "드레싱 만들 때 처음 써봤는데 생각보다 냄새 안 나서 계속 쓰게 됨. 이제 나물 무칠 때도 조금씩 넣는 중. 없으면 괜히 허전한 오일임 🫒"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "salim_.log",
+    "url": "https://www.threads.com/@salim_.log/post/Dg8i-M8E9JI",
+    "views": 1000,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jug9PdGqVo",
+    "final_url": "https://www.coupang.com/vp/products/7994839055?itemId=22233677366&src=1139000&spec=10799999&addtag=400&ctag=7994839055&lptag=AF0649619&itime=20261217181331&pageType=PRODUCT&pageValue=7994839055&wPcid=17905526599079763164544&wRef=&wTime=20261217181331&redirect=landing&traceid=V0-101-4ef3cc43bb805255&mcid=c87fbf4dd7ef409fb16589616f885e1b&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7994839055",
+    "title": "초강력 진공포장기 가정용 밀봉 진공기 업소용 음식 고기 포장기계 식품 습식 압축기 홈웰",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2142/fd31b6c3893924f1cb89ed1f33d6f9d0f3856ca2a27b7b98aa031b0b0c6f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2142/fd31b6c3893924f1cb89ed1f33d6f9d0f3856ca2a27b7b98aa031b0b0c6f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1465/1b55d714c5188a500b7af8ee276343d8e7bcea9dd86e7373b49aa90a35f9.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f8ad/38c4ca72666f376f333aa43d1ec03b99035910dad6ccf20490644327a87f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e5c8/facc98b4a060686422305d095c2cb1c0ae0dc0126629d10172b54ef59411.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c87f/193aace66333770c3dd825819cf514fd8a8f440fb41e75cfbd3fde67b7e7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1dc3/21c0cf5398861670af37b1f4063a62451034844213e1b254e83118115350.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b6dd/34eda835878c5ac6731666df9ea858ac92f655eae91fbbe2ed7337ec378c.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=SnnFdH2z8Kk",
+     "https://www.youtube.com/watch?v=Djrf1n6bLvg",
+     "https://www.youtube.com/watch?v=1XGS_acoQOM",
+     "https://www.youtube.com/watch?v=beokHUc_pEM",
+     "https://www.youtube.com/watch?v=VzFP9kWHlIM"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jug9PdGqVo"
+    ],
+    "image_path": "images/02_초강력_진공포장기_가정용_밀봉_진공기_업소용_음식_고기_포장기계_식품_습.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "마트에서 고기 세일할 때 왕창 사서 이걸로 소분함. 냉동 번짐이 확 줄어서 꺼낼 때마다 뿌듯함. 주방에 이게 생기고 나서 쇼핑 패턴이 바뀜 ✨",
+    "b": "고기 넣고 버튼 누르면 순식간에 쪽 빨려 들어가는 거 보는 재미 있음 ㅋㅋ 오래 보관돼서 낭비도 줄었어. 처음엔 괜히 샀나 했는데 지금은 없으면 불안함 🫙"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "gimsunjo15",
+    "url": "https://www.threads.com/@gimsunjo15/post/Dg8mC18jCke",
+    "views": 766,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jd7TeiCKgD",
+    "final_url": "https://www.coupang.com/vp/products/9403086181?itemId=29238374334&src=1139000&spec=10799999&addtag=400&ctag=9403086181&lptag=AF7614978&itime=20261217181343&pageType=PRODUCT&pageValue=9403086181&wPcid=17905526599079763164544&wRef=&wTime=20261217181343&redirect=landing&traceid=V0-101-54f14d67e205080e&mcid=1969ef01c6e94b8bb2fb05471c42fb5d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9403086181",
+    "title": "100/200 수련 연꽃 씨앗 관상용 수경 재배 연꽃 씨앗 미니수련 씨앗 수경재배 미니 행운 수반 연꽃 씨앗 수경식물 실내식물, 50개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/237d/ace933314742a5a3492b01f5466500c4ac261a3a8f8e10a2f0d097063b9f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/237d/ace933314742a5a3492b01f5466500c4ac261a3a8f8e10a2f0d097063b9f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0fc3/8748aa3564d0ccbcf72d2627e1dbfe607fbccf193c0dcbb53a733a343f56.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7287/bed004325657e0ed046cb58d91cce77404c2deaaba1816d98eb360304bd0.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jd7TeiCKgD"
+    ],
+    "image_path": "images/03_100_200_수련_연꽃_씨앗_관상용_수경_재배_연꽃_씨앗_미니수련_씨앗.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "투명 수반에 씨앗 넣어뒀더니 진짜로 싹이 올라옴... 소름 돋아서 매일 체크하게 됨. 책상 위에 미니 연못 생긴 것 같아서 힐링 중 🌸",
+    "b": "집에서 연꽃 키울 수 있을 거라 생각 못 했는데 꽃봉오리 맺히는 거 보고 충격받음. 흙도 없이 물에서 자라는 게 신기해서 자꾸 쳐다보게 돼 🪷"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "_dignity.s",
+    "url": "https://www.threads.com/@_dignity.s/post/Dg8dn4ulFE6",
+    "views": 378,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/g0kIhfqFau",
+    "final_url": "https://www.coupang.com/vp/products/9698947363?itemId=29012517639&src=1139000&spec=10799999&addtag=400&ctag=9698947363&lptag=AF8919474&itime=20261217181355&pageType=PRODUCT&pageValue=9698947363&wPcid=17905526599079763164544&wRef=&wTime=20261217181355&redirect=landing&traceid=V0-101-ed5f30d97e540ad1&mcid=c1219293aced4691b50c537e89194235&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9698947363",
+    "title": "공룡 에어팟 케이스 노이즈캔슬링 이어폰 커버",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b2a3/6800dcf8dd7a3d1e08cf4e258c405053ea84c602b7321872b3a39537ebf0.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b2a3/6800dcf8dd7a3d1e08cf4e258c405053ea84c602b7321872b3a39537ebf0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e3c3/0b5f113984b3dcd63f92849d73abf9d53469de42f16315fecbd670897020.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d84a/ed327d921bad4599724debdbeb89c320422c8eca69db01bf4cec805c87af.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0539/983c51c3991bafb0436ebc2e26491adfecd05b34a2f82835314a40b3988a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7c20/f96533a1696c4e9f6f62ae90601c7a4768560c1bf60874553dc7746c35cb.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/g0kIhfqFau"
+    ],
+    "image_path": "images/04_공룡_에어팟_케이스_노이즈캔슬링_이어폰_커버.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "에어팟 꺼내려고 케이스 열 때마다 공룡 입 벌리는 모양이라 혼자 피식함. 카페에서 꺼냈더니 옆 사람이 뭐냐고 물어봄 ㅋㅋ 쓸수록 애착 가는 케이스임 🦖",
+    "b": "진지하게 꺼냈는데 이빨 가득한 거 보이면 나도 모르게 웃게 됨. 가방 속에서 존재감이 너무 강해서 잃어버릴 걱정도 없어. 이거 없던 시절로 돌아가긴 싫음 🦕"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "ak2027_1",
+    "url": "https://www.threads.com/@ak2027_1/post/Dg7vrermD02",
+    "views": 125,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtIYHzBL7k",
+    "final_url": "https://www.coupang.com/vp/products/7925691039?itemId=22490850926&src=1139000&spec=10799999&addtag=400&ctag=7925691039&lptag=AF4011640&itime=20261217181406&pageType=PRODUCT&pageValue=7925691039&wPcid=17905526599079763164544&wRef=&wTime=20261217181406&redirect=landing&traceid=V0-101-1c3806267e2b391c&mcid=6f312af8e999442193bde430ff1da756&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7925691039",
+    "title": "완전두유 검은콩 17곡 고칼슘, 190ml, 60개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/317162269483160-4890680e-57f9-4445-a75e-aedb4ca9e4c9.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/317162269483160-4890680e-57f9-4445-a75e-aedb4ca9e4c9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70181260641114-7a322b80-48f9-4c1f-aedf-26d31de483b9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/152803006149362-68a45d9e-a346-4a72-a5e5-234df3d4773d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/640342312119678-f12e7b71-d40f-4a4d-a0c0-eb92838f1b3a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70000015818090-b028014f-cae9-41fc-a7f2-a2ac3b8e8455.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/640509142720499-74194126-9d8c-4339-ba18-8d536435239c.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtIYHzBL7k"
+    ],
+    "image_path": "images/05_완전두유_검은콩_17곡_고칼슘,_190ml,_60개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아침마다 뭐 마실까 고민하다가 그냥 이거 하나 집어 마시게 됨. 검은콩 맛이 고소해서 질리지 않고 꾸준히 먹게 되더라. 60개 쟁여두고 쓰는 삶 너무 편함 🥛",
+    "b": "사무실 서랍에 이거 쟁여뒀더니 오후 허기 때 진짜 유용함. 달지 않아서 부담 없이 하루 하나씩 먹고 있어. 간식 고민이 확 줄어든 느낌 🖤"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "09.72___",
+    "url": "https://www.threads.com/@09.72___/post/Dg7blb1Iy58",
+    "views": 123,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-14",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtxILYx8z6",
+    "final_url": "https://www.coupang.com/vp/products/9192789408?itemId=51752202&src=1139000&spec=10799999&addtag=400&ctag=9192789408&lptag=AF8474418&itime=20261217181419&pageType=PRODUCT&pageValue=9192789408&wPcid=17905526599079763164544&wRef=&wTime=20261217181419&redirect=landing&traceid=V0-101-38e311c158fec3fb&mcid=d3c18c0314a54b9587fa4014b4d336df&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9192789408",
+    "title": "에어보스 올인원 방한 유모차커버, GRAY, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/16923727576197-aefdbd29-ecfe-40b9-84ac-657862000585.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/16923727576197-aefdbd29-ecfe-40b9-84ac-657862000585.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/product/image/vendoritem/2017/10/30/3076936854/1285a248-8b67-4db4-8d62-edcafe399f0c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/product/image/vendoritem/2017/10/30/3076936854/1fad5f9e-8b74-4180-ae41-ff9bf6c9e2f4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/product/image/vendoritem/2017/10/30/3076936854/1ab0754c-0629-49fa-a1cb-d17f40925a48.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/10415242130569-d8cddf78-4edd-4eb9-9656-31a85d9426a1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/17076354590173-5952492a-5eb1-4173-9222-6dc49427ed2a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtxILYx8z6"
+    ],
+    "image_path": "images/06_에어보스_올인원_방한_유모차커버,_GRAY,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울에 애 태우고 나갈 때 이거 씌우면 바람이 확 막히는 게 느껴짐. 아이도 덜 보채는 것 같아서 외출이 훨씬 수월해졌어. 이거 없던 겨울 생각하면 아찔함 🩶",
+    "b": "유모차 커버 씌우고 나면 아늑한 텐트 느낌임. 앞에 창문이 있어서 아이 표정 보면서 다닐 수 있어서 좋더라. 그레이 색도 세련돼 보여서 마음에 드는 중 🍃"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgCCSxCAf29",
+    "views": 122,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 1.3,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jv7kak8Q8q",
+    "final_url": "https://www.coupang.com/vp/products/1414809213?itemId=292909858&vendorItemId=86285862718&src=1139000&spec=10799999&addtag=400&ctag=1414809213&lptag=AF3606769&itime=20261217181430&pageType=PRODUCT&pageValue=1414809213&wPcid=17905526599079763164544&wRef=&wTime=20261217181430&redirect=landing&traceid=V0-801-b614b749ecb961d1&mcid=b6631cc4fee14b199db1c55a81e54576&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=042e47fe47&subid=&campaigntype=&puid=&ctime=1797383492&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1414809213",
+    "title": "라운드랩 독도 토너, 500ml, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26057882661321-ae022f14-80fb-4551-ae9d-c1a8986f442c.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26057882661321-ae022f14-80fb-4551-ae9d-c1a8986f442c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/80969570111624-1944dbd8-6d3e-405d-b78d-2b975eb73f5f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70992991384879-d9517e9b-9168-46dd-a1f3-56af8585fe67.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/9851686033416-2dd29972-9637-42d4-bcb0-aa250ddbb4df.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/9775531258037-7ee38d9a-6af8-48be-83a6-b8988d463e66.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/9790836294004-e98bf0b2-ab54-4ce4-92d3-da5caf8fccce.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/81110122274196-392e1646-33bd-4cc8-b578-54405097d082.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70815997396193-a44856cb-ea0a-4e2a-838d-70170075be8f.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jv7kak8Q8q"
+    ],
+    "image_path": "images/07_라운드랩_독도_토너,_500ml,_2개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "세안하고 이거 발랐더니 당기는 느낌이 한결 덜해짐. 500ml 두 개라 한참 가서 아끼지 않아도 돼서 그게 제일 좋음. 자기 전 루틴에 자리 잡게 됨 💧",
+    "b": "뭘 써야 할지 모르겠어서 일단 써봤는데 순하고 자극 없어서 계속 쓰게 됨. 세안 후 토닥토닥 발라주는 게 요즘 하루 마무리 루틴이 됨. 용량 넉넉한 것도 마음 편해 🌊"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "lssn6841",
+    "url": "https://www.threads.com/@lssn6841/post/Dg_j30VEYId",
+    "views": 71,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 1.3,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jugOlThBEy",
+    "final_url": "https://www.coupang.com/vp/products/9858009121?itemId=29526184865&src=1139000&spec=10799999&addtag=400&ctag=9858009121&lptag=AF6859643&itime=20261217181513&pageType=PRODUCT&pageValue=9858009121&wPcid=17905526599079763164544&wRef=&wTime=20261217181513&redirect=landing&traceid=V0-101-0ce171b1c9bccad3&mcid=c1dbbeb935044d2f91fbdab7ee029e59&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9858009121",
+    "title": "욕실 하수구 머리카락 청소 집게 세면대 배수구 이물질 제거 집게 쓰레기 집게 청소도구+수납받침 세트(오염물에 손 안 닿고 머리카락/쓰레기 집기 가능)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/23a9/a237745d8734e583033bf0d2d362b1db9f9fc147a2294c6a19acbc37546c.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/23a9/a237745d8734e583033bf0d2d362b1db9f9fc147a2294c6a19acbc37546c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/93d9/6d4f3ce07115e8143e3526485f1bcd2022f6e7f17d5b50b8bd9f43867b6b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4f21/2225d24701c727a69fc9bdfbd60fb1e5bb19da958825e7e6ae6c3b9644e1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/be4e/f93755300a62fc15a3a51f1ef16eb6002b032a1fe7dd23f099456d0ac45d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/bcf1/738a0fe512b323d9d2d2f4673d0d5fec337a4b220cf057cc72668b118df2.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jugOlThBEy"
+    ],
+    "image_path": "images/08_욕실_하수구_머리카락_청소_집게_세면대_배수구_이물질_제거_집게_쓰레기_.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "하수구 머리카락 치우는 거 맨날 미루다가 이거 쓰고 나서 바로 집어버리게 됨. 손 안 닿으니까 거부감이 싹 없어짐. 청소 텀이 확 짧아진 게 느껴짐 🧹",
+    "b": "집게로 슥 집어서 한 번에 뽑아내는 순간 뭔가 뿌듯하기까지 함 ㅋㅋ 욕실 청소 도구 중에 이게 제일 활약 중. 수납 받침도 있어서 어디 둘지 고민도 없어 ✨"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "jjoljjol297",
+    "url": "https://www.threads.com/@jjoljjol297/post/Dg8b1sfjY2s",
+    "views": 60,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jrRtQQ9x5E",
+    "final_url": "https://www.coupang.com/vp/products/1605302306?itemId=19224007739&src=1139000&spec=10799999&addtag=400&ctag=1605302306&lptag=AF8481519&itime=20261217181523&pageType=PRODUCT&pageValue=1605302306&wPcid=17905526599079763164544&wRef=&wTime=20261217181523&redirect=landing&traceid=V0-101-c797619d54dd4bbd&mcid=e0a49bd1f1c0450d94fc84a12d280a0a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1605302306",
+    "title": "곰곰 냉장 생 만두피, 270g, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/641253630504412-d9483d3d-e43a-4164-9f84-5a0bf28fd7fc.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/641253630504412-d9483d3d-e43a-4164-9f84-5a0bf28fd7fc.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/379817434104-e4d351a6-a564-4299-b87b-900c4cdef56c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/379902113407-5036e06f-9477-4a23-8bae-6012fc0bd2d7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/3283340752953-93768bbc-d580-4083-b0d4-ce0cad95695b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/380106097480-00a653d4-2d5c-425f-91ba-cc54d289f559.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/641128761019080-742dd7d4-6207-43eb-b493-4c4d6a7812f0.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/894999239966979-4c119761-0323-49a9-9955-f22334cd574e.png",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_f8068a76-fd36-4345-bb0e-255b2ec642f6.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jrRtQQ9x5E"
+    ],
+    "image_path": "images/09_곰곰_냉장_생_만두피,_270g,_2개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "만두 빚고 싶을 때마다 피 만들기 귀찮아서 미뤘는데 이거 사고 나서 주말 만두가 루틴 됨. 쫄깃한 식감이 생각보다 괜찮아서 계속 쓰게 됨. 냉장이라 그런지 느낌이 달라 🥟",
+    "b": "집에서 만두 직접 싸는 거 처음 해봤는데 이거 덕분에 허들이 낮아진 느낌. 쪄냈을 때 식감이 살아 있어서 깜짝 놀랐어. 이제 냉동 완제품 대신 이걸로 굳혀가는 중 🥟"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "osip.bapsang",
+    "url": "https://www.threads.com/@osip.bapsang/post/Dg9o66yD1QM",
+    "views": 58,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jt99eGW1ka",
+    "final_url": "https://www.coupang.com/vp/products/36794644?src=1139000&spec=10799999&addtag=400&ctag=36794644&lptag=AF2937561&itime=20261217181533&pageType=PRODUCT&pageValue=36794644&wPcid=17905526599079763164544&wRef=&wTime=20261217181533&redirect=landing&traceid=V0-183-9d910ae8e9bd3921&mcid=fc0d529874994c86acb35eba1e08efc5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=osipbapsang&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "36794644",
+    "title": "다용도 논슬립 발판 62 x 42 x 2.6 cm, 우드, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1413454364440478-fae893e9-3c7a-4c92-9c89-90cb4fc9cd3a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1413454364440478-fae893e9-3c7a-4c92-9c89-90cb4fc9cd3a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/8406589867589690-86727941-6172-4821-b11c-aebe0e4599be.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/8405035867577218-9f03a253-3752-4d4c-835a-24b39028e7f8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7794072859907117-c8166407-b1d9-4df7-8d60-3ac5e4e4510f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7794072870622546-47574521-9ffd-4160-865f-6ce33d44f012.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7794072869000559-40c18403-30b2-4d56-9b35-ba6197c6fb8c.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jt99eGW1ka"
+    ],
+    "image_path": "images/10_다용도_논슬립_발판_62_x_42_x_2.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "욕실 앞에 뒀더니 나무 느낌이 집 분위기 살려주는 것 같음. 미끄러지지 않아서 아침마다 안심되는 것도 있어. 비싸 보이는데 실용적이기까지 해서 계속 보게 됨 🪵",
+    "b": "침대 옆에 두고 아침에 발 딛는 용으로 씀. 차가운 바닥 안 닿아도 돼서 기상이 한결 나아졌어. 나무 결이 예뻐서 괜히 자꾸 쳐다보게 되는 발판임 🌿"
+   }
+  }
+ ]
+}
