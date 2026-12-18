@@ -1,0 +1,436 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-18T22:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-18T22:18:18"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "yeonstyle1104",
+    "url": "https://www.threads.com/@yeonstyle1104/post/Dg_I8JRIFEw",
+    "views": 895,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jvlj0X1oYe",
+    "final_url": "https://www.coupang.com/vp/products/8223366621?itemId=23642141450&vendorItemId=90667539542&src=1139000&spec=10799999&addtag=400&ctag=8223366621&lptag=AF4266829&itime=20261218221307&pageType=PRODUCT&pageValue=8223366621&wPcid=17975673523093841830535&wRef=&wTime=20261218221307&redirect=landing&traceid=V0-183-f5f31ee29ded371a&mcid=915ee01866af413094ce5dd12a6a9e9d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8223366621",
+    "title": "Innovia 자동 종이 타월 디스펜서 화이트 터치리스 캐비닛 아래 장착 주방 필수템 심플",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/f987/f7f9924040c2929e8e786d1ec10f7ede7493df6435df5de29c41834c29cc.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f987/f7f9924040c2929e8e786d1ec10f7ede7493df6435df5de29c41834c29cc.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jvlj0X1oYe"
+    ],
+    "image_path": "images/01_Innovia_자동_종이_타월_디스펜서_화이트_터치리스_캐비닛_아래_장착.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "싱크대 밑에 달아뒀더니 손 더러울 때 손 안 대도 쭉 나와서 진짜 편함. 붙여두고 나서 주방에서 종이타월 뽑는 게 이렇게 쾌적한 일인 줄 몰랐어 😮",
+    "b": "주방 캐비닛 아래 센서 달린 디스펜서 설치했는데 생각보다 딱 필요한 만큼만 나와서 낭비가 줄었어. 모양도 깔끔해서 주방 분위기 괜히 올라간 느낌 ✨"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "dororong_1171",
+    "url": "https://www.threads.com/@dororong_1171/post/Dg_IHd2gZ69",
+    "views": 424,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jq2a8IhX5g",
+    "final_url": "https://www.coupang.com/vp/products/8056270459?itemId=26968090406&vendorItemId=96300401586&src=1139000&spec=10799999&addtag=400&ctag=8056270459&lptag=AF4137554&itime=20261218221316&pageType=PRODUCT&pageValue=8056270459&wPcid=17975673523093841830535&wRef=&wTime=20261218221316&redirect=landing&traceid=V0-183-6318c6c3f15b2c84&mcid=7d115e3f88184ba480dc1b9f056c63cf&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8056270459",
+    "title": "헤어플러스 단백질 본드 워터 에센스 플라워 가든, 100ml, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/9093/5aadd1dbd7c9c233c519a71cebbf09c81ac469f81897c9b3c034c72eca41.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9093/5aadd1dbd7c9c233c519a71cebbf09c81ac469f81897c9b3c034c72eca41.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jq2a8IhX5g"
+    ],
+    "image_path": "images/02_헤어플러스_단백질_본드_워터_에센스_플라워_가든,_100ml,_2개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "드라이 전에 이거 뿌리고 하니까 머리 만지는 느낌이 좀 달라진 것 같음. 플라워 향이 은은해서 아침마다 기분 좋아지는 게 뜻밖의 수확 🌸",
+    "b": "스프레이 타입이라 뿌리기 편하고 끈적임도 별로 없어서 계속 손이 가. 꾸준히 써봐야 알겠지만 일단 머리카락이 덜 푸석한 느낌은 있어 💕"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "sodam.edit",
+    "url": "https://www.threads.com/@sodam.edit/post/Dg_EGzyE7G_",
+    "views": 398,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/iYwJj16dKC",
+    "final_url": "https://www.coupang.com/vp/products/9755467975?itemId=29209012257&src=1139000&spec=10799999&addtag=400&ctag=9755467975&lptag=AF9832978&itime=20261218221324&pageType=PRODUCT&pageValue=9755467975&wPcid=17975673523093841830535&wRef=&wTime=20261218221324&redirect=landing&traceid=V0-101-330a7194f8f02efe&mcid=9320835aff4448feb1da582f13cc39c3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9755467975",
+    "title": "UNIQLO 램스울스탠드칼라가디건",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/a4f5/2a9527001d533786ce1e5a0fc2b1507b3df59d0ff9131bd30da1621ec473.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a4f5/2a9527001d533786ce1e5a0fc2b1507b3df59d0ff9131bd30da1621ec473.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/iYwJj16dKC"
+    ],
+    "image_path": "images/03_UNIQLO_램스울스탠드칼라가디건.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "스탠드 칼라가 목을 감싸줘서 머플러 없이도 되더라. 크림색이라 뭐랑 입어도 잘 어울리고 외출 준비가 훨씬 편해진 게 제일 맘에 들어 🤍",
+    "b": "유니클로 램스울인데 생각보다 훨씬 보들보들해서 처음 만졌을 때 좀 놀람. 출근길에 입고 나갔더니 하루 종일 따뜻했던 게 기억에 남아 🧶"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "wallwell198",
+    "url": "https://www.threads.com/@wallwell198/post/Dg_H6HFCUlq",
+    "views": 356,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/hC4OkSiOPY",
+    "final_url": "https://www.coupang.com/vp/products/9735099659?itemId=29133669456&src=1139000&spec=10799999&addtag=400&ctag=9735099659&lptag=AF4955872&itime=20261218221333&pageType=PRODUCT&pageValue=9735099659&wPcid=17975673523093841830535&wRef=&wTime=20261218221333&redirect=landing&traceid=V0-101-783fdaa379b8842e&mcid=995341b234c94b0f9f46363798b2caac&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9735099659",
+    "title": "null -",
+    "image_url": "https://image10.coupangcdn.com/image/mobile/v3/img_fb_like.png",
+    "gallery": [],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/hC4OkSiOPY"
+    ],
+    "image_path": "images/04_null_-.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "며칠째 고민하다가 결국 질러버렸는데 아직까지 후회는 없어. 이런 소소한 거 하나씩 채워가는 재미가 있더라고 🛒",
+    "b": "뭔가 사야 할 것 같은 느낌... 장바구니에 담아두고 보다가 그냥 결제해버림. 오길 기다리는 지금이 제일 설레는 것 같기도 😅"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "yukahyu_appa",
+    "url": "https://www.threads.com/@yukahyu_appa/post/Dg_ECG_E74R",
+    "views": 215,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jvT1BFQbG8",
+    "final_url": "https://www.coupang.com/vp/products/8042727508?itemId=22525052430&src=1139000&spec=10799999&addtag=400&ctag=8042727508&lptag=AF0937896&itime=20261218221407&pageType=PRODUCT&pageValue=8042727508&wPcid=17975673523093841830535&wRef=&wTime=20261218221407&redirect=landing&traceid=V0-101-688717087a3ac98f&mcid=232597e4388349aa91c28fd4ed5cb13f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8042727508",
+    "title": "맨치트 사각페스츄리시트 생지 중 (냉동)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/4475a77f-f448-480e-afdd-78f65f22fabb4675377796835063204.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/4475a77f-f448-480e-afdd-78f65f22fabb4675377796835063204.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/welajuev/ae85b59cf4514926ae02b18cb4b21335.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/8c76y5ix/ccb05dbb256849599b8971211924949d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/nxaxbpow/8785f5eadfbe493a824ad8a89e7a7266.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/8h9kxxe3/20cdeae5a1f0487b8313141d1f9776c1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/uqzocgku/fc7c46f62a654e4d89b341cdd1c99fd9.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jvT1BFQbG8"
+    ],
+    "image_path": "images/05_맨치트_사각페스츄리시트_생지_중_(냉동).jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "집에서 크루아상 만들어보겠다고 질렀는데 반죽 결이 생각보다 잘 살아나서 신기했어. 오븐에서 꺼낼 때 버터 냄새 올라오는 거 진짜 최고 🥐",
+    "b": "냉동실에 쟁여두고 주말마다 꺼내 굽고 있음. 반죽 직접 안 만들어도 되니까 베이킹 허들이 많이 낮아진 느낌이라 자꾸 손이 가 🧈"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "starhodo1",
+    "url": "https://www.threads.com/@starhodo1/post/Dg_GUqvk8Va",
+    "views": 185,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jvVsTwhVOm",
+    "final_url": "https://www.coupang.com/vp/products/9834832265?itemId=29458335883&src=1139000&spec=10799999&addtag=400&ctag=9834832265&lptag=AF1913266&itime=20261218221415&pageType=PRODUCT&pageValue=9834832265&wPcid=17975673523093841830535&wRef=&wTime=20261218221415&redirect=landing&traceid=V0-101-9cb200435cef3887&mcid=18d47265c4104750b9841ea52372c78c&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9834832265",
+    "title": "패딩 목때오염방지 투명5cm+10cm 흰색테이프 2.5cm세트, 2세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/24a62f5d5b902101edad98e9e9efd7b2_1797026212601.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/prod/24a62f5d5b902101edad98e9e9efd7b2_1797026212601.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b3e6/d3de903d888bc0345264ad1a582c838c08258bfe7373e5c7585ac790a267.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a3a8/2e5077ea5bfd116489e5f8e2dc08e9dd8f1b4054d508a6831f93322e3e71.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6759/ef84e15b573b33c6bb623b2d71bf18e475194a160f19450126e9f6c3273d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a356/9be6750b45337031c2158d5d4bdff3cfc19c268c8d9e9b3f106b89c8d300.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jvVsTwhVOm"
+    ],
+    "image_path": "images/06_패딩_목때오염방지_투명5cm+10cm_흰색테이프_2.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "패딩 목 부분이 금방 까매지는 게 싫어서 붙여봤는데 확실히 때가 덜 타더라. 흰색 테이프라 티도 별로 안 나서 다행이야 🙌",
+    "b": "투명이랑 흰색 두 종류라 패딩 색에 맞게 골라 쓸 수 있어서 좋음. 세탁 주기 걱정이 줄어드니까 패딩을 더 편하게 입게 됐어 👍"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 1.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jxOVaK3lJs",
+    "final_url": "https://www.coupang.com/vp/products/7444557678?itemId=19366793156&vendorItemId=86469250569&src=1139000&spec=10799999&addtag=400&ctag=7444557678&lptag=AF3606769&itime=20261218221456&pageType=PRODUCT&pageValue=7444557678&wPcid=17975673523093841830535&wRef=&wTime=20261218221456&redirect=landing&traceid=V0-801-b43df20053de86df&mcid=46616d47aef64b919febf937214b7c33&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=045baa8b98&subid=&campaigntype=&puid=&ctime=1797472153&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7444557678",
+    "title": "미샤 비타씨플러스 데일리 토닝 시트 마스크, 30개입, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/d6ca/e3d6d8eae9293d271310d682a5cfa0d446267f1dc8f388128bef54f8a50e.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/1025_amir_coupang_oct_80k/d6ca/e3d6d8eae9293d271310d682a5cfa0d446267f1dc8f388128bef54f8a50e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/07/04/14/8/bdae0c2f-e394-4922-bd6d-04cf4b83a07d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/07/04/14/8/e70cffe7-7def-4e49-8dbc-d1627a15d55f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1068755251919354-01362fba-f668-4660-9787-2a5899917aac.JPG",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/84736667029669-4d387a7c-7799-4cbd-bcc6-18af95bab7b5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13637632576038-c07a0ae2-cc84-47ef-84db-ed1f5661d76b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/36538107761587-0301d5d0-38c2-4b2e-9cf5-be68ed8fc041.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/36538186250704-05970d05-6809-4a27-ba87-c35491493a02.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jxOVaK3lJs"
+    ],
+    "image_path": "images/07_미샤_비타씨플러스_데일리_토닝_시트_마스크,_30개입,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "30개입 한 통 사두고 매일 하나씩 쓰고 있는데 의외로 귀찮지 않고 습관이 됨. 붙이고 나서 피부가 차분해진 느낌이라 기분도 같이 좋아져 🍋",
+    "b": "노란 통이 욕실에 딱 꽂혀있으면 왠지 부지런한 사람 같은 느낌 ㅋㅋ 아침 세수 후 짧게 올려두는 게 나름 작은 루틴이 됐어 ✨"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "lssn6841",
+    "url": "https://www.threads.com/@lssn6841/post/Dg_j30VEYId",
+    "views": 73,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jugOlThBEy",
+    "final_url": "https://www.coupang.com/vp/products/9858009121?itemId=29526184865&src=1139000&spec=10799999&addtag=400&ctag=9858009121&lptag=AF6859643&itime=20261218221504&pageType=PRODUCT&pageValue=9858009121&wPcid=17975673523093841830535&wRef=&wTime=20261218221504&redirect=landing&traceid=V0-101-0ce171b1c9bccad3&mcid=46f6915c4a5f40958ea09f38c2b61951&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9858009121",
+    "title": "욕실 하수구 머리카락 청소 집게 세면대 배수구 이물질 제거 집게 쓰레기 집게 청소도구+수납받침 세트(오염물에 손 안 닿고 머리카락/쓰레기 집기 가능)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/23a9/a237745d8734e583033bf0d2d362b1db9f9fc147a2294c6a19acbc37546c.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/23a9/a237745d8734e583033bf0d2d362b1db9f9fc147a2294c6a19acbc37546c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/93d9/6d4f3ce07115e8143e3526485f1bcd2022f6e7f17d5b50b8bd9f43867b6b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4f21/2225d24701c727a69fc9bdfbd60fb1e5bb19da958825e7e6ae6c3b9644e1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/be4e/f93755300a62fc15a3a51f1ef16eb6002b032a1fe7dd23f099456d0ac45d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/bcf1/738a0fe512b323d9d2d2f4673d0d5fec337a4b220cf057cc72668b118df2.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jugOlThBEy"
+    ],
+    "image_path": "images/08_욕실_하수구_머리카락_청소_집게_세면대_배수구_이물질_제거_집게_쓰레기_.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "하수구 머리카락 치우는 게 제일 싫었는데 이거 쓰니까 손 한 번 안 닿고 집을 수 있어서 진짜 혁명이다. 욕실 청소 거부감이 확 줄었어 😮",
+    "b": "작은 집게인데 받침대에 꽂아두면 화장실에 자연스럽게 녹아들어. 쓰고 꽂아두기만 하면 돼서 번거롭지 않고 오래 쓸 것 같음 🚿"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "chemi.linker_m3050",
+    "url": "https://www.threads.com/@chemi.linker_m3050/post/Dg_JpSIE1bv",
+    "views": 51,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jvfVfLlLOK",
+    "final_url": "https://www.coupang.com/vp/products/9179507480?src=1139000&spec=10799999&addtag=400&ctag=9179507480&lptag=AF6717686&itime=20261218221512&pageType=PRODUCT&pageValue=9179507480&wPcid=17975673523093841830535&wRef=&wTime=20261218221512&redirect=landing&traceid=V0-181-ff484123c09a8070&mcid=f7f975d24c8147bc88145edf262b77e6&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9179507480",
+    "title": "한빛 괴물화력 화목난로 캠핑 연통 미니 야외 내열유리 가정용 실내 불멍 장작",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/aaee/847bdf16b85b9e98f741d30bc3a4974814690318bb38d5e9d7eea5916394.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/aaee/847bdf16b85b9e98f741d30bc3a4974814690318bb38d5e9d7eea5916394.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9ce3/12949a1749e5f87db43c05cf3024045d933df2d369eed86c1c111a8e24d8.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jvfVfLlLOK"
+    ],
+    "image_path": "images/09_한빛_괴물화력_화목난로_캠핑_연통_미니_야외_내열유리_가정용_실내_불멍_.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "장작 넣고 유리창으로 불 보고 있으면 캠핑장에서 시간 가는 줄 모름. 화력이 생각보다 세서 텐트 안이 금방 훈훈해지는 게 진짜 좋더라 🔥",
+    "b": "불멍 하고 싶어서 질렀는데 내열유리로 불꽃 보는 게 생각보다 힐링 그 자체임. 겨울 캠핑에 이거 하나 있으니까 완전 달라지더라 🪵"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "life_is_kise_honey_tips",
+    "url": "https://www.threads.com/@life_is_kise_honey_tips/post/DhBrD2tgQgL",
+    "views": 41,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 1.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtp7ytbMqG",
+    "final_url": "https://www.coupang.com/vp/products/7510107709?itemId=19670024855&src=1139000&spec=10799999&addtag=400&ctag=7510107709&lptag=AF5702373&itime=20261218221520&pageType=PRODUCT&pageValue=7510107709&wPcid=17975673523093841830535&wRef=&wTime=20261218221520&redirect=landing&traceid=V0-101-f9e9f8b5c0284b25&mcid=599ff3a2ef4d4d929dc0240da8fe16cf&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7510107709",
+    "title": "포스트 에너지바 밸런스, 500g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/24382900999240-cbb2a5d0-8f6c-44ca-99cc-0b4e3b55ed5f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/24382900999240-cbb2a5d0-8f6c-44ca-99cc-0b4e3b55ed5f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106041665228-ee14e734-b4f2-4e34-b889-3651a4a0cdb2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/19725427663879-9025d67a-c32b-4a54-91a8-4c63d1ce6ef6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106126035104-d763987b-e53d-4ee6-8b88-dd532463c0ce.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106231270038-5da06f59-ecbd-4e6a-a6f0-b81100e65df1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82939750917135-bde9a159-8454-41f1-a80b-fceaef76c706.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/19725455313441-91f9354d-a1cd-4bb5-94df-c41d49be617f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82939771246714-03f773cf-3b38-4741-bd86-93b0f94493a2.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtp7ytbMqG"
+    ],
+    "image_path": "images/10_포스트_에너지바_밸런스,_500g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "오후 3시쯤 되면 항상 배고픈데 이거 하나 먹으면 버텨짐. 견과류랑 초콜릿 조합이 질리지 않아서 요즘 서랍에 쟁여두고 있어 🍫",
+    "b": "운동 끝나고 하나 먹으면 적당히 든든해서 요즘 꼭 챙기게 됨. 10개입이라 가방에 몇 개 넣어다니기 딱 좋고 부담도 없어 💪"
+   }
+  }
+ ]
+}
