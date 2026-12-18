@@ -1,0 +1,456 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-18T13:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-18T13:22:00"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "1111_hn",
+    "url": "https://www.threads.com/@1111_hn/post/Dg9lG4xk77h",
+    "views": 857,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/juW6S3pi1s",
+    "final_url": "https://www.coupang.com/vp/products/2149399350?itemId=3650134700&vendorItemId=71635628324&src=1191000&spec=10999999&addtag=400&ctag=2149399350&lptag=CFM19015888&itime=20261218131555&pageType=PRODUCT&pageValue=2149399350&wPcid=17975673523093841830535&wRef=&wTime=20261218131555&redirect=landing&abTestInfo=&mcid=1fc38ca4269144b58fc899ee84e8a02a&sharesource=sharebutton&style=&isshortened=Y&settlement=N",
+    "product_id": "2149399350",
+    "title": "포레스 인테리어 DIY 인조 연두잔디 30 x 30 cm, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2020/09/23/11/4/f41b57cc-5c11-47c8-a0e0-a00ab480cfd7.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2020/09/23/11/4/f41b57cc-5c11-47c8-a0e0-a00ab480cfd7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/101324810585997-4fe511ab-b893-4eb3-985f-aa82c5d1558b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/86671829197838-37dc1352-d345-45dc-9972-f19f54032273.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/115086287242296-48798ddc-7447-4d24-bbf4-ddf0a765f14e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/101324887059265-b7e93c42-ec20-4c76-8b2a-75b01d196710.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/18024390528045-b18414d8-a262-4bfa-a39f-d9f7315db6c6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/101324912558914-d7481b8a-4928-41a6-886d-c8fc75b3cfff.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/101324916160185-64f521d7-e1c6-4ad8-839a-3bb04ae728a9.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/juW6S3pi1s"
+    ],
+    "image_path": "images/01_포레스_인테리어_DIY_인조_연두잔디_30_x_30_cm,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "베란다 구석에 몇 장 깔았는데 갑자기 공간이 살아남. 맨날 그냥 지나쳤던 자리인데 초록빛 보이니까 기분이 달라지더라고. 괜히 거기서 커피 한 잔 마시게 됨 🌿",
+    "b": "셀프 인테리어 소품으로 썼는데 색이 진짜 연두색이라 너무 예쁨. 플랜트 소품 아래 깔았더니 훨씬 감성 있어 보여서 만족함. 사진 찍으면 꼭 화분 화보 같아서 계속 찍게 됨 🍀"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "monpetitchat0711",
+    "url": "https://www.threads.com/@monpetitchat0711/post/Dg9mmbImbSm",
+    "views": 402,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtUsDhG9xQ",
+    "final_url": "https://www.coupang.com/vp/products/9796600780?itemId=29333767714&src=1139000&spec=10799999&addtag=400&ctag=9796600780&lptag=AF4732376&itime=20261218131604&pageType=PRODUCT&pageValue=9796600780&wPcid=17975673523093841830535&wRef=&wTime=20261218131604&redirect=landing&traceid=V0-101-40636aacc485a123&mcid=2f6df4bf7ad7498aa318bc36bb4a5dfe&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9796600780",
+    "title": "구찌 플로라 골저스 오키드 EDP",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/51e8/7bc4bb3fc9c2db70ab908744dbc47ab0419a6d7e3ea11b37dbc89d554b36.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/51e8/7bc4bb3fc9c2db70ab908744dbc47ab0419a6d7e3ea11b37dbc89d554b36.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtUsDhG9xQ"
+    ],
+    "image_path": "images/02_구찌_플로라_골저스_오키드_EDP.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "옷장 열 때마다 살짝 풍기는 향이 너무 좋아서 아껴두기 아까움. 꽃향인데 너무 무겁지 않아서 낮에 뿌려도 부담 없더라고. 결국 나가는 날마다 손이 가버리는 중 🌸",
+    "b": "노란 보틀이 너무 예뻐서 샀다가 향에 완전 반해버림. 오키드 향인데 달달하면서도 세련된 느낌이라 기분이 올라가. 책상에 올려두면 인테리어도 되는 거 실화임 ✨"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "hawk43127",
+    "url": "https://www.threads.com/@hawk43127/post/Dg9oYh5E0yF",
+    "views": 84,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/juYgSN8BLo",
+    "final_url": "https://www.coupang.com/vp/products/7140813540?itemId=17927562120&src=1139000&spec=10799999&addtag=400&ctag=7140813540&lptag=AF5235522&itime=20261218131715&pageType=PRODUCT&pageValue=7140813540&wPcid=17975673523093841830535&wRef=&wTime=20261218131715&redirect=landing&traceid=V0-101-616407bf67905b7c&mcid=e7fbbd8492b145e3a1d69b15f11a5af5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7140813540",
+    "title": "뉴트리코어 WCS 이노시톨 40:1 여성 영양제, 135g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/cd6fc567-ebe5-463c-af7c-81e46e245720_fixing_v2.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/prod/cd6fc567-ebe5-463c-af7c-81e46e245720_fixing_v2.png",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_7ae71583-4532-4986-a6f5-e3cb4d395d7e.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/juYgSN8BLo"
+    ],
+    "image_path": "images/03_뉴트리코어_WCS_이노시톨_40_1_여성_영양제,_135g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "스틱형이라 가방에 넣고 다니기 편해서 꾸준히 먹게 됨. 물에 타면 맛이 그렇게 튀지 않아서 거부감 없이 마심. 한 달 넘게 비우지 않고 이어온 영양제는 처음임 💊",
+    "b": "핑크 패키지가 너무 귀여워서 괜히 뿌듯한 기분. 여성 영양제 고르다가 이걸로 정착했는데 거르지 않고 먹게 되는 첫 영양제임. 아침마다 챙겨 먹는 루틴이 생기니 하루 시작이 달라지더라 🩷"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "__nick.im",
+    "url": "https://www.threads.com/@__nick.im/post/Dg9nP6djHv-",
+    "views": 83,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/juUdmiXogC",
+    "final_url": "https://www.coupang.com/vp/products/8847768527?itemId=25790742934&src=1139000&spec=10799999&addtag=400&ctag=8847768527&lptag=AF5969184&itime=20261218131726&pageType=PRODUCT&pageValue=8847768527&wPcid=17975673523093841830535&wRef=&wTime=20261218131726&redirect=landing&traceid=V0-101-874337669bb2cb51&mcid=96d3890f77514dbe8870a0a1aa4736d0&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8847768527",
+    "title": "[한국공식총판] 와그웨어 오리지널 와그웰리스",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3f9a/811688f44383d994275c4d653da1984017b04dd8b5f3528dc7c329753513.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/3f9a/811688f44383d994275c4d653da1984017b04dd8b5f3528dc7c329753513.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/juUdmiXogC"
+    ],
+    "image_path": "images/04_[한국공식총판]_와그웨어_오리지널_와그웰리스.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "우리 애 발에 신겼는데 본인이 걷는 게 너무 웃겨서 한참 웃었음. 근데 적응하고 나서 산책 나가면 주변 사람들한테 엄청 인기를 삼. 빨간 부츠 신고 쫑알쫑알 걷는 거 보면 진짜 행복함 🐾",
+    "b": "비 오는 날 발 보호하려고 샀는데 색이 너무 예뻐서 맑은 날도 신김. 처음엔 버둥거리더니 이제 오히려 신겨주면 산책 가는 줄 알고 흥분함. 입히고 나서 매일 사진 찍는 게 일상이 됨 🐶❤️"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 1.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jxOVaK3lJs",
+    "final_url": "https://www.coupang.com/vp/products/7444557678?itemId=19366793156&vendorItemId=86469250569&src=1139000&spec=10799999&addtag=400&ctag=7444557678&lptag=AF3606769&itime=20261218131735&pageType=PRODUCT&pageValue=7444557678&wPcid=17975673523093841830535&wRef=&wTime=20261218131735&redirect=landing&traceid=V0-801-b43df20053de86df&mcid=1d861c6c650542f9a670714cc298b319&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=045baa8b98&subid=&campaigntype=&puid=&ctime=1797472153&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7444557678",
+    "title": "미샤 비타씨플러스 데일리 토닝 시트 마스크, 30개입, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/d6ca/e3d6d8eae9293d271310d682a5cfa0d446267f1dc8f388128bef54f8a50e.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/1025_amir_coupang_oct_80k/d6ca/e3d6d8eae9293d271310d682a5cfa0d446267f1dc8f388128bef54f8a50e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/07/04/14/8/bdae0c2f-e394-4922-bd6d-04cf4b83a07d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/07/04/14/8/e70cffe7-7def-4e49-8dbc-d1627a15d55f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1068755251919354-01362fba-f668-4660-9787-2a5899917aac.JPG",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/84736667029669-4d387a7c-7799-4cbd-bcc6-18af95bab7b5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13637632576038-c07a0ae2-cc84-47ef-84db-ed1f5661d76b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/36538107761587-0301d5d0-38c2-4b2e-9cf5-be68ed8fc041.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/36538186250704-05970d05-6809-4a27-ba87-c35491493a02.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jxOVaK3lJs"
+    ],
+    "image_path": "images/05_미샤_비타씨플러스_데일리_토닝_시트_마스크,_30개입,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "30개 들이라 매일 쓰는 게 가능해서 사고 나서 습관이 됨. 낮에 피곤하다 싶으면 잠깐 올려두고 쉬면 기분 전환이 되더라고. 이제 없으면 허전한 아이템이 돼버렸음 😮",
+    "b": "노란 통이 욕실에 있으면 괜히 뭔가 열심히 사는 느낌. 시트 올리고 10분 멍 때리는 게 하루 중 제일 행복한 시간이 됨. 피부가 촉촉해지는 느낌이 나쁘지 않아서 계속 쓰게 됨 🍋✨"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "livingon_style",
+    "url": "https://www.threads.com/@livingon_style/post/Dg9c53LkVxP",
+    "views": 67,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/juoHvl36Jg",
+    "final_url": "https://www.coupang.com/vp/products/9797102964?itemId=29482646109&vendorItemId=96390739273&src=1139000&spec=10799999&addtag=400&ctag=9797102964&lptag=AF4266829&itime=20261218131745&pageType=PRODUCT&pageValue=9797102964&wPcid=17975673523093841830535&wRef=&wTime=20261218131745&redirect=landing&traceid=V0-183-d3621dc01f3c2ce6&mcid=0e37db786a6845c2b076b8a4910ce589&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9797102964",
+    "title": "모엔 차량용 도어 컵홀더 뒷좌석 컵홀더, 크림 화이트, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/770c/fc561fb6af5f9f24155aa9e0383a2c1bdcee877ac8669535013ead7d4f98.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/770c/fc561fb6af5f9f24155aa9e0383a2c1bdcee877ac8669535013ead7d4f98.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5866/1709206d18a99965df5e5e2dc7f6f3ac615b338f5e46d662a89e20a46d18.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/513d/0eaa0faf503f8ae9a7a66f4b9ae1edc1135ec225dc55d769e95d10321387.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1ac4/09618e94e665fd45c81ec739210e7049707d4fcd7524e093fe34b3c2ba95.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8557/de7da6eb95e326610e9f0afa3428c2f68eae25e51dc6b086c2e0f5ef60ea.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/eb6d/ee07b941ca79865332ba013dc76a8334a2fc0213eec7cf289623fafc8370.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/28df/8d2f9961226f172266975c3b9486c88abc4bb50f5f69ff586ec18796ae42.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d6b3/b19c3de53bc1f773ff0ada835dcf05c2648d653ca46c4e5180c877d68b1c.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/juoHvl36Jg"
+    ],
+    "image_path": "images/06_모엔_차량용_도어_컵홀더_뒷좌석_컵홀더,_크림_화이트,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "뒷좌석에 컵홀더가 없어서 맨날 불편했는데 이거 달고 나서 해결됨. 도어 패널에 착 붙는데 크림 화이트 색이 차 내부랑 너무 잘 어울림. 카페 테이크아웃 할 때마다 편해서 기분이 좋음 ☕",
+    "b": "애들이 뒷좌석에서 음료 들고 힘들어하는 거 보다가 달아줬는데 반응이 좋음. 접이식이라 안 쓸 땐 접어두면 돼서 깔끔하게 쓰고 있어. 조수석 도어에도 하나 더 달고 싶어진 중 🚗"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "osip.bapsang",
+    "url": "https://www.threads.com/@osip.bapsang/post/Dg9o66yD1QM",
+    "views": 59,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "http://link.coupang.com/a/jt99eGW1ka",
+    "final_url": "https://www.coupang.com/vp/products/36794644?src=1139000&spec=10799999&addtag=400&ctag=36794644&lptag=AF2937561&itime=20261218131753&pageType=PRODUCT&pageValue=36794644&wPcid=17975673523093841830535&wRef=&wTime=20261218131753&redirect=landing&traceid=V0-183-9d910ae8e9bd3921&mcid=4f6acf297dfb45c197269858aa25ca68&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=osipbapsang&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "36794644",
+    "title": "다용도 논슬립 발판 62 x 42 x 2.6 cm, 우드, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1413454364440478-fae893e9-3c7a-4c92-9c89-90cb4fc9cd3a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1413454364440478-fae893e9-3c7a-4c92-9c89-90cb4fc9cd3a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/8406589867589690-86727941-6172-4821-b11c-aebe0e4599be.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/8405035867577218-9f03a253-3752-4d4c-835a-24b39028e7f8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7794072859907117-c8166407-b1d9-4df7-8d60-3ac5e4e4510f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7794072870622546-47574521-9ffd-4160-865f-6ce33d44f012.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7794072869000559-40c18403-30b2-4d56-9b35-ba6197c6fb8c.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "http://link.coupang.com/a/jt99eGW1ka"
+    ],
+    "image_path": "images/07_다용도_논슬립_발판_62_x_42_x_2.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "욕실 앞에 뒀더니 발 닿는 나무 느낌이 너무 좋아서 거기 서있게 됨. 미끄럼 걱정 없이 쓰고 있고 생각보다 튼튼해서 만족함. 집이 갑자기 카페 감성 나는 것 같아서 뿌듯함 🪵",
+    "b": "침대 옆에 발판으로 뒀는데 아침마다 발 딛는 느낌이 달라짐. 차가운 타일 대신 나무 발판 밟으면 기분이 더 편하더라고. 괜히 집 전체가 따뜻해진 느낌이 드는 중 🌿"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "honeypick22",
+    "url": "https://www.threads.com/@honeypick22/post/Dg9QWndAjya",
+    "views": 46,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 3.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/juwXlj87gq",
+    "final_url": "https://www.coupang.com/vp/products/9511405942?itemId=28344063644&src=1139000&spec=10799999&addtag=400&ctag=9511405942&lptag=AF8839939&itime=20261218131801&pageType=PRODUCT&pageValue=9511405942&wPcid=17975673523093841830535&wRef=&wTime=20261218131801&redirect=landing&traceid=V0-101-3908906f46a3d986&mcid=45ae52815b064cfdb7a38cd801903656&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9511405942",
+    "title": "오브제 감성 글로리 침실 수면 무선 led 무드등 미니 조명",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/9a3a/37c6ff4617c300c60a1a587fababd76aee65f2d8649db657f1488fabd21f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9a3a/37c6ff4617c300c60a1a587fababd76aee65f2d8649db657f1488fabd21f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7191/77ae849060ef547a70f1f42b658cf3904dcd7ff8ba339df96ac261d6e24d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/348c/b39be6a686bfafacd155ea7a36e26385ee0a094e391317b1b06e18f5efc4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d7dd/78eda6db9759c9c5b4acbae65ee61439744e6bbc3bda21b1a2029494247b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/16d0/6bb8e528a34b92ef6f4de2576084d38e612009ac936c0e075d136c03b26d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9267/866b84eab774badcd2a4126ebbe17b29383e26e2d2d79b5631fab1e84111.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/juwXlj87gq"
+    ],
+    "image_path": "images/08_오브제_감성_글로리_침실_수면_무선_led_무드등_미니_조명.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "자기 전에 천장 불 끄고 이거만 켜두면 분위기가 완전 달라짐. 조도가 은은해서 눈이 편하고 괜히 나른해지면서 잠이 잘 와. 이제 없으면 잠드는 게 어색할 것 같음 🌙",
+    "b": "화장대 위에 올려뒀는데 그냥 인테리어 소품이 된 거임. 충전식이라 선 없이 어디든 들고 다닐 수 있어서 진짜 편리함. 버섯처럼 생긴 모양이 너무 귀여워서 보는 것만으로도 기분 올라감 🫧✨"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "gukbaaap._.jihye",
+    "url": "https://www.threads.com/@gukbaaap._.jihye/post/Dg9p2TTn8Uu",
+    "views": 41,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/juHU0tvspo",
+    "final_url": "https://www.coupang.com/vp/products/8397500743?itemId=25792095964&src=1139000&spec=10799999&addtag=400&ctag=8397500743&lptag=AF3881374&itime=20261218131809&pageType=PRODUCT&pageValue=8397500743&wPcid=17975673523093841830535&wRef=&wTime=20261218131809&redirect=landing&traceid=V0-101-e551e65ecbc7d459&mcid=81fb3020a06840098d43a4a83bed9eec&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8397500743",
+    "title": "하얀스지 스지전골 스지탕 스지수육 스지 도가니 삶은스지, 2개, 150g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/7ac7/d7e2d8239269d6da44a7b3c3743697cee0b4a47607549484ab57b7e4a16b.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7ac7/d7e2d8239269d6da44a7b3c3743697cee0b4a47607549484ab57b7e4a16b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/32ae/41bee87015ae532471e5ea2f7e17103719bf22cdcc432d3b08387f459066.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f49a/ac0ee36641598dccf0d74ba6cadb48ca220a15db30b8e5aa35068b33e1c6.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c148/4138ff3cddcdf3c2591426f28cfa1a1296e5e490d0d1e3fe2143c7d558d8.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f827/365ad6e52a255f5c34caaffdab4261a8bdd898ebf6f74e734c836c62b8d6.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e911/b5efd06f733bade7ca42716fb2c37750f0186781052f8b081a5235ffbd3d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/922c/ed82c82b5319121d3f8c68061663d98e7d923281ac16daac8fe587511e76.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a79d/579532063613876724395cbffe8f1ce0a8c248c8ca2c432b300d8727fe0b.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/juHU0tvspo"
+    ],
+    "image_path": "images/09_하얀스지_스지전골_스지탕_스지수육_스지_도가니_삶은스지,_2개,_150g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "스지탕 집에서 해먹으려고 샀는데 이미 삶아져 있어서 너무 편했음. 국물 내면서 먹었는데 집에서 이 맛 나는 게 신기할 정도로 맛있었어. 술 없어도 혼자 한 그릇 뚝딱함 🍲",
+    "b": "스지전골 한다고 사뒀다가 그냥 간장에 찍어 먹었는데 그것도 맛있음. 쫄깃한 식감이 진짜 고기집 수육 느낌이라 가성비가 말이 안 됨. 냉동해뒀다가 생각날 때 꺼내 먹는 게 루틴이 됨 🤤"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "life_is_kise_honey_tips",
+    "url": "https://www.threads.com/@life_is_kise_honey_tips/post/DhBrD2tgQgL",
+    "views": 41,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 1.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtp7ytbMqG",
+    "final_url": "https://www.coupang.com/vp/products/7510107709?itemId=19670024855&src=1139000&spec=10799999&addtag=400&ctag=7510107709&lptag=AF5702373&itime=20261218131819&pageType=PRODUCT&pageValue=7510107709&wPcid=17975673523093841830535&wRef=&wTime=20261218131819&redirect=landing&traceid=V0-101-f9e9f8b5c0284b25&mcid=ff0c7dc0174c4b9494bd88ff3624256f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7510107709",
+    "title": "포스트 에너지바 밸런스, 500g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/24382900999240-cbb2a5d0-8f6c-44ca-99cc-0b4e3b55ed5f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/24382900999240-cbb2a5d0-8f6c-44ca-99cc-0b4e3b55ed5f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106041665228-ee14e734-b4f2-4e34-b889-3651a4a0cdb2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/19725427663879-9025d67a-c32b-4a54-91a8-4c63d1ce6ef6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106126035104-d763987b-e53d-4ee6-8b88-dd532463c0ce.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106231270038-5da06f59-ecbd-4e6a-a6f0-b81100e65df1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82939750917135-bde9a159-8454-41f1-a80b-fceaef76c706.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/19725455313441-91f9354d-a1cd-4bb5-94df-c41d49be617f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82939771246714-03f773cf-3b38-4741-bd86-93b0f94493a2.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtp7ytbMqG"
+    ],
+    "image_path": "images/10_포스트_에너지바_밸런스,_500g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아침 굶고 나가는 날 가방에 하나 쑤셔 넣었는데 이게 꽤 든든하더라고. 초코 드리즐에 견과류 조합이라 먹는 재미도 있음. 500g 한 박스 샀는데 생각보다 금방 떨어지는 중 😅",
+    "b": "운동 가기 전에 하나 먹는 루틴이 생겼는데 적당히 달달해서 기분이 올라감. 뻑뻑하지 않아서 먹기 편하고 가방에 넣고 다니기도 좋음. 운동 없는 날도 간식으로 손이 가는 거 함정임 🏋️"
+   }
+  }
+ ]
+}
