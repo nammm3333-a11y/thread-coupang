@@ -1,0 +1,445 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-18T18:00:03",
+  "stopped": false,
+  "finished_at": "2026-12-18T18:19:05"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "harulife_2612",
+    "url": "https://www.threads.com/@harulife_2612/post/Dg-EqRYG-V_",
+    "views": 398,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/ju1sO9UA6S",
+    "final_url": "https://www.coupang.com/vp/products/7843102798?itemId=29212888791&vendorItemId=96345532363&src=1139000&spec=10799999&addtag=400&ctag=7843102798&lptag=AF1184689&itime=20261218181330&pageType=PRODUCT&pageValue=7843102798&wPcid=17975673523093841830535&wRef=&wTime=20261218181330&redirect=landing&traceid=V0-183-365512f7ab2474c5&mcid=e79bc1be795a4a71aa607b2c518d9fda&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=threads&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7843102798",
+    "title": "비비고 슈크림 붕어빵 300g + 단팥 300g, 1세트, 600g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/bde5/f73b950ba65c4329424e58d3ea4f75c95f7cf47d5777b8a6b10a9da5761a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/bde5/f73b950ba65c4329424e58d3ea4f75c95f7cf47d5777b8a6b10a9da5761a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/ju1sO9UA6S"
+    ],
+    "image_path": "images/01_비비고_슈크림_붕어빵_300g_+_단팥_300g,_1세트,_600g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "냉동 붕어빵이 이렇게 맛있을 줄 몰랐음... 단팥이랑 슈크림 같이 들어 있어서 질릴 틈이 없어. 에어프라이어에 돌렸을 때 겉바속촉 진짜 소름이었다 🐟🔥",
+    "b": "겨울 되니까 자꾸 붕어빵 생각나서 결국 질렀는데 슈크림 필링이 생각보다 꽉 차 있음. 단팥도 달달하니까 둘 다 먹다 보면 한 봉지 금방이야 😋"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "kisse0317",
+    "url": "https://www.threads.com/@kisse0317/post/Dg9_8scEd6H",
+    "views": 281,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jvdzktFpTM",
+    "final_url": "https://www.coupang.com/vp/products/9716238944?itemId=29073993914&src=1139000&spec=10799999&addtag=400&ctag=9716238944&lptag=AF8939972&itime=20261218181340&pageType=PRODUCT&pageValue=9716238944&wPcid=17975673523093841830535&wRef=&wTime=20261218181340&redirect=landing&traceid=V0-101-cf7faf8b65704c33&mcid=1f9b0763e08b4bc686b20243deecb734&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9716238944",
+    "title": "[무인양품] 틈새 청소용품 주걱 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/ea9d/007bf0d055213b51494ad826dac72282987e18c6bc9d1b2ba666a1d8803f.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ea9d/007bf0d055213b51494ad826dac72282987e18c6bc9d1b2ba666a1d8803f.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jvdzktFpTM"
+    ],
+    "image_path": "images/02_[무인양품]_틈새_청소용품_주걱_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "무지 주걱 하나 있으면 욕실 문틈이나 세면대 귀퉁이가 진짜 깔끔하게 닦임. 저 얇은 끝 모양이 의외로 딱 들어맞아서 쓸 때마다 뿌듯해 🧹",
+    "b": "손 안 닿는 틈새 청소가 너무 스트레스였는데 이거 쓰고 나서 그냥 싹 해결됨. 무지 특유의 군더더기 없는 흰색 디자인이라 욕실에 그냥 꽂아둬도 예뻐 ✨"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "inth_smallhous_",
+    "url": "https://www.threads.com/@inth_smallhous_/post/Dg-CIAngUge",
+    "views": 153,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jsblNraX48",
+    "final_url": "https://www.coupang.com/vp/products/1414809213?src=1139000&spec=10799999&addtag=400&ctag=1414809213&lptag=AF9469210&itime=20261218181348&pageType=PRODUCT&pageValue=1414809213&wPcid=17975673523093841830535&wRef=&wTime=20261218181348&redirect=landing&traceid=V0-183-b614b749ecb961d1&mcid=82dcb632966d490fa88c54d55ce86d5f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=threadsinth&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1414809213",
+    "title": "라운드랩 독도 토너, 500ml, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26057882661321-ae022f14-80fb-4551-ae9d-c1a8986f442c.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26057882661321-ae022f14-80fb-4551-ae9d-c1a8986f442c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/80969570111624-1944dbd8-6d3e-405d-b78d-2b975eb73f5f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70992991384879-d9517e9b-9168-46dd-a1f3-56af8585fe67.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/9851686033416-2dd29972-9637-42d4-bcb0-aa250ddbb4df.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/9775531258037-7ee38d9a-6af8-48be-83a6-b8988d463e66.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/9790836294004-e98bf0b2-ab54-4ce4-92d3-da5caf8fccce.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/81110122274196-392e1646-33bd-4cc8-b578-54405097d082.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70815997396193-a44856cb-ea0a-4e2a-838d-70170075be8f.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jsblNraX48"
+    ],
+    "image_path": "images/03_라운드랩_독도_토너,_500ml,_2개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "세안 후에 이거 풍성하게 덜어서 쓰는 게 하루 중 제일 좋아하는 순간임. 500ml 두 개라 아낌없이 써도 떨어질 걱정이 없어서 너무 편해 💧",
+    "b": "자극 없이 촉촉하게 마무리되는 느낌이 좋아서 계속 쓰게 되는 토너. 겨울 되면서 세안 후 땅기는 느낌이 덜한 것 같아서 기분 좋게 쓰고 있음 🌊"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 1.3,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jxOVaK3lJs",
+    "final_url": "https://www.coupang.com/vp/products/7444557678?itemId=19366793156&vendorItemId=86469250569&src=1139000&spec=10799999&addtag=400&ctag=7444557678&lptag=AF3606769&itime=20261218181356&pageType=PRODUCT&pageValue=7444557678&wPcid=17975673523093841830535&wRef=&wTime=20261218181356&redirect=landing&traceid=V0-801-b43df20053de86df&mcid=fcdef5dc3c1d4e3bbf051a8c7239258a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=045baa8b98&subid=&campaigntype=&puid=&ctime=1797472153&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7444557678",
+    "title": "미샤 비타씨플러스 데일리 토닝 시트 마스크, 30개입, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/d6ca/e3d6d8eae9293d271310d682a5cfa0d446267f1dc8f388128bef54f8a50e.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/1025_amir_coupang_oct_80k/d6ca/e3d6d8eae9293d271310d682a5cfa0d446267f1dc8f388128bef54f8a50e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/07/04/14/8/bdae0c2f-e394-4922-bd6d-04cf4b83a07d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/07/04/14/8/e70cffe7-7def-4e49-8dbc-d1627a15d55f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1068755251919354-01362fba-f668-4660-9787-2a5899917aac.JPG",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/84736667029669-4d387a7c-7799-4cbd-bcc6-18af95bab7b5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13637632576038-c07a0ae2-cc84-47ef-84db-ed1f5661d76b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/36538107761587-0301d5d0-38c2-4b2e-9cf5-be68ed8fc041.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/36538186250704-05970d05-6809-4a27-ba87-c35491493a02.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jxOVaK3lJs"
+    ],
+    "image_path": "images/04_미샤_비타씨플러스_데일리_토닝_시트_마스크,_30개입,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "노란 통에 30장 들어 있어서 꺼낼 때마다 흐뭇함... 씻고 나서 하나 딱 올리면 그날 하루 마무리되는 기분이고, 한 달 치 쟁여둔 안정감도 있어 😌",
+    "b": "마스크팩 귀찮아서 미루다가 이 통째로 사두니까 그냥 습관이 생겼음. 비타C라 뭔가 열심히 하는 느낌이 나서 괜히 기특한 것도 있어 🍋"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "lssn6841",
+    "url": "https://www.threads.com/@lssn6841/post/Dg_j30VEYId",
+    "views": 73,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.3,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jugOlThBEy",
+    "final_url": "https://www.coupang.com/vp/products/9858009121?itemId=29526184865&src=1139000&spec=10799999&addtag=400&ctag=9858009121&lptag=AF6859643&itime=20261218181405&pageType=PRODUCT&pageValue=9858009121&wPcid=17975673523093841830535&wRef=&wTime=20261218181405&redirect=landing&traceid=V0-101-0ce171b1c9bccad3&mcid=02b68defa48e4dac821465955594dbf5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9858009121",
+    "title": "욕실 하수구 머리카락 청소 집게 세면대 배수구 이물질 제거 집게 쓰레기 집게 청소도구+수납받침 세트(오염물에 손 안 닿고 머리카락/쓰레기 집기 가능)",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/23a9/a237745d8734e583033bf0d2d362b1db9f9fc147a2294c6a19acbc37546c.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/23a9/a237745d8734e583033bf0d2d362b1db9f9fc147a2294c6a19acbc37546c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/93d9/6d4f3ce07115e8143e3526485f1bcd2022f6e7f17d5b50b8bd9f43867b6b.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4f21/2225d24701c727a69fc9bdfbd60fb1e5bb19da958825e7e6ae6c3b9644e1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/be4e/f93755300a62fc15a3a51f1ef16eb6002b032a1fe7dd23f099456d0ac45d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/bcf1/738a0fe512b323d9d2d2f4673d0d5fec337a4b220cf057cc72668b118df2.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jugOlThBEy"
+    ],
+    "image_path": "images/05_욕실_하수구_머리카락_청소_집게_세면대_배수구_이물질_제거_집게_쓰레기_.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "하수구 머리카락 치우는 게 진짜 너무 싫었는데 이 집게 쓰고 나서 완전 달라짐. 손 하나도 안 닿고 한 번에 쭉 집어올려지니까 청소 텀이 짧아졌어 😮",
+    "b": "세면대 배수구 볼 때마다 미루고 싶었는데 이거 있으니까 그냥 바로 치우게 됨. 거치대에 걸어두면 욕실 정리도 되는 것 같아서 나름 뿌듯 👍"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "mi008.sun",
+    "url": "https://www.threads.com/@mi008.sun/post/Dg-CFpwExwU",
+    "views": 47,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtaKBeYsQ8",
+    "final_url": "https://www.coupang.com/vp/products/1518549619?itemId=2605880163&src=1139000&spec=10799999&addtag=400&ctag=1518549619&lptag=AF7453088&itime=20261218181414&pageType=PRODUCT&pageValue=1518549619&wPcid=17975673523093841830535&wRef=&wTime=20261218181414&redirect=landing&traceid=V0-101-0458d46b58af4e0b&mcid=1cf30a9e36c54e9f91d44e40fb2733a9&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1518549619",
+    "title": "고디바 까레 어쏘트먼트 컬렉션 50% 16p, 80g, 1세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/48707096898090-833e2ee0-7ed9-44a6-9eca-c69087d72c37.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/48707096898090-833e2ee0-7ed9-44a6-9eca-c69087d72c37.jpg",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_7ae71583-4532-4986-a6f5-e3cb4d395d7e.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtaKBeYsQ8",
+     "https://link.coupang.com/a/jtaLOAUiI0",
+     "https://link.coupang.com/a/jtaMAJrIw8"
+    ],
+    "image_path": "images/06_고디바_까레_어쏘트먼트_컬렉션_50%_16p,_80g,_1세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "고디바 금색 상자 열었을 때 기분이 진짜 좋음... 16조각 하나씩 꺼내 먹으면서 나 오늘 호사 누린다 싶었는데 내가 산 거임. 커피랑 같이 먹으면 더 맛있더라 ☕🍫",
+    "b": "50% 카카오라서 쓴맛이랑 단맛이 딱 중간인 느낌이 좋아. 얇은 까레 형태라 한 조각씩 천천히 음미할 수 있어서 집에서 카페 분위기 나는 것 같았음 🎁"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "life_is_kise_honey_tips",
+    "url": "https://www.threads.com/@life_is_kise_honey_tips/post/DhBrD2tgQgL",
+    "views": 41,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 1.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtp7ytbMqG",
+    "final_url": "https://www.coupang.com/vp/products/7510107709?itemId=19670024855&src=1139000&spec=10799999&addtag=400&ctag=7510107709&lptag=AF5702373&itime=20261218181423&pageType=PRODUCT&pageValue=7510107709&wPcid=17975673523093841830535&wRef=&wTime=20261218181423&redirect=landing&traceid=V0-101-f9e9f8b5c0284b25&mcid=623f7febd999476aa90a6c2e856ffc7b&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7510107709",
+    "title": "포스트 에너지바 밸런스, 500g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/24382900999240-cbb2a5d0-8f6c-44ca-99cc-0b4e3b55ed5f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/24382900999240-cbb2a5d0-8f6c-44ca-99cc-0b4e3b55ed5f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106041665228-ee14e734-b4f2-4e34-b889-3651a4a0cdb2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/19725427663879-9025d67a-c32b-4a54-91a8-4c63d1ce6ef6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106126035104-d763987b-e53d-4ee6-8b88-dd532463c0ce.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106231270038-5da06f59-ecbd-4e6a-a6f0-b81100e65df1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82939750917135-bde9a159-8454-41f1-a80b-fceaef76c706.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/19725455313441-91f9354d-a1cd-4bb5-94df-c41d49be617f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82939771246714-03f773cf-3b38-4741-bd86-93b0f94493a2.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtp7ytbMqG"
+    ],
+    "image_path": "images/07_포스트_에너지바_밸런스,_500g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아몬드랑 땅콩이 꽉 들어 있어서 씹는 맛이 있음. 출근 전에 하나 먹으면 오전 버티는 게 그나마 수월하더라고. 가방에 몇 개 넣어 다니기 편한 것도 좋아 🌰",
+    "b": "그래놀라 바 느낌인데 초콜릿 드리즐이 있어서 단맛도 적당히 있음. 운동하고 나서 뭐 먹을까 고민할 때 그냥 하나 까먹으면 딱인 거 같아서 계속 사게 돼 💪"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "seoyeon_ni01",
+    "url": "https://www.threads.com/@seoyeon_ni01/post/Dg-DN_9k3us",
+    "views": 31,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jvfDokvWjA",
+    "final_url": "https://www.coupang.com/vp/products/9485074961?src=1139000&spec=10799999&addtag=400&ctag=9485074961&lptag=AF6612992&itime=20261218181503&pageType=PRODUCT&pageValue=9485074961&wPcid=17975673523093841830535&wRef=&wTime=20261218181503&redirect=landing&traceid=V0-181-92c34741e8d1958e&mcid=2a9c2b25ab344f6db8895ce5b5dd921e&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9485074961",
+    "title": "립아이스 매직컬러 립밤",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/118386923087022-2de34307-ae77-488c-9090-067e50c800d9.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/118386923087022-2de34307-ae77-488c-9090-067e50c800d9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/472383587837185-9b90ff05-ed72-4f3c-a7e3-a4e87e804072.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/38043710425898-fd522eef-93c6-46d3-8dfd-f833e742b49b.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/472383737030831-65df444f-14cc-41d4-b228-7548ed6701c3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/640372552375993-f5d6614a-bfe8-47bd-931a-75a820735d91.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/640372592091408-6dbb309a-289e-403f-9211-887782087958.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/38043884632585-ac4405d7-3eec-4012-a896-118c535a7f63.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/90177484306402-c0356da9-9f63-4d5c-a738-ec6e3e79ff61.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jvfDokvWjA"
+    ],
+    "image_path": "images/08_립아이스_매직컬러_립밤.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "바르면 처음엔 투명한데 시간 지나면서 핑크로 변하는 거 아직도 신기함. 딸기 향이 달달해서 바를 때마다 기분이 좋아지고, 겨울에 입술 건조할 때 자꾸 손이 가게 됨 🍓",
+    "b": "립밤인데 은근히 예쁜 핑크로 발색되니까 맨날 들고 다니게 됨. 꿀 성분 덕분인지 촉촉한 느낌이 꽤 오래 가는 편이라 겨울 필수품이 돼버렸어 💕"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "ksj7900",
+    "url": "https://www.threads.com/@ksj7900/post/Dg-Cm3SEyF_",
+    "views": 29,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-15",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jve0WVOGya",
+    "final_url": "https://www.coupang.com/vp/products/7817421504?itemId=21221955287&src=1139000&spec=10799999&addtag=400&ctag=7817421504&lptag=AF4635479&itime=20261218181512&pageType=PRODUCT&pageValue=7817421504&wPcid=17975673523093841830535&wRef=&wTime=20261218181512&redirect=landing&traceid=V0-101-ccc57bb894d5c283&mcid=d9f29579be964f098ea233f46f6a137d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7817421504",
+    "title": "null - 무드등",
+    "image_url": "https://image10.coupangcdn.com/image/mobile/v3/img_fb_like.png",
+    "gallery": [],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jve0WVOGya"
+    ],
+    "image_path": "images/09_null_-_무드등.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "자기 전에 무드등 켜두는 게 이제 완전 루틴이 됨. 방 불 다 끄고 은은하게 켜두면 긴장이 스르르 풀리는 느낌이라 그 시간이 하루 중 제일 좋아 🌙",
+    "b": "조명 하나 바꿨을 뿐인데 방 분위기가 완전 달라짐. 흐린 날 커튼 치고 무드등 켜두면 괜히 카페 같은 느낌이라 집에 있는 게 더 좋아졌어 ✨"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "compcw00",
+    "url": "https://www.threads.com/@compcw00/post/Dg_I4f_kzUJ",
+    "views": 26,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-16",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jvW7Fh7rEa",
+    "final_url": "https://www.coupang.com/vp/products/1080383071?itemId=2032506321&src=1139000&spec=10799999&addtag=400&ctag=1080383071&lptag=AF7292370&itime=20261218181547&pageType=PRODUCT&pageValue=1080383071&wPcid=17975673523093841830535&wRef=&wTime=20261218181547&redirect=landing&traceid=V0-101-3ccb5fe3514fbdba&mcid=29c031feaa9246c39be2a21ba6f31880&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1080383071",
+    "title": "켈슨 크리스마스 럭셔리 웨이퍼 선물세트 그린, 초코웨이퍼 3p + 바닐라웨이퍼 2p, 1세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/664e/9105cce8bd2646d188d63d2cab1fa044da8d5d03343f57906ac4fc5fbcd5.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/664e/9105cce8bd2646d188d63d2cab1fa044da8d5d03343f57906ac4fc5fbcd5.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/edb8/51c00eaca87a5e5e23608f2a39692542d699d6c74e7645984752a1eb72e2.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c43e/53a1cdea5680f933bc5ebaf3c08c8e33841095c43215f00ead4611b20194.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jvW7Fh7rEa"
+    ],
+    "image_path": "images/10_켈슨_크리스마스_럭셔리_웨이퍼_선물세트_그린,_초코웨이퍼_3p_+_바닐라.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "북극곰, 루돌프, 눈사람 캐릭터 통들이 너무 귀여워서 열기 아까울 정도임. 초코랑 바닐라 웨이퍼롤이 같이 있어서 번갈아 먹는 재미도 있고, 선물용으로 비주얼 진짜 딱이야 🎄",
+    "b": "크리스마스 캐릭터 통에 웨이퍼롤이 들어있는데 받는 사람 진짜 좋아할 것 같음. 과자 다 먹고 나서도 통 버리기 아까울 것 같아서 더 마음에 드는 거 있어 🎅"
+   }
+  }
+ ]
+}
