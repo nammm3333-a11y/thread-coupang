@@ -1,0 +1,472 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-19T22:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-19T22:19:07"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "run_to__youn",
+    "url": "https://www.threads.com/@run_to__youn/post/DhEnGs_Em2y",
+    "views": 16000,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 1.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jAl5njNo7g",
+    "final_url": "https://www.coupang.com/vp/products/7258036500?itemId=24068843999&src=1139000&spec=10799999&addtag=400&ctag=7258036500&lptag=AF7689024&itime=20261219221358&pageType=PRODUCT&pageValue=7258036500&wPcid=17976714477832212351918&wRef=&wTime=20261219221358&redirect=landing&traceid=V0-101-4383c1f4135dcc69&mcid=a0fc8a3d54504969894a46a9919daddd&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7258036500",
+    "title": "Apple 정품 아이폰 맥세이프 실리콘 케이스",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/09/10/9/1/b6e9d37e-a22a-4301-be47-9e781c279b17.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/09/10/9/1/b6e9d37e-a22a-4301-be47-9e781c279b17.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1161079559158356-b93a45c5-68b6-4ede-a4db-74aeb88c29e5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1161079644602280-8de3e00d-76fb-49bc-8128-c0cd3ceb7767.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1161079684985099-0120b4e7-f46e-41b2-b87d-9a5237cd9af8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1161079784382759-34b5e08d-ad26-4f4b-85f1-e55f7342e61d.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jAl5njNo7g"
+    ],
+    "image_path": "images/01_Apple_정품_아이폰_맥세이프_실리콘_케이스.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "케이스 색 고르는 데 한 시간 걸렸는데 이 핑크 보는 순간 바로 결정함. 손에 잡히는 감촉이 생각보다 너무 부드러워서 계속 만지게 돼. 충전할 때 탁 붙는 것도 은근 중독적임 🩷",
+    "b": "정품이 비싸다고 했는데 써보니까 싸구려 케이스랑 느낌이 진짜 다름. 맥세이프 착착 붙는 거 볼 때마다 기분 좋고 이 색 고른 나 자신 칭찬 중. 폰이랑 색 조합이 생각보다 너무 잘 어울려서 뿌듯 😌"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgCCSxCAf29",
+    "views": 122,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 1.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzrksS6Bum",
+    "final_url": "https://www.coupang.com/vp/products/17982657?itemId=72228519&vendorItemId=89133039955&src=1139000&spec=10799999&addtag=400&ctag=17982657&lptag=AF3606769&itime=20261219221412&pageType=PRODUCT&pageValue=17982657&wPcid=17976714477832212351918&wRef=&wTime=20261219221412&redirect=landing&traceid=V0-801-14c4fe75f80f21dd&mcid=8155382d48624de3841cf9c7abc9affe&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=04a5873401&subid=&campaigntype=&puid=&ctime=1797556457&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "17982657",
+    "title": "바닐라코 클린 잇 제로 클렌징밤 오리지널, 180ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/359849004058389-34995cb1-e2bf-4ad1-8538-bf496084c438.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/359849004058389-34995cb1-e2bf-4ad1-8538-bf496084c438.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/251608565826601-0b714038-2cd8-472a-bdba-795a406a1453.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/74145656600087-40659f4e-7eb4-4287-a278-aad2aabdaa6a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/211063872216109-1cbd9ad8-e239-40d6-a0e4-53f97e757c2e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/74257760969832-79af1e7e-da53-4f81-9a70-9b08522d4678.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/74165308615307-f138b48d-a717-4055-a8c7-459ba9ab1c27.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/251552421067706-2156cd4e-db6d-48d3-87c0-698fcd66b4fc.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/579397416833364-aee20302-f029-459a-90d5-671eb7d3c814.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzrksS6Bum"
+    ],
+    "image_path": "images/02_바닐라코_클린_잇_제로_클렌징밤_오리지널,_180ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "클렌징밤 처음 써봤는데 이게 왜 유명한지 이제 알겠음. 마사지하다 보면 녹아내리면서 묵은 메이크업이 그냥 흘러내려. 세안 후에 당기는 느낌이 없어서 그게 제일 좋더라 🌸",
+    "b": "귀찮아서 클렌징 대충 했는데 이거 쓰고 나서 꼼꼼히 하게 됨. 발림이 너무 순해서 세안이 귀찮지 않아졌어. 아침에 일어났을 때 피부 느낌이 달라서 혼자 놀람 🫧"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "hajs1237",
+    "url": "https://www.threads.com/@hajs1237/post/DhBtg6Qk7wM",
+    "views": 81,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jxxd6aBJEi",
+    "final_url": "https://www.coupang.com/vp/products/7506258233?src=1139000&spec=10799999&addtag=400&ctag=7506258233&lptag=AF2970278&itime=20261219221423&pageType=PRODUCT&pageValue=7506258233&wPcid=17976714477832212351918&wRef=&wTime=20261219221423&redirect=landing&traceid=V0-181-3795894162d95f5a&mcid=67e88b0541a14a0fb346d79347fcc296&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7506258233",
+    "title": "브리타 정수기 3.5L+기본필터 1입",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/7508376759691-e6f161d5-beae-421b-bc13-c903349f1a94.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7508376759691-e6f161d5-beae-421b-bc13-c903349f1a94.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7516809664133-21a58e4b-35cb-4160-9ddd-ddc0a946fd12.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/7516810144353-c6ed6c09-6998-4a58-a916-f3566f441257.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1559203686102-3ca849b4-4bdf-41c1-8afe-b256784e04d0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/547577897938589-e6e4758f-12a3-48b9-9a78-69b8e476d0d0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/98141828402184-86155477-1a53-4f3e-bbc6-25240327e577.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/121532203712782-01bfe0ac-354d-4b00-b847-68f81d2e4d57.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/42071247540402-6e454e03-6b40-40d5-bdfa-1308bb146879.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jxxd6aBJEi"
+    ],
+    "image_path": "images/03_브리타_정수기_3.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "생수 사는 거 귀찮아서 샀는데 진짜 이게 맞는 선택이었음. 물 맛이 달라? 싶었는데 옆 사람이 먼저 알아채더라. 필터 교체도 생각보다 번거롭지 않아서 계속 쓰게 됨 💧",
+    "b": "냉장고에 넣어두고 차갑게 마시는데 이게 너무 편함. 뚜껑 열고 붓기만 하면 되니까 아침마다 생수병 뜯던 시절이 떠오름. 괜히 물을 더 많이 마시게 된 것 같아서 나름 만족 🫙"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "backside.kr",
+    "url": "https://www.threads.com/@backside.kr/post/DhBsfnpzcEZ",
+    "views": 61,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/i5zckQEE6m",
+    "final_url": "https://www.coupang.com/vp/products/8966144495?itemId=26239399544&src=1139000&spec=10799999&addtag=400&ctag=8966144495&lptag=AF1882753&itime=20261219221435&pageType=PRODUCT&pageValue=8966144495&wPcid=17976714477832212351918&wRef=&wTime=20261219221435&redirect=landing&traceid=V0-101-6863c11c7bb56689&mcid=75b213d5215d4d19bc34feaf05be4eae&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8966144495",
+    "title": "김구원선생 국내산 도토리묵",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/t63dladw/2195e46e6f82410b80aeb3cbe8f1a3f9.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/t63dladw/2195e46e6f82410b80aeb3cbe8f1a3f9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/ehl8fock/4a16c47db1164f1aa4e7cf1c03603d94.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/nv9e9vrg/8db4c2ea3ca24bacb7a6b14453b6f37a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/ekmzspwb/31ad2566699f4ccf90587ae433118a5d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/ejxhzoyu/bb32fecb96544e219919340155f42dde.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/419620075609403-62a8c7b7-9454-46dc-a550-867fe7258a11.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/i5zckQEE6m"
+    ],
+    "image_path": "images/04_김구원선생_국내산_도토리묵.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "집에서 도토리묵 무침 해먹고 싶어서 시켜봤는데 쫄깃함이 진짜 장난 아님. 양념에 조물조물하면 금방 반찬 하나 뚝딱인데 맛이 사먹는 것 같아. 국산이라 풍미가 다른 건지 더 고소한 느낌 🌰",
+    "b": "다이어트 한다고 도토리묵 샐러드 만들어 먹었는데 생각보다 든든함. 묵이 단단하면서도 잘 썰려서 준비도 편하더라. 묵밥도 해봐야겠다 싶어서 이미 재주문함 😋"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "mani_saltam",
+    "url": "https://www.threads.com/@mani_saltam/post/DhBrZNUIyyE",
+    "views": 53,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jw3V3qKsZE",
+    "final_url": "https://www.coupang.com/vp/products/6176985198?itemId=12097814716&src=1139000&spec=10799999&addtag=400&ctag=6176985198&lptag=AF5652629&itime=20261219221443&pageType=PRODUCT&pageValue=6176985198&wPcid=17976714477832212351918&wRef=&wTime=20261219221443&redirect=landing&traceid=V0-101-2d2a02807ea3bdfa&mcid=438ee3816e614d19a30294776a393aca&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6176985198",
+    "title": "닥터웰 에어웰 공기압 다리 종아리 안마 마사지기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/668723613680777-ec543ef5-28f5-4017-90d7-42551a75ef72.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/668723613680777-ec543ef5-28f5-4017-90d7-42551a75ef72.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70042620125523-4f750c2d-2f0b-494c-8f70-0912b4f20189.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/77383786995247-e0cea10c-34c1-475a-afe8-f0fb25dcd1cd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/70052523355397-d4fdc089-b8b8-4b8a-924f-71c99c0ffe73.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/77313464716090-a98475bf-e50d-4615-a9b9-0b32a1e17b5d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/77368807821473-a1a5afa3-04e4-4daa-bf1b-47618df5c7fb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/204310911394190-b5828d68-8496-4d42-9414-da674146aa2c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/543914839524105-aa7e1e69-2309-4a77-90f2-7e73db241c96.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jw3V3qKsZE"
+    ],
+    "image_path": "images/05_닥터웰_에어웰_공기압_다리_종아리_안마_마사지기.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "오래 서있는 날이면 다리가 통나무같이 무거운데 이거 끼고 있으면 한결 가뿐해진 느낌. 처음엔 세게 조이는 게 무서웠는데 익숙해지면 그 압박이 오히려 기다려짐. 퇴근 후 소파에서 이거 하면서 넷플 보는 게 루틴 돼버림 🖤",
+    "b": "엄마한테 선물했더니 매일 쓴다고 연락 옴. 한번 해봤다가 그냥 내 거 따로 사버렸어. 까만 색이라 거실에 두고 써도 인테리어 안 망가지는 게 의외로 포인트 👍"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "life_is_kise_honey_tips",
+    "url": "https://www.threads.com/@life_is_kise_honey_tips/post/DhBrD2tgQgL",
+    "views": 46,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtp7ytbMqG",
+    "final_url": "https://www.coupang.com/vp/products/7510107709?itemId=19670024855&src=1139000&spec=10799999&addtag=400&ctag=7510107709&lptag=AF5702373&itime=20261219221452&pageType=PRODUCT&pageValue=7510107709&wPcid=17976714477832212351918&wRef=&wTime=20261219221452&redirect=landing&traceid=V0-101-f9e9f8b5c0284b25&mcid=43a36232fe3e4a4b8c97e802c63b73ed&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7510107709",
+    "title": "포스트 에너지바 밸런스, 500g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/24382900999240-cbb2a5d0-8f6c-44ca-99cc-0b4e3b55ed5f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/24382900999240-cbb2a5d0-8f6c-44ca-99cc-0b4e3b55ed5f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106041665228-ee14e734-b4f2-4e34-b889-3651a4a0cdb2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/19725427663879-9025d67a-c32b-4a54-91a8-4c63d1ce6ef6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106126035104-d763987b-e53d-4ee6-8b88-dd532463c0ce.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22106231270038-5da06f59-ecbd-4e6a-a6f0-b81100e65df1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82939750917135-bde9a159-8454-41f1-a80b-fceaef76c706.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/19725455313441-91f9354d-a1cd-4bb5-94df-c41d49be617f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82939771246714-03f773cf-3b38-4741-bd86-93b0f94493a2.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtp7ytbMqG"
+    ],
+    "image_path": "images/06_포스트_에너지바_밸런스,_500g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "아침 대충 넘기려고 집어들었는데 견과류에 초콜릿 드리즐까지 있어서 생각보다 맛있음. 10개 들이라 한 박스 꽤 오래 가고 개별 포장이라 들고 다니기 편해. 오후에 집중 떨어질 때 하나 먹으면 버텨지더라 🍫",
+    "b": "운동 전에 뭔가 먹으려고 챙기기 시작했는데 그냥 간식으로 먹게 됨. 땅콩이랑 아몬드 비율이 적당해서 질리지 않아. 한 박스 금방 비우고 바로 또 시킨 게 말해주는 것 같음 🌰"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "myongil4849",
+    "url": "https://www.threads.com/@myongil4849/post/DhBmF6QE4Cr",
+    "views": 39,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jwUiv7dhh6",
+    "final_url": "https://www.coupang.com/vp/products/8476098818?itemId=24528670813&src=1139000&spec=10799999&addtag=400&ctag=8476098818&lptag=AF1140785&itime=20261219221500&pageType=PRODUCT&pageValue=8476098818&wPcid=17976714477832212351918&wRef=&wTime=20261219221500&redirect=landing&traceid=V0-101-0e2045d28e2dda26&mcid=fe0821cbbacc4ba8a77aab3c390b69ad&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8476098818",
+    "title": "조이트론 맥세이프 울트라 슬림 보조배터리 C타입",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/89375938325506-99bc0bfe-3874-4962-b575-a543fc3bb0a3.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/89375938325506-99bc0bfe-3874-4962-b575-a543fc3bb0a3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/24478776824933-1ce6ecda-3dab-4a34-8ae6-18e969f6d674.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/24478788703585-886d39a9-7134-402b-857c-c7f8d3ad168a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26290497224288-0604192c-366c-453f-9eaf-9baa7891812c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82144223190790-210b731a-a416-42ba-9327-d39326f27530.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/24478780847664-07fdea80-7e77-48fa-8c00-60f2aea9ce76.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/82144234118242-08426ac2-d7fb-4f0e-a307-c6cfba22fa2f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26290471296808-b5631473-4585-4e36-84cd-05824f0f3672.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=7p-NnKnr6JA"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jwUiv7dhh6"
+    ],
+    "image_path": "images/07_조이트론_맥세이프_울트라_슬림_보조배터리_C타입.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "케이블 없이 폰 뒤에 착 붙이기만 하면 충전되는 게 너무 편함. 얇아서 들고 다녀도 부담 없고 잔량 표시까지 돼서 좋더라. 카페에서 콘센트 자리 눈치 보던 습관이 사라짐 🔋",
+    "b": "여행 갈 때 케이블 챙기는 거 항상 까먹었는데 이거 하나면 해결됨. 얼마나 슬림한지 지갑이랑 같이 넣어도 될 정도야. 맥세이프라 착 붙는 느낌이 괜히 더 고급진 것 같음 ⚡"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "holnice10",
+    "url": "https://www.threads.com/@holnice10/post/DhA4Nf8lMDe",
+    "views": 26,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1025883&pageKey=9432623829&itemId=28046909041&vendorItemId=95058131428&traceid=V0-153-05b1889785a7ec0a&clickBeacon=70e0f150-f961-11f1-87cb-e7130c3477a0~3&requestid=20261217000032470216168600&token=31850C%7CMIXED&pt=1&slot=2",
+    "final_url": "https://www.coupang.com/vp/products/9432623829?itemId=28046909041&vendorItemId=95058131428&src=1139000&spec=10799999&addtag=400&ctag=9432623829&lptag=AF1025883&itime=20261219221508&pageType=PRODUCT&pageValue=9432623829&wPcid=17976714477832212351918&wRef=&wTime=20261219221508&redirect=landing&traceid=V0-153-05b1889785a7ec0a&mcid=0c7f99a7ef1e4fe9adf52e3ca5fb7f79&pt=1&campaignid=&clickBeacon=70e0f150-f961-11f1-87cb-e7130c3477a0%7E3&imgsize=&slot=2&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=31850C%7CMIXED&impressionid=&requestid=20261217000032470216168600&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9432623829",
+    "title": "원그리드 12V 네온플렉스 LED 스트립 5m 줄조명 네온사인 면발광, 1개, 전구색",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b970/92179d346de2a130c024bcc648f07e14cafab99511db51bfe9fedb483120.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b970/92179d346de2a130c024bcc648f07e14cafab99511db51bfe9fedb483120.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9e21/c0ea225fddef90a9cc287f833ce17d0d93e8070e2eb39072334222ff2f08.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2938/f4b9366afdb44b65a9ef458f5cd1cd49d68a46d2170a0980649126a76683.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ccbc/0cbd6428fe97346d5114e9427128b3fa5d995cca52bd0ecf790084df3339.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/re/AFFSDP?lptag=AF1025883&pageKey=9432623829&itemId=28046909041&vendorItemId=95058131428&traceid=V0-153-05b1889785a7ec0a&clickBeacon=70e0f150-f961-11f1-87cb-e7130c3477a0~3&requestid=20261217000032470216168600&token=31850C%7CMIXED&pt=1&slot=2"
+    ],
+    "image_path": "images/08_원그리드_12V_네온플렉스_LED_스트립_5m_줄조명_네온사인_면발광,_.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "방 분위기 바꾸고 싶어서 붙여봤는데 전구색이 이렇게 따뜻할 줄 몰랐음. 조명 끄고 이것만 켜놓으면 카페 같은 분위기 나서 혼자 있는 시간이 좋아짐. 사진도 왠지 더 잘 나오는 것 같아서 스스로 놀람 🌟",
+    "b": "5m라서 방 한 바퀴 두를 수 있는데 설치가 생각보다 쉬움. 전구색이라 눈도 덜 피로하고 밤에 은은하게 켜두면 기분이 차분해져. 방이 이렇게 달라질 줄 몰라서 더 좋음 💛"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "envy_kok",
+    "url": "https://www.threads.com/@envy_kok/post/DhBmHnrOha9",
+    "views": 23,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/gWW9Yq7NMi",
+    "final_url": "https://www.coupang.com/vp/products/9536562131?itemId=28443725891&src=1139000&spec=10799999&addtag=400&ctag=9536562131&lptag=AF1718864&itime=20261219221548&pageType=PRODUCT&pageValue=9536562131&wPcid=17976714477832212351918&wRef=&wTime=20261219221548&redirect=landing&traceid=V0-101-6da103a371ec6ee8&mcid=8cadec88675b4089907bb3f72a56fc5f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9536562131",
+    "title": "뱃살 다이어트 무소음 운동기구 스프링 냉감 원단 훌라후프",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/91225857-31bc-4e07-832e-3a214e51c044_fixing_v2.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/prod/91225857-31bc-4e07-832e-3a214e51c044_fixing_v2.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c01e/b84535d7514724cc67e2d8fc7baf4523f7678a0f2e82df4260e9b01622e7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d876/8c4fe3211dcf694387a293da1cd9dd00eb67dfe1189e0463fe34bd029414.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/565f/20ab605aa45383c13263163ea262e42e24956771accf7eb5b0733881aab1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/afff/c83b20e27836a6c036274bf9d16f33f964c7f64dbf6d1336b40c2d762362.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a3b8/0d765337a836f6583662a4a7c1c0266f2a3922c2577a8c235506861f26d9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a7e8/2db5bcf8d308b6fd371a6f2bbd196c099e9f12c6d5b1caaa75e05178d1c5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5134/fd80c04bd94415318d425ce337583bdc2ebcf26f624d7c17e971c22bd365.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/gWW9Yq7NMi"
+    ],
+    "image_path": "images/09_뱃살_다이어트_무소음_운동기구_스프링_냉감_원단_훌라후프.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "운동기구 사두고 안 쓰는 타입인데 이건 tv 보면서 돌릴 수 있어서 그나마 계속 하게 됨. 냉감 원단이라 땀이 덜 나는 느낌이고 무소음이라 밤에 돌려도 아래층 눈치 없음. 허리 운동 따로 안 하는 나한테 꽤 맞는 것 같아 🩵",
+    "b": "스프링이라 허리에 안 떨어지고 계속 돌아가는 거 처음엔 신기했음. 소음이 진짜 없어서 반신반의했는데 아파트에서도 걱정 없이 쓸 수 있더라. 연한 하늘색이라 방에 놔둬도 보기 싫지 않은 것도 맘에 듦 🌀"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "bestkgd",
+    "url": "https://www.threads.com/@bestkgd/post/DhBskMJgQCp",
+    "views": 22,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/hx9wEm19Oe",
+    "final_url": "https://www.coupang.com/vp/products/9414920731?itemId=27976028104&src=1139000&spec=10799999&addtag=400&ctag=9414920731&lptag=AF2510124&itime=20261219221555&pageType=PRODUCT&pageValue=9414920731&wPcid=17976714477832212351918&wRef=&wTime=20261219221555&redirect=landing&traceid=V0-183-edeb12ba4411dc88&mcid=8a461619f2ec4c8e84f088a24a6353c4&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9414920731",
+    "title": "피그인더가든 저당 굴소스, 290g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/ysm3vfyv/a55c8a4b29264b7da1581d2d56bb032d.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/ysm3vfyv/a55c8a4b29264b7da1581d2d56bb032d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/suvzdyeq/93869ea28d294cd39de56c5f52b6ad83.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/poltcrfu/8561cb4eda7f49d590aa64894ea0ea36.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/hussrqky/fd07b1dc1efe49d28129960870b71759.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/pnbobml5/5c8b4c047d9445c494cdab52fefa0e15.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=uJhGjJEC8LE"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/hx9wEm19Oe"
+    ],
+    "image_path": "images/10_피그인더가든_저당_굴소스,_290g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "굴소스 쓰고 싶었는데 당 신경 쓰여서 미루다가 이거 발견함. 볶음 요리에 한두 숟갈 넣었는데 맛이 확 살아나서 좀 놀랐어. 저당인데 맛이 그대로인 게 신기해서 주변에 얘기하고 다니는 중 🦪",
+    "b": "식단 조절 중에도 볶음밥 만들 때 이거 쓰면 맛이 살아나. 일반 굴소스랑 차이가 거의 없어서 가족들도 모르고 먹음. 요리할 때 괜한 죄책감 덜어주니까 냉장고에서 자꾸 손이 가 🍳"
+   }
+  }
+ ]
+}
