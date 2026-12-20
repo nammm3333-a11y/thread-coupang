@@ -1,0 +1,457 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-20T13:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-20T13:16:54"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 1.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jA54MDKPCK",
+    "final_url": "https://www.coupang.com/vp/products/4663051165?itemId=5823412666&vendorItemId=73121794305&src=1139000&spec=10799999&addtag=400&ctag=4663051165&lptag=AF3606769&itime=20261220131202&pageType=PRODUCT&pageValue=4663051165&wPcid=17977224157882612792708&wRef=&wTime=20261220131202&redirect=landing&traceid=V0-801-c5b289678f8de646&mcid=0a6a8acff63e456fb37d41f2af06a4e6&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=04712c8f79&subid=&campaigntype=&puid=&ctime=1797642726&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "4663051165",
+    "title": "더마비 세라엠디 리페어 로션, 400ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/213128514415232-1429ecd7-b2ec-4698-b567-eb3956068d7f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/213128514415232-1429ecd7-b2ec-4698-b567-eb3956068d7f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/571633382388629-63698177-ee9a-413f-8331-b787295afff4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/502640026826081-ce28b184-bf62-4d67-8cd0-b55cc82bfc8a.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/213135480983562-3be46392-4c68-41c2-af26-9a0b5f115e87.png",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_157a53e8-6f71-49e8-abfb-b884230fad81.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jA54MDKPCK"
+    ],
+    "image_path": "images/01_더마비_세라엠디_리페어_로션,_400ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울 되면 등이랑 팔이 미칠 듯이 가려워서 이거 쓰기 시작했는데, 로션치고 되게 순해서 자극이 하나도 없었음. 400ml라 한 통으로 꽤 오래 쓸 수 있는 것도 맘에 들어 🧴",
+    "b": "건조해서 자꾸 긁다 보면 피부 더 나빠지는 거 알면서도 멈추질 못했는데, 이거 바르고 나서 그 주기가 좀 길어진 느낌. 펌핑 타입이라 쓰기 편해서 샤워 후에 귀찮다는 생각이 덜 듦 🤍"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "pek202kr",
+    "url": "https://www.threads.com/@pek202kr/post/DhCwLqmj0PR",
+    "views": 33,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jyhs4pec2u",
+    "final_url": "https://www.coupang.com/vp/products/8745300997?vendorItemId=95739011713&src=1139000&spec=10799999&addtag=400&ctag=8745300997&lptag=AF3370690&itime=20261220131244&pageType=PRODUCT&pageValue=8745300997&wPcid=17977224157882612792708&wRef=&wTime=20261220131244&redirect=landing&traceid=V0-181-8a110f277462f81d&mcid=f4e5760daa7e4bcf8529cc414046ce43&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8745300997",
+    "title": "PYHO 미니 소형 세탁기 휴대용 접이식 살균 탈수기 속옷 수건 양말 걸레 행주 미니 세탁기 11L",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/prod/a6827f61-20f9-4e27-8ff8-afd2857d1d04_fixing_v2.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/prod/a6827f61-20f9-4e27-8ff8-afd2857d1d04_fixing_v2.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b541/aad7c9618587a350ba1e43f69ebdb8c0afbd082127d2c94eb038ab52b05c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f6ba/300039c751cd3300628cc360cb68f828dd6b6a5b47f39becf38eb2fb293c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e426/bd259c02987192d0353d9bf4f036584ce3930904fecebb2e159b63381e1e.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jyhs4pec2u"
+    ],
+    "image_path": "images/02_PYHO_미니_소형_세탁기_휴대용_접이식_살균_탈수기_속옷_수건_양말_걸.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "속옷이랑 양말 따로 돌리고 싶은데 대형 세탁기 돌리기 애매할 때 이게 진짜 유용함. 접으면 납작해져서 안 쓸 땐 구석에 쏙 넣어두면 되는 것도 너무 좋아 👍",
+    "b": "여행 갈 때 캐리어에 챙겨갔더니 숙소에서 속옷 빨기 완전 편하더라. 접이식이라 생각보다 공간을 별로 안 차지해서 앞으로도 무조건 같이 챙길 것 같음 🌊"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "hajs1237",
+    "url": "https://www.threads.com/@hajs1237/post/DhESQP5k6kN",
+    "views": 31,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzcq2qClVs",
+    "final_url": "https://www.coupang.com/vp/products/2111955991?itemId=3587430862&vendorItemId=71573222313&src=1139000&spec=10799999&addtag=400&ctag=2111955991&lptag=AF2970278&itime=20261220131253&pageType=PRODUCT&pageValue=2111955991&wPcid=17977224157882612792708&wRef=&wTime=20261220131253&redirect=landing&traceid=V0-181-253adb25a971cafe&mcid=de316cf0336d432aa4fd0212d91af0be&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "2111955991",
+    "title": "오아 클린이워터B 구강세정기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1759280995899529-3417b911-4dae-404d-9537-1fd27191e3e3.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1759280995899529-3417b911-4dae-404d-9537-1fd27191e3e3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1748831801465150-074dfaed-8ad2-4e5f-9ca6-faa5f9035594.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1748834896884545-ad92414a-edb4-431c-aa91-219d914c45a8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/907623060264522-a6950dbc-ce4a-433e-8ba8-979a84a01ff8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/908679609789040-1e8270e5-13e0-4933-9a04-8efe593463e5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/908679461256069-317a58e2-aa32-49fb-9e5b-c78da3b317b6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/908679265134622-9c5b1959-41de-4b54-8a59-b3ff843d1629.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/885979239464737-0e638bd0-ee2a-485c-8123-216006bd262a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzcq2qClVs"
+    ],
+    "image_path": "images/03_오아_클린이워터B_구강세정기.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "치실 매일 하기 너무 귀찮아서 이걸로 대신하기 시작했는데 이 사이에서 나오는 거 보고 좀 충격받음... 모드 여러 개라 세기 조절 되는 거 쓰다 보니 습관이 됨 🦷",
+    "b": "처음엔 물 튀는 게 번거로울 것 같아서 망설였는데 익숙해지니까 별거 아님. 치과에서 맨날 잇몸 관리 소홀하다고 혼났는데 이거 쓰면서 좀 신경 쓰게 된 것 같아 💧"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "pon.15238",
+    "url": "https://www.threads.com/@pon.15238/post/DhCnS1oGqSH",
+    "views": 31,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/iamK6HUZW0",
+    "final_url": "https://www.coupang.com/vp/products/6532506987?itemId=20972416947&src=1139000&spec=10799999&addtag=400&ctag=6532506987&lptag=AF1150350&itime=20261220131301&pageType=PRODUCT&pageValue=6532506987&wPcid=17977224157882612792708&wRef=&wTime=20261220131301&redirect=landing&traceid=V0-183-5794ba94bc636936&mcid=e68b66364bcd4bffa80a6048aba49f60&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6532506987",
+    "title": "이케아 뫼르크레드 LED 야간 센서등 2P 자동 ON/OFF 복도등, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/0ef8/a6bf528e72e9fc321356eab820c9c8f46832f758ff160eeb3c730a9837c6.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0ef8/a6bf528e72e9fc321356eab820c9c8f46832f758ff160eeb3c730a9837c6.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/iamK6HUZW0"
+    ],
+    "image_path": "images/04_이케아_뫼르크레드_LED_야간_센서등_2P_자동_ON_OFF_복도등,_1.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "밤에 화장실 갈 때마다 불 켜는 게 귀찮았는데 이거 꽂아두니까 자동으로 딱 켜짐. 2개 세트라 복도랑 화장실 앞에 하나씩 뒀더니 더 이상 불 찾느라 더듬지 않아도 됨 🌙",
+    "b": "한밤중에 애가 깨서 같이 일어날 때 환한 불 안 켜도 되니까 진짜 살았음. 어두울 때만 자동으로 켜지는 거라 자는 동안 방해도 없어서 여러모로 편하더라 💡"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "kim.seoyoun92",
+    "url": "https://www.threads.com/@kim.seoyoun92/post/DhETKlRDITa",
+    "views": 23,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzfzf1YiPs",
+    "final_url": "https://www.coupang.com/vp/products/6460642556?itemId=14059332783&vendorItemId=70557700633&src=1139000&spec=10799999&addtag=400&ctag=6460642556&lptag=AF5047997&itime=20261220131308&pageType=PRODUCT&pageValue=6460642556&wPcid=17977224157882612792708&wRef=&wTime=20261220131308&redirect=landing&traceid=V0-183-50114576a730d9e1&mcid=fb9b01d263ac4615b3050588afb095f9&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6460642556",
+    "title": "AHC 리뉴에이지 토탈 4종 + 아이크림 20ml 기프트 세트, 1세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/55583439479394-f4e69b9c-4d4b-4203-a76d-e8d142a583e0.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/55583439479394-f4e69b9c-4d4b-4203-a76d-e8d142a583e0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/73779413459586-c65b1f6a-213e-4858-b011-b5343abcaea7.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/607958154445330-1ac46e36-58a3-479e-af60-1bc6d5283d75.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/607962294085294-6fda11dd-a6a2-404d-a0e9-43fe514639f5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/102776586627731-271984dd-963e-49e1-9bea-ce8fc3cb76be.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/239469812483004-ee69fc87-b444-48fd-8a18-ea9222b16708.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/102782888501229-cce69be9-1cab-4975-bd6d-b84d1b687842.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/73786787828893-8544ca0a-42dd-4228-9361-ede90b307150.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzfzf1YiPs"
+    ],
+    "image_path": "images/05_AHC_리뉴에이지_토탈_4종_+_아이크림_20ml_기프트_세트,_1세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "어머니 선물로 드렸더니 되게 좋아하셨음. 골드 패키지가 진짜 고급스럽게 생겼고, 토너부터 아이크림까지 세트로 쓰다 보니 스킨케어 루틴 잡기가 훨씬 편해졌다고 하심 🎁",
+    "b": "선물 받고 써봤는데 아이크림이 되게 촉촉한 편이라 눈가에 바르는 게 부담 없음. 풀세트라 하나씩 꺼내 쓰는 재미도 있어서 아침 루틴이 괜히 기대됨 ✨"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "cheetahda0726",
+    "url": "https://www.threads.com/@cheetahda0726/post/DgFWcQTEUQS",
+    "views": 20,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 1.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF1202511&pageKey=8059755411&itemId=27923704185&vendorItemId=90858864367&traceid=V0-113-95b0039747b18185&pt=0&slot=6",
+    "final_url": "https://www.coupang.com/vp/products/8059755411?itemId=27923704185&vendorItemId=90858864367&src=1139000&spec=10799999&addtag=400&ctag=8059755411&lptag=AF1202511&itime=20261220131315&pageType=PRODUCT&pageValue=8059755411&wPcid=17977224157882612792708&wRef=&wTime=20261220131315&redirect=landing&traceid=V0-113-95b0039747b18185&mcid=2a91771b830241ecbe509dccad08810e&pt=0&campaignid=&clickBeacon=&imgsize=&slot=6&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8059755411",
+    "title": "도브 뷰티 크림 바 비누, 90g, 4개입",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/315738342650826-27bae142-185e-4f99-9557-8c053f2bab58.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/315738342650826-27bae142-185e-4f99-9557-8c053f2bab58.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/963519395335247-24299b8b-6405-40b2-90c6-e8e2a5350140.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1200263652469083-dfe48a33-fa42-468d-99fc-37f6b89fd598.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/re/AFFSDP?lptag=AF1202511&pageKey=8059755411&itemId=27923704185&vendorItemId=90858864367&traceid=V0-113-95b0039747b18185&pt=0&slot=6"
+    ],
+    "image_path": "images/06_도브_뷰티_크림_바_비누,_90g,_4개입.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "비누 쓰면 세안 후 피부 당긴다고 생각했는데 이건 좀 달랐음. 크림 성분 덕인지 뻑뻑한 느낌이 덜해서 샤워 끝나고 괜히 기분 좋아지는 것 같더라 🕊️",
+    "b": "4개 묶음이라 쟁여두기 딱 좋음. 향도 너무 강하지 않고 은은해서 아침 샤워할 때 기분 전환되는 느낌이고, 하나 없어지기 전에 미리 꺼내 쓸 수 있어서 편해 🛁"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "hotdeal_follow",
+    "url": "https://www.threads.com/@hotdeal_follow/post/DhG1tuQGxcT",
+    "views": 19,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 1.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3164006&pageKey=8239467000&itemId=24159324771&vendorItemId=92220553249&traceid=V0-143-3486fb2ba486eed4&pt=0&slot=8",
+    "final_url": "https://www.coupang.com/vp/products/8239467000?itemId=24159324771&vendorItemId=92220553249&src=1139000&spec=10799999&addtag=400&ctag=8239467000&lptag=AF3164006&itime=20261220131323&pageType=PRODUCT&pageValue=8239467000&wPcid=17977224157882612792708&wRef=&wTime=20261220131323&redirect=landing&traceid=V0-143-3486fb2ba486eed4&mcid=9407f6de6200440aa8a3dc6ab5b149a4&pt=0&campaignid=&clickBeacon=&imgsize=&slot=8&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8239467000",
+    "title": "파인랩 레인폴드 하이브리드 와이퍼 세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/57280723593491-9a93a441-f5ba-4bca-ade4-ddb3297b99e4.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/57280723593491-9a93a441-f5ba-4bca-ade4-ddb3297b99e4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/84972722104973-b054c79e-dd15-4907-a921-1acad8c11728.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22590757225144-ca7bf1b3-c881-4e90-8aa8-78518076bd5c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/77047727922924-a5f7fb4e-7467-4858-baa3-aac362d181ea.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22590774042914-55abcbae-44af-4637-bb9b-b2f2eba28d96.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/84972643213361-2043c1ad-d6c6-46c8-b1aa-ba4711548893.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6990772408255-90f583c6-40b6-4e4d-abe8-3301cf597053.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6990798997135-77c4f7ac-da42-4343-91cb-1fa62f5600c9.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/re/AFFSDP?lptag=AF3164006&pageKey=8239467000&itemId=24159324771&vendorItemId=92220553249&traceid=V0-143-3486fb2ba486eed4&pt=0&slot=8"
+    ],
+    "image_path": "images/07_파인랩_레인폴드_하이브리드_와이퍼_세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "비 오는 날 와이퍼가 덜덜거리면서 제대로 안 닦이는 느낌이 계속 있어서 바꿨는데 확실히 다름. 시야 확보가 훨씬 편해져서 장마철 운전이 덜 불안해졌어 🚗",
+    "b": "와이퍼 교체 처음 해봤는데 생각보다 금방 됐음. 그 뒤로 비 올 때마다 예전에 느꼈던 불안함이 사라졌고 운전하는 맛이 좀 달라진 것 같아 🌧️"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "woal152",
+    "url": "https://www.threads.com/@woal152/post/DhCmFcsGnEc",
+    "views": 17,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/igtRLNh8vI",
+    "final_url": "https://www.coupang.com/vp/products/7648239700?itemId=20342739564&src=1139000&spec=10799999&addtag=400&ctag=7648239700&lptag=AF1150350&itime=20261220131333&pageType=PRODUCT&pageValue=7648239700&wPcid=17977224157882612792708&wRef=&wTime=20261220131333&redirect=landing&traceid=V0-183-d843704aca6b582b&mcid=b9182f504eee4888a7eeffdf9c205009&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7648239700",
+    "title": "린트 초콜릿 린도르 린도볼 피스타치오, 1개, 137g",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/8752/62821751ffc37306c04923d37e44781801f4cadf267cdec1c804d4d9b7b7.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8752/62821751ffc37306c04923d37e44781801f4cadf267cdec1c804d4d9b7b7.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/igtRLNh8vI"
+    ],
+    "image_path": "images/08_린트_초콜릿_린도르_린도볼_피스타치오,_1개,_137g.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "피스타치오 맛 린도볼이 있다는 걸 처음 알고 바로 질렀는데 초콜릿 쉘이 살짝 달고 안에 필링이 묘하게 고소해서 손이 계속 감. 초록 패키지도 너무 예쁨 🍫",
+    "b": "혼자 티타임에 하나씩만 먹으려고 했는데 이게 하나에서 멈추질 않음... 부드러운 크림 필링이 꽉 차 있어서 한 알 먹으면 또 손이 가는 맛이야 🌿"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "boks020602",
+    "url": "https://www.threads.com/@boks020602/post/DhCyzMpIIvF",
+    "views": 13,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jyiyle9BkW",
+    "final_url": "https://www.coupang.com/vp/products/324788226?itemId=3801974770&src=1139000&spec=10799999&addtag=400&ctag=324788226&lptag=AF5806659&itime=20261220131340&pageType=PRODUCT&pageValue=324788226&wPcid=17977224157882612792708&wRef=&wTime=20261220131340&redirect=landing&traceid=V0-101-3edcd694e7edecd4&mcid=8e94bed03b644859bac2738ab881da8f&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "324788226",
+    "title": "홈플래닛 초음파 가습기 4L",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922282412009-62e1e3d5-d266-4920-98ce-e38b583a7e89.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922434579419-f30074dd-0b1d-4f11-919e-a4c3fc544df8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26169446712111-b72a596d-d2af-4a2a-a73f-07df3c11df2e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922427260955-bb238f53-215b-4c79-abb6-2350c3664fa2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922433404122-310d3104-8f8e-45d4-afc3-339a9542905f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/40922437050375-b647a332-efee-4685-8d87-544294f823e2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/26169310161526-6a939d8a-2945-4521-9746-9c2114fa85f9.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=9fOFkxVkIl4",
+     "https://www.youtube.com/watch?v=PjcWVLpdd_c"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jyiyle9BkW"
+    ],
+    "image_path": "images/09_홈플래닛_초음파_가습기_4L.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "디자인이 되게 심플하고 깔끔해서 방에 두기 좋음. 다이얼 돌려서 조절하는 방식이 직관적이라 복잡하게 생각할 것 없이 쓸 수 있어서 편하더라 💨",
+    "b": "4L라 하루 종일 켜도 물 자주 안 채워도 되는 게 제일 좋음. 자면서 틀어놓으면 아침에 일어났을 때 목 건조한 느낌이 좀 덜해져서 겨울엔 항상 켜두는 중 🌫️"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "ji_a2022",
+    "url": "https://www.threads.com/@ji_a2022/post/DhCodrpjoG2",
+    "views": 13,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-17",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jyczhpt37I",
+    "final_url": "https://www.coupang.com/vp/products/1473062788?itemId=19169252950&src=1139000&spec=10799999&addtag=400&ctag=1473062788&lptag=AF8660102&itime=20261220131348&pageType=PRODUCT&pageValue=1473062788&wPcid=17977224157882612792708&wRef=&wTime=20261220131348&redirect=landing&traceid=V0-101-5a1b62ab65affc8a&mcid=9c02e8b3e746450ba554184159d5e155&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "1473062788",
+    "title": "닥터지 그린 마일드 업 선 플러스 SPF50+ PA++++, 35ml, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/941994092456749-1b0118a5-b44f-43ce-9e7b-8396c0fd02a8.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/941994092456749-1b0118a5-b44f-43ce-9e7b-8396c0fd02a8.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/79300621891584-eaedf1c5-887f-4bab-91d3-6a8f014f6a59.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/79284287959010-db697512-6e7d-47e6-9bb4-7696f3cf8998.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/148813948909447-e4d5364c-f1f3-4495-a6fd-8091ccab57d1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/182426535356228-739f2e1b-1f08-4dd7-a36a-ba738fe17eb8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/79332397291899-1d60884b-ebaa-44c7-a83f-5175fc159e77.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/182457030843993-5c83c718-1fc9-44f4-8e5d-4813a199b4d7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/182440592379396-f4a575b5-913b-45d6-b61c-1c7218b9ca3b.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jyczhpt37I"
+    ],
+    "image_path": "images/10_닥터지_그린_마일드_업_선_플러스_SPF50+_PA++++,_35ml,_.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "선크림 바르면 하얗게 뜨는 게 싫어서 맨날 거르다가 이건 그게 덜한 편이라 꼬박꼬박 바르게 됨. 2개 세트라 하나 다 쓸 때 여유 있는 것도 맘에 들어 ☀️",
+    "b": "피부 민감한 편이라 선크림 고르는 게 항상 고민이었는데 이건 자극이 별로 없어서 쓰다 보니 자연스럽게 습관 됨. 녹색 튜브라 욕실에서 한눈에 찾기도 편함 😌"
+   }
+  }
+ ]
+}
