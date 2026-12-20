@@ -1,0 +1,476 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-20T22:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-20T22:17:11"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "run_to__youn",
+    "url": "https://www.threads.com/@run_to__youn/post/DhEnGs_Em2y",
+    "views": 16000,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jAl5njNo7g",
+    "final_url": "https://www.coupang.com/vp/products/7258036500?itemId=24068843999&src=1139000&spec=10799999&addtag=400&ctag=7258036500&lptag=AF7689024&itime=20261220221250&pageType=PRODUCT&pageValue=7258036500&wPcid=17977224157882612792708&wRef=&wTime=20261220221250&redirect=landing&traceid=V0-101-4383c1f4135dcc69&mcid=d135e852b353497da323e899289b03cb&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7258036500",
+    "title": "Apple 정품 아이폰 맥세이프 실리콘 케이스",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2024/09/10/9/1/b6e9d37e-a22a-4301-be47-9e781c279b17.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2024/09/10/9/1/b6e9d37e-a22a-4301-be47-9e781c279b17.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1161079559158356-b93a45c5-68b6-4ede-a4db-74aeb88c29e5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1161079644602280-8de3e00d-76fb-49bc-8128-c0cd3ceb7767.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1161079684985099-0120b4e7-f46e-41b2-b87d-9a5237cd9af8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1161079784382759-34b5e08d-ad26-4f4b-85f1-e55f7342e61d.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jAl5njNo7g"
+    ],
+    "image_path": "images/01_Apple_정품_아이폰_맥세이프_실리콘_케이스.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "케이스 색 보고 충동구매한 거 맞음... 이 핑크 색감이 너무 예뻐서 그냥 질러버렸어. 손에 들고 다니면서 나도 모르게 자꾸 보게 됨 🩷",
+    "b": "맥세이프 착 달라붙는 느낌이 진짜 중독이야. 실리콘이라 그립감도 좋아서 떨어뜨릴 걱정이 줄었어. 정품이라 그런지 마감이 뭔가 다르긴 하더라 ✨"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "oszzange",
+    "url": "https://www.threads.com/@oszzange/post/DhKoxXtD65V",
+    "views": 559,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jAV2nVK7qe",
+    "final_url": "https://www.coupang.com/vp/products/6732115151?itemId=24070455661&src=1139000&spec=10799999&addtag=400&ctag=6732115151&lptag=AF3127064&itime=20261220221302&pageType=PRODUCT&pageValue=6732115151&wPcid=17977224157882612792708&wRef=&wTime=20261220221302&redirect=landing&traceid=V0-101-9c16f4fbaf927589&mcid=8a03f188b31645479fbc28dccba2398d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6732115151",
+    "title": "코멧 이불 압축팩, 5개입, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/997610570099452-1bf5e072-945e-44ee-882c-59cb3ebdf3fb.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/997610570099452-1bf5e072-945e-44ee-882c-59cb3ebdf3fb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/997622240396241-b991867a-adff-46f0-9eff-5c2cb9b795c7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/428417465254053-b7bd5337-9243-4a34-8ac1-4458399848b1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/434102818085190-814080f7-e5cd-4fb0-a654-baa48c3f8110.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/427690208248608-c09a1e0a-f2a6-44c3-8927-9048c3c5a43a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/997622261007721-a7a993d5-414c-4f7e-883e-f8ccc6519a41.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/427690072073085-358a8e2a-12f7-4540-b89e-53d02a8553e2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/427690157212615-77ff8a86-9e91-412d-b959-87fa54311d9b.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jAV2nVK7qe",
+     "https://link.coupang.com/a/jyu7XXBQwS",
+     "https://link.coupang.com/a/jzj3HA2zBc",
+     "https://link.coupang.com/a/jwYQeN0Rci"
+    ],
+    "image_path": "images/02_코멧_이불_압축팩,_5개입,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "이불장 정리하다가 한숨만 나왔는데 이거 쓰고 나서 공간이 반으로 줄어버렸어. 5개입이라 계절 이불 한 번에 다 넣을 수 있고. 압축하고 나서 오는 뿌듯함이 뭔지 처음 알았음 😮‍💨",
+    "b": "이사 준비하면서 처음 써봤는데 왜 이제 알았지 싶었어. 두꺼운 겨울 이불도 얇게 눌려서 짐 싸는 게 훨씬 수월해졌어. 덕분에 짐 박스 하나 줄임 📦"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "novanne25",
+    "url": "https://www.threads.com/@novanne25/post/DhERqB4k7XN",
+    "views": 195,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzfWi4RES4",
+    "final_url": "https://www.coupang.com/vp/products/9429864998?itemId=28297596296&src=1139000&spec=10799999&addtag=400&ctag=9429864998&lptag=AF3290679&itime=20261220221309&pageType=PRODUCT&pageValue=9429864998&wPcid=17977224157882612792708&wRef=&wTime=20261220221309&redirect=landing&traceid=V0-101-418eef0d2eb718b9&mcid=60865c4e95334a29872220ac6120d754&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9429864998",
+    "title": "일본여행쇼핑템 돈키호테 참깨 마늘 리필(90g) 2봉, 90g, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/9702/c7c754a597bf8fda5001fa3a261b8ec9ecec7693b23b4e5fcaeb1bdc072d.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/9702/c7c754a597bf8fda5001fa3a261b8ec9ecec7693b23b4e5fcaeb1bdc072d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1289/58c06c7b634020f8c8a32bb0b74c6368703ea7c7d8e16b54092d1f7496b7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f2ac/4582bb65ca0d632d06fad6b401e6a8d36bd21ff29e80bb191094649ec648.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a00b/a1fd7567b812fbe828852af39f95fb7316403ca0c1e3860916fc3cc9d260.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f847/72606d342bb2c04dc58edd6467afef727419f1ab475f253d221a1519b629.jpg",
+     "https://image.coupangcdn.com/image/vendor_inventory/0000/banner/MNI_Jikgu_DDP/W26_DDP_PC.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzfWi4RES4"
+    ],
+    "image_path": "images/03_일본여행쇼핑템_돈키호테_참깨_마늘_리필(90g)_2봉,_90g,_2개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "일본 여행 때 사왔던 거 다 써서 너무 아쉬웠는데 이렇게 국내에서 살 수 있다니 진짜 감동이야. 계란밥에 뿌려 먹으면 그냥 밥 한 공기 뚝딱임. 2봉이라 넉넉해서 더 좋음 🍚",
+    "b": "돈키 가서 항상 카트에 담던 그 참깨마늘... 이제 직접 사러 안 가도 된다니. 볶음밥에 넣으면 풍미가 진짜 달라지더라고. 리필용이라 가성비도 챙길 수 있어서 더 좋음 🧄"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgCCSxCAf29",
+    "views": 122,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 1.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jA54MDKPCK",
+    "final_url": "https://www.coupang.com/vp/products/4663051165?itemId=5823412666&vendorItemId=73121794305&src=1139000&spec=10799999&addtag=400&ctag=4663051165&lptag=AF3606769&itime=20261220221317&pageType=PRODUCT&pageValue=4663051165&wPcid=17977224157882612792708&wRef=&wTime=20261220221317&redirect=landing&traceid=V0-801-c5b289678f8de646&mcid=bd46a3f071d94e0aa1061e1e7b7f883e&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=04712c8f79&subid=&campaigntype=&puid=&ctime=1797642726&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "4663051165",
+    "title": "더마비 세라엠디 리페어 로션, 400ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/213128514415232-1429ecd7-b2ec-4698-b567-eb3956068d7f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/213128514415232-1429ecd7-b2ec-4698-b567-eb3956068d7f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/571633382388629-63698177-ee9a-413f-8331-b787295afff4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/502640026826081-ce28b184-bf62-4d67-8cd0-b55cc82bfc8a.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/213135480983562-3be46392-4c68-41c2-af26-9a0b5f115e87.png",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_157a53e8-6f71-49e8-abfb-b884230fad81.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jA54MDKPCK"
+    ],
+    "image_path": "images/04_더마비_세라엠디_리페어_로션,_400ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "건조한 계절마다 피부 뒤집어지던 내가 이거 쓰고 나서 한결 덜 불편해진 것 같아. 용량이 400ml라 오래 쓸 수 있어서 든든하고. 펌프 타입이라 아침에 쓰기도 편해 👍",
+    "b": "자기 전에 바르고 자면 다음 날 아침 피부가 덜 당기는 느낌이야. 향이 거의 없어서 예민한 피부인 나한테 딱 맞았어. 발림성이 생각보다 가벼워서 무겁지 않고 🌙"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "hyujicongjijjang",
+    "url": "https://www.threads.com/@hyujicongjijjang/post/DhETJcRk-6a",
+    "views": 73,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzhgimSbNQ",
+    "final_url": "https://www.coupang.com/vp/products/9840775165?itemId=29477341362&src=1139000&spec=10799999&addtag=400&ctag=9840775165&lptag=AF2640113&itime=20261220221326&pageType=PRODUCT&pageValue=9840775165&wPcid=17977224157882612792708&wRef=&wTime=20261220221326&redirect=landing&traceid=V0-101-42fb7f9ec8ffa691&mcid=211a66360b694fa2a24d7a9b9e96a1ff&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9840775165",
+    "title": "커브얼라이브 비 밸런스 집중 크림 이현이 크림 수분 진정 장벽, 1개, 70ml",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/c9e1/1826a0de5f5c1bda61227d4e83d40a607e65be143ea0793aaa8ca42004f4.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/c9e1/1826a0de5f5c1bda61227d4e83d40a607e65be143ea0793aaa8ca42004f4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f7ba/dbbfb9c67abde538acb1ed4fab5b40f96ed92bcf4b89280de10848073d25.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7e4c/5e90401a8c48c68d2162816e9eade8dee92e3be413979a1ea9170a569e33.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7d4f/da46ec922a4bdaeea729acdacbc3bde756b9d340c0992095d61a0e0b4774.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/f1c8/37b8f6f247989ca80772cac9e40db2ed4e2ef4eab6467b6e0e62462ebd10.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8414/c06b8ca58413263fc2440fd631505099e4fc54d7fe6273b7aaaa9c97de1a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/5969/45375aaee39c11112f67f74c7bbee64a9bd93fcb1cd444e68d659769e306.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e2e3/e2686dd9522b7e0c4ab3e56732d041b5030b10243d948c0426bb317ca9c5.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzhgimSbNQ"
+    ],
+    "image_path": "images/05_커브얼라이브_비_밸런스_집중_크림_이현이_크림_수분_진정_장벽,_1개,_.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "피부 예민해질 때마다 이것저것 다 써봤는데 이게 꽤 순하게 잘 맞더라. 발랐을 때 따갑거나 뜨겁지 않고 편안하게 스며드는 느낌. 환절기마다 꺼내 쓸 것 같아 🌿",
+    "b": "튜브형이라 여행 가방에 쏙 넣을 수 있어서 출장 때 챙겼는데 완전 잘 챙긴 거 맞음. 70ml인데 의외로 꽤 오래 쓰게 되더라고. 무향이라서 부담 없이 쓰고 있어 ✈️"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "mong_survival",
+    "url": "https://www.threads.com/@mong_survival/post/DhEnRHXAg9X",
+    "views": 64,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jy8OAOymUS",
+    "final_url": "https://www.coupang.com/vp/products/9185805071?itemId=27097077186&vendorItemId=5396432029&src=1139000&spec=10799999&addtag=400&ctag=9185805071&lptag=AF8537215&itime=20261220221333&pageType=PRODUCT&pageValue=9185805071&wPcid=17977224157882612792708&wRef=&wTime=20261220221333&redirect=landing&traceid=V0-183-c66efe054d037f5a&mcid=b02aefe6c82540d795009d37be925d5d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9185805071",
+    "title": "이플린 미니트리 풀세트 + 크리스마스 선물상자",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/54423507009703-353eaaaf-59b2-426c-b342-b5d9431b5c02.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/54423507009703-353eaaaf-59b2-426c-b342-b5d9431b5c02.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2008799479664845-37e5f88e-3a0e-489c-b9eb-6a733e61bcd5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1393406424859690-33a1233b-dbcb-481a-9075-2ad377994829.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2007643535892635-24552581-f0b5-48a6-89ed-9b67b4fe1dde.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1393406522400000-b72b464d-99cf-478f-b56a-00dec01eaace.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1394291587384242-a3845f1f-f29a-4c82-b8d6-84b5ae884f8d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1394291597140653-dd9ef7b3-ad19-4f6e-9915-87343aef9d0a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1394291511433784-df9888f0-869d-464b-9b70-2fc66f21ac3f.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=xRCHhkH8g5o"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jy8OAOymUS"
+    ],
+    "image_path": "images/06_이플린_미니트리_풀세트_+_크리스마스_선물상자.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "방에 작은 트리 하나 뒀더니 분위기가 완전 달라졌어. 전구 불 켜지면 진짜 너무 예뻐서 혼자 한참 멍하니 봤음. 크리스마스 내내 켜두고 싶은 그 느낌 🎄✨",
+    "b": "선물 세트라 포장도 예쁘게 돼 있어서 그냥 선물로 줬는데 반응이 엄청났어. 솔방울이랑 곰 인형 오너먼트까지 달려 있어서 꾸미는 재미도 있더라. 받은 사람도 나도 둘 다 행복했음 🎁"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "riding_bubu2026",
+    "url": "https://www.threads.com/@riding_bubu2026/post/DhEuB1ZDLYz",
+    "views": 47,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jyeWiVTzLE",
+    "final_url": "https://www.coupang.com/vp/products/8194913054?itemId=23466691233&src=1139000&spec=10799999&addtag=400&ctag=8194913054&lptag=AF8660102&itime=20261220221343&pageType=PRODUCT&pageValue=8194913054&wPcid=17977224157882612792708&wRef=&wTime=20261220221343&redirect=landing&traceid=V0-101-df237c28c79a1b45&mcid=72a338b1f6154e43aaa5640b531b7a66&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8194913054",
+    "title": "프롭스 22.5W PD 고속충전 LED 잔량표시 차지고 보조배터리 20000mAh",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/03/25/19/4/12ce3c14-4483-407c-8fbb-3e66295f5478.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/03/25/19/4/12ce3c14-4483-407c-8fbb-3e66295f5478.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1236633236476966-09e6b75f-5e0d-4366-b8a4-d48d79105bdf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/977441187429188-fc3939b3-63af-457f-923b-49ce470e9c1e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/977441198131952-c06ed894-9530-4cf5-8676-70794ef53aab.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/27755384224039-d0f05f12-8d99-4906-b693-ce95aea456b1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1236633233956875-40fcdcae-e849-49d6-b837-2a1d56358909.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1236633240992365-2fe67233-fae3-4a61-bbcb-35a44ac9a595.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jyeWiVTzLE"
+    ],
+    "image_path": "images/07_프롭스_22.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "하루 종일 돌아다니면서 폰 충전 걱정 안 한 게 얼마만인지... 잔량이 숫자로 딱 뜨니까 얼마나 남았는지 헷갈릴 일이 없어. 용량 크면서도 가방에 넣고 다닐 만해 🔋",
+    "b": "고속충전 된다는 거 알고 샀는데 실제로 충전 속도 차이가 꽤 느껴지더라. 흰색 디자인이 깔끔해서 꺼낼 때도 멋있음. LED 숫자 확인하는 맛에 쓰게 되는 것 같아 ⚡"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "hajs1237",
+    "url": "https://www.threads.com/@hajs1237/post/DhESQP5k6kN",
+    "views": 31,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzcq2qClVs",
+    "final_url": "https://www.coupang.com/vp/products/2111955991?itemId=3587430862&vendorItemId=71573222313&src=1139000&spec=10799999&addtag=400&ctag=2111955991&lptag=AF2970278&itime=20261220221351&pageType=PRODUCT&pageValue=2111955991&wPcid=17977224157882612792708&wRef=&wTime=20261220221351&redirect=landing&traceid=V0-181-253adb25a971cafe&mcid=be279f6d5e21494885be987bdcfae288&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "2111955991",
+    "title": "오아 클린이워터B 구강세정기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1759280995899529-3417b911-4dae-404d-9537-1fd27191e3e3.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1759280995899529-3417b911-4dae-404d-9537-1fd27191e3e3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1748831801465150-074dfaed-8ad2-4e5f-9ca6-faa5f9035594.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1748834896884545-ad92414a-edb4-431c-aa91-219d914c45a8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/907623060264522-a6950dbc-ce4a-433e-8ba8-979a84a01ff8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/908679609789040-1e8270e5-13e0-4933-9a04-8efe593463e5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/908679461256069-317a58e2-aa32-49fb-9e5b-c78da3b317b6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/908679265134622-9c5b1959-41de-4b54-8a59-b3ff843d1629.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/885979239464737-0e638bd0-ee2a-485c-8123-216006bd262a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzcq2qClVs"
+    ],
+    "image_path": "images/08_오아_클린이워터B_구강세정기.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "치실로는 한계 있던 치아 사이 찝찝함이 이거 쓰고 나서 개운해졌어. 처음엔 세기 조절이 낯설었는데 며칠 쓰다 보니 적응됐어. 이제 양치 후에 이게 없으면 허전함 🦷",
+    "b": "모드가 여러 개라 Soft로 시작했더니 거부감 없이 쓸 수 있더라고. 물통이 투명해서 물 얼마나 남았는지 한눈에 보여서 편해. 세면대에 올려두기 딱 좋은 사이즈야 💧"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "yeolmurosoida",
+    "url": "https://www.threads.com/@yeolmurosoida/post/DhEA_VaHxak",
+    "views": 27,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.7,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jy349yI4WW",
+    "final_url": "https://www.coupang.com/vp/products/9236549455?itemId=28068457860&src=1139000&spec=10799999&addtag=400&ctag=9236549455&lptag=AF4849274&itime=20261220221359&pageType=PRODUCT&pageValue=9236549455&wPcid=17977224157882612792708&wRef=&wTime=20261220221359&redirect=landing&traceid=V0-101-f67c49f946d3f8bf&mcid=c28063ad61884bb68d7402662ea25aab&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9236549455",
+    "title": "바사바사 강아지옷 애견 김장 조끼",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/1fcb/7620bd63f6cf5ccf4027872773ba05de615bc69a95b589f2943914795bdb.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1fcb/7620bd63f6cf5ccf4027872773ba05de615bc69a95b589f2943914795bdb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d45a/02a9e4d6ff42165c11085f798aba392c07b2416db9a6dbacc1373df2992a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e28b/d8f36250cab9520147e6c7f175d3c5267f6729cddde4da6285f2a6cfc2b8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d8d7/d8cd360f2b174fad7e075dd8551ea4295b911bb15ef1da286f8a849f5366.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8382/25e2dfe9defb7654b4468398c921b0e60ceea327ce805b043a696ec121b2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/95db/514c35bdf4566e3aa534eaedcd59e59d842d1fa5badc568bf714449b2c72.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d6fd/5329a9aaadc8e7bbaecfdfb4fbfdd7f35b483a7e17b73e7f8fd236d3335e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4082/77fb49cf5d7bf0a43e067c0b3b971470014108700690426772c488975cfd.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jy349yI4WW"
+    ],
+    "image_path": "images/09_바사바사_강아지옷_애견_김장_조끼.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "우리 강아지한테 꽃무늬 조끼 처음 입혀봤는데 너무 귀여워서 혼자 웃었음. 겨울 산책 나갈 때 체온 걱정이 덜 돼서 좋고. 입히고 나서 계속 사진 찍었던 건 비밀 🐶",
+    "b": "조끼 형태라 입히고 벗기는 게 생각보다 편해서 활동적인 애한테도 괜찮더라. 안감이 따뜻하게 돼 있어서 추운 날 산책하고 와도 덜 떨리는 것 같고. 솔직히 나보다 이쁜 것 같음 🌸"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "kim.seoyoun92",
+    "url": "https://www.threads.com/@kim.seoyoun92/post/DhETKlRDITa",
+    "views": 23,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzfzf1YiPs",
+    "final_url": "https://www.coupang.com/vp/products/6460642556?itemId=14059332783&vendorItemId=70557700633&src=1139000&spec=10799999&addtag=400&ctag=6460642556&lptag=AF5047997&itime=20261220221407&pageType=PRODUCT&pageValue=6460642556&wPcid=17977224157882612792708&wRef=&wTime=20261220221407&redirect=landing&traceid=V0-183-50114576a730d9e1&mcid=f6c0038c19b641539307df7399dd975c&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6460642556",
+    "title": "AHC 리뉴에이지 토탈 4종 + 아이크림 20ml 기프트 세트, 1세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/55583439479394-f4e69b9c-4d4b-4203-a76d-e8d142a583e0.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/55583439479394-f4e69b9c-4d4b-4203-a76d-e8d142a583e0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/73779413459586-c65b1f6a-213e-4858-b011-b5343abcaea7.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/607958154445330-1ac46e36-58a3-479e-af60-1bc6d5283d75.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/607962294085294-6fda11dd-a6a2-404d-a0e9-43fe514639f5.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/102776586627731-271984dd-963e-49e1-9bea-ce8fc3cb76be.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/239469812483004-ee69fc87-b444-48fd-8a18-ea9222b16708.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/102782888501229-cce69be9-1cab-4975-bd6d-b84d1b687842.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/73786787828893-8544ca0a-42dd-4228-9361-ede90b307150.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzfzf1YiPs"
+    ],
+    "image_path": "images/10_AHC_리뉴에이지_토탈_4종_+_아이크림_20ml_기프트_세트,_1세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "부모님 선물 뭐 드릴까 고민하다가 이거 샀는데 골드 패키지가 진짜 고급스럽게 생겼어. 세트 구성이 든든해서 고르길 잘했다 싶었고. 받고 나서 엄마 진짜 좋아하셨음 💛",
+    "b": "토너 에멀전 앰플 크림 아이크림까지 한 번에 쓰다 보니 루틴 짜기 훨씬 쉬워졌어. 쇼핑백이 같이 와서 선물 포장 따로 안 해도 되는 게 꿀이고. 꾸준히 쓰다 보니 피부 결이 좀 달라진 느낌이야 ✨"
+   }
+  }
+ ]
+}
