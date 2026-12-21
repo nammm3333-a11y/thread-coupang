@@ -1,0 +1,474 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-21T13:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-21T13:19:51"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jA54MDKPCK",
+    "final_url": "https://www.coupang.com/vp/products/4663051165?itemId=5823412666&vendorItemId=73121794305&src=1139000&spec=10799999&addtag=400&ctag=4663051165&lptag=AF3606769&itime=20261221131407&pageType=PRODUCT&pageValue=4663051165&wPcid=17978264433836508290696&wRef=&wTime=20261221131407&redirect=landing&traceid=V0-801-c5b289678f8de646&mcid=45218ba03ce145a7af52878d732678aa&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=04712c8f79&subid=&campaigntype=&puid=&ctime=1797642726&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "4663051165",
+    "title": "더마비 세라엠디 리페어 로션, 400ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/213128514415232-1429ecd7-b2ec-4698-b567-eb3956068d7f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/213128514415232-1429ecd7-b2ec-4698-b567-eb3956068d7f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/571633382388629-63698177-ee9a-413f-8331-b787295afff4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/502640026826081-ce28b184-bf62-4d67-8cd0-b55cc82bfc8a.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/213135480983562-3be46392-4c68-41c2-af26-9a0b5f115e87.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jA54MDKPCK"
+    ],
+    "image_path": "images/01_더마비_세라엠디_리페어_로션,_400ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울만 되면 팔다리가 너무 당겨서 이거 쓰기 시작했는데 펌프식이라 쓰기 편하고 양도 넉넉해서 아끼지 않고 써도 돼. 샤워 직후에 바르면 다음날 덜 당기는 느낌이라 습관됐어 🧴",
+    "b": "피부 예민한 편이라 로션 바꿀 때마다 걱정됐는데 이건 바르고 나서 따갑거나 하는 느낌 없어서 안심이야. 400ml라 오래 쓸 수 있으니까 부담 없이 듬뿍 바를 수 있는 게 맞았어 💙"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "today.cart.kr",
+    "url": "https://www.threads.com/@today.cart.kr/post/DhFFmzTETr-",
+    "views": 59,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzMR3dpRhk",
+    "final_url": "https://www.coupang.com/vp/products/9268229461?itemId=27428570905&src=1139000&spec=10799999&addtag=400&ctag=9268229461&lptag=AF8125717&itime=20261221131416&pageType=PRODUCT&pageValue=9268229461&wPcid=17978264433836508290696&wRef=&wTime=20261221131416&redirect=landing&traceid=V0-101-0ca18569d3caa8c5&mcid=163d0bf46ba345359c08688329155ec6&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9268229461",
+    "title": "최상급 산지직송 설향딸기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/image_audit/stage/manual/7d0692a1c2d2acb8ce7464e52dfa4535fcf3cb6ec8bc99692c60a47e9fcf_1767588838877.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/image_audit/stage/manual/7d0692a1c2d2acb8ce7464e52dfa4535fcf3cb6ec8bc99692c60a47e9fcf_1767588838877.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4b49/2018df15c89aed7d9aef5aa0442e21d3215252065f8f23ae2be25238fefd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/dc8e/17612e5349f68d73b682363daf72d865dd7961f5a16e234bfb8325b8cd0a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/301e/0fc022938db217eacbf847a27529cd17bf402a0fe3031c2335c9af9ba168.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6794/23720b17aeef3fd73f8180cd912db8a59c0ea476260a8f3ab94a4ec04da0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7802/19d023f0431afff8a69e57c2a2b872ca947c1f1bbfb393c9fe606e9a42a4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/bf6c/1c63828001faa1df7120862e60bde4717b6fa5f879f80536a550c4a4cbd9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/93a2/770551cabb36bb35bcdd282e098f05cf9438e1b73fa58abcab55c7675e4a.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzMR3dpRhk",
+     "https://link.coupang.com/a/jzMXLIp7WS",
+     "https://link.coupang.com/a/jzNc1LUpRA"
+    ],
+    "image_path": "images/02_최상급_산지직송_설향딸기.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "딸기를 박스로 시켜본 게 처음인데 하나하나 사이즈도 고르고 색도 예뻐서 택배 뜯자마자 먹었다. 산지 직송이라 그런지 향도 진하고 달아서 가족들이 순삭해버림 🍓",
+    "b": "겨울 딸기가 이렇게 맛있는 거 몰랐음... 시장에서 사던 거랑 비교가 안 되게 알이 굵고 색이 선명해. 그냥 씻어서 먹는데도 충분히 달아서 뭔가 더 얹을 필요가 없었어 🍓✨"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "agnusdai2026",
+    "url": "https://www.threads.com/@agnusdai2026/post/DhJauHsj8ZI",
+    "views": 49,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 1.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jCzdtoYB3s",
+    "final_url": "https://www.coupang.com/vp/products/9284687817?itemId=27492042875&src=1139000&spec=10799999&addtag=400&ctag=9284687817&lptag=AF9300377&itime=20261221131423&pageType=PRODUCT&pageValue=9284687817&wPcid=17978264433836508290696&wRef=&wTime=20261221131423&redirect=landing&traceid=V0-101-c52e0adef6ea5d03&mcid=3273b6acd3d74a9596ab1c945a128bec&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9284687817",
+    "title": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/461883041876095-ab5353e0-9303-4060-bdc8-8a103cf1f472.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/613591246249956-3644402d-e59e-4cf4-b400-d34274ea98ec.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/613591285787801-2c36c7e2-5511-409b-b3c3-fdc745e80c2e.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/502704804227198-b7112da6-f7ca-41ff-9beb-7a9f0a01730d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1380840098525717-004cec6e-bff1-412c-ae82-b837c85d4d8d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/732586046077993-08a40927-3b7a-4cb4-ad81-d97b0b698681.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/461804592177821-510b4742-1383-43d1-9fa1-328937cca2e0.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jCzdtoYB3s"
+    ],
+    "image_path": "images/03_스피디_양면발열_손난로_겸용_보조배터리_5200mAh.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "추울 때 폰 충전도 해야 하고 손도 녹여야 해서 이거 샀는데 진짜 두 마리 토끼 잡은 느낌이야. 출퇴근길에 주머니에 넣고 다니는데 양면으로 따뜻해서 손이 덜 시려워짐 🖤",
+    "b": "보조배터리 따로 손난로 따로 챙기기 귀찮아서 그냥 이거 하나로 해결했는데 생각보다 무게도 부담 없어. 야외에 오래 있는 날 있고 없고 차이가 꽤 나더라 🔋🔥"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "hotdeal_follow",
+    "url": "https://www.threads.com/@hotdeal_follow/post/DhG1tuQGxcT",
+    "views": 21,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF3164006&pageKey=8239467000&itemId=24159324771&vendorItemId=92220553249&traceid=V0-143-3486fb2ba486eed4&pt=0&slot=8",
+    "final_url": "https://www.coupang.com/vp/products/8239467000?itemId=24159324771&vendorItemId=92220553249&src=1139000&spec=10799999&addtag=400&ctag=8239467000&lptag=AF3164006&itime=20261221131431&pageType=PRODUCT&pageValue=8239467000&wPcid=17978264433836508290696&wRef=&wTime=20261221131431&redirect=landing&traceid=V0-143-3486fb2ba486eed4&mcid=e89e78b4fa8040438497a7ccee370de1&pt=0&campaignid=&clickBeacon=&imgsize=&slot=8&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8239467000",
+    "title": "파인랩 레인폴드 하이브리드 와이퍼 세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/57280723593491-9a93a441-f5ba-4bca-ade4-ddb3297b99e4.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/57280723593491-9a93a441-f5ba-4bca-ade4-ddb3297b99e4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/84972722104973-b054c79e-dd15-4907-a921-1acad8c11728.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22590757225144-ca7bf1b3-c881-4e90-8aa8-78518076bd5c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/77047727922924-a5f7fb4e-7467-4858-baa3-aac362d181ea.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/22590774042914-55abcbae-44af-4637-bb9b-b2f2eba28d96.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/84972643213361-2043c1ad-d6c6-46c8-b1aa-ba4711548893.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6990772408255-90f583c6-40b6-4e4d-abe8-3301cf597053.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/6990798997135-77c4f7ac-da42-4343-91cb-1fa62f5600c9.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/re/AFFSDP?lptag=AF3164006&pageKey=8239467000&itemId=24159324771&vendorItemId=92220553249&traceid=V0-143-3486fb2ba486eed4&pt=0&slot=8"
+    ],
+    "image_path": "images/04_파인랩_레인폴드_하이브리드_와이퍼_세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "비 오는 날마다 와이퍼 소리가 걸리적거려서 결국 갈았는데 쓱쓱 잘 닦이고 소리가 없어졌어. 운전하다가 비 올 때 이게 차이 난다는 걸 실감했음 🚗",
+    "b": "와이퍼 그냥 아무거나 쓰다가 이번에 하이브리드로 바꿨는데 선명하게 닦이는 게 달라. 장마철 고속도로 달릴 때 시야가 훨씬 편해져서 진작 바꿀걸 싶었어 🌧️"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "todaygoodpick_official",
+    "url": "https://www.threads.com/@todaygoodpick_official/post/DhE9j7nG634",
+    "views": 21,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 3.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzz5MSdf2W",
+    "final_url": "https://www.coupang.com/vp/products/9794366097?itemId=29325736291&src=1139000&spec=10799999&addtag=400&ctag=9794366097&lptag=AF1620131&itime=20261221131439&pageType=PRODUCT&pageValue=9794366097&wPcid=17978264433836508290696&wRef=&wTime=20261221131439&redirect=landing&traceid=V0-101-53e3b4b663bf857a&mcid=5020f1415ef1493f9427cd3ffe26e106&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9794366097",
+    "title": "LANGDOO 26구역 발열조끼 남녀공용 4구역 독립제어 3단계 온도조절 USB/DC 겸용",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/0d94/0c1637196a65c2c7fa9e2264034ad355ce4b1ee2afee8b44e8379e3d70f2.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0d94/0c1637196a65c2c7fa9e2264034ad355ce4b1ee2afee8b44e8379e3d70f2.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/6663/9aa863ff029d860e79639f50973d6d322a82d9980c834ad487aca4c93aeb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/0c9f/636172ff91d068fdb7f6bb89069795395cf27d4cd3dfa45ab7f58757c069.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ebcc/2b4b796f02c0eb8521814ffbe502bea8e12a9cc1d3fe198f80e501d67294.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b41b/fe7239870894a6f137c7f0d65bd3cc78043a8b1d8353561f29af8ff0c59a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/cac6/1169b4b648186f23d4c16a973d0b89995c5d2d06390a3fa9c998d094c463.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/68a6/811400b868469d33a55b8e63e44b1ef1a02ff328299afa4e9b299f92f6ee.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/48f8/2f12a9a1eedc1bc9add511f6995a1822c0e62475a78119e22a5604408b93.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzz5MSdf2W"
+    ],
+    "image_path": "images/05_LANGDOO_26구역_발열조끼_남녀공용_4구역_독립제어_3단계_온도조절.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "추위 엄청 타는데 이거 입으면 겉에 얇은 거 하나만 걸쳐도 나갈 수 있어서 너무 좋아. 등이랑 배 쪽이 같이 따뜻해지니까 체감이 꽤 달라지더라고 🔥",
+    "b": "작년 겨울에 계속 고민하다가 이번에 질렀는데 USB로 충전해서 쓸 수 있는 게 생각보다 편해. 사무실에서 조끼만 걸쳐도 따뜻해서 히터 안 틀어도 됐어 🧥"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "impulsepurchaseshop",
+    "url": "https://www.threads.com/@impulsepurchaseshop/post/DhJdUOEgX3v",
+    "views": 21,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 1.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jBOXrGNFxk",
+    "final_url": "https://www.coupang.com/vp/products/9614647533?itemId=28707451741&src=1139000&spec=10799999&addtag=400&ctag=9614647533&lptag=AF2009242&itime=20261221131449&pageType=PRODUCT&pageValue=9614647533&wPcid=17978264433836508290696&wRef=&wTime=20261221131449&redirect=landing&traceid=V0-101-b152f7190ad1dd14&mcid=c74ce327c3094d93829fdc00f121a39d&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9614647533",
+    "title": "DSAZ 레인 슈즈 방수 커버 남녀공용 신발커버 롱부츠형 방수 신발커버 등산 야외활동 장마용 신발커버",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/44ef/5d208c34c2cb1bb7481b5b9beda808d5d0c4e15f253f2a079fb7aa75d7fe.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/44ef/5d208c34c2cb1bb7481b5b9beda808d5d0c4e15f253f2a079fb7aa75d7fe.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7589/e331d26e4a9f61f77a8cc67d0cb5279355b38935cd8106513b7bf1c542af.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/40f5/3a3549f424644915556cbe91cbd9f396ccf8cf17202d67ae61b58cd51d41.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/a8ef/ffc9cd0f1340aa5e889d1a9c24e5eb451fdd69d25c9ee9ba5e02e1298c86.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=qOVH5f51Wuw"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jBOXrGNFxk"
+    ],
+    "image_path": "images/06_DSAZ_레인_슈즈_방수_커버_남녀공용_신발커버_롱부츠형_방수_신발커버_.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "비 올 때 신발 젖는 게 너무 싫어서 샀는데 롱부츠형이라 발목 위까지 커버돼서 안심이야. 가방에 접어서 넣고 다니다가 비 오면 꺼내 신는데 꽤 쓸만해 ☔",
+    "b": "비 예보 볼 때마다 신발 고민하는 게 귀찮아서 이거 하나 가방에 넣고 다니기 시작했어. 베이지 색이라 그냥 부츠처럼 보여서 티 안 나는 게 맘에 들었음 🌧️"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "jung341070",
+    "url": "https://www.threads.com/@jung341070/post/DhFSjxFCYdw",
+    "views": 20,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jronwo5vPM",
+    "final_url": "https://www.coupang.com/vp/products/9287063502?itemId=27501525383&src=1139000&spec=10799999&addtag=400&ctag=9287063502&lptag=AF2245025&itime=20261221131457&pageType=PRODUCT&pageValue=9287063502&wPcid=17978264433836508290696&wRef=&wTime=20261221131457&redirect=landing&traceid=V0-101-5d39e0eb8bc3a7e0&mcid=f276e624f3bb41ce9423a8f6b965de78&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9287063502",
+    "title": "주식회사아텍스 실리콘 외풍차단 틈새차단 문풍지 테이프 반투명 45mm x 5m, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/05/17/9/a83e3cab-0bfb-4c6c-b5e2-b0c80cfc4eee.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/17/9/a83e3cab-0bfb-4c6c-b5e2-b0c80cfc4eee.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/15/9/f70a9589-3e1e-45fc-962f-2c300c526e6d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/15/8/f5ec21f1-5e10-4a35-8ef2-3ddabca817f4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/15/6/ae8d8f21-df4c-449e-b2b4-89728d3f2d54.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/15/0/5fc5efd4-6437-4e07-8577-0ac1f03ed502.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/167004582935475-5537bb6d-66a8-4817-9594-20c2f38cb8d4.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/930031590664202-9ffcec5e-e9f7-486a-8ad6-41921479563c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/253301424787281-4c68ed7f-5859-4404-815c-f79b301faf28.png"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=sVxBMiiHGg4"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jronwo5vPM"
+    ],
+    "image_path": "images/07_주식회사아텍스_실리콘_외풍차단_틈새차단_문풍지_테이프_반투명_45mm_x.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "창문 틈에서 겨울 바람이 계속 들어와서 이거 붙였는데 확실히 체감이 달라. 반투명이라 붙여도 티가 안 나서 그냥 쭉 계속 쓰고 있어 🌬️",
+    "b": "난방비 아끼려고 여기저기 붙여봤는데 실리콘이라 그런지 오래돼도 잘 안 떨어지더라. 한 번 붙이고 계속 쓰고 있으니까 가성비 괜찮다 싶었어 🏠"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "gytjjim",
+    "url": "https://www.threads.com/@gytjjim/post/DhJvsixCCIm",
+    "views": 20,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 1.1,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/gsIPYKTaDI",
+    "final_url": "https://www.coupang.com/vp/products/6947042222?itemId=26362716315&vendorItemId=93339512787&src=1139000&spec=10799999&addtag=400&ctag=6947042222&lptag=AF9863508&itime=20261221131504&pageType=PRODUCT&pageValue=6947042222&wPcid=17978264433836508290696&wRef=&wTime=20261221131504&redirect=landing&traceid=V0-183-082cd4433add01fc&mcid=5a5996df1823411ba0399007f8dc7202&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6947042222",
+    "title": "오브민 LPM 접이식 다용도상 베드테이블",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/syuqgcrc/d2406fb1225e47bc8d8aa8984ec136de.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/syuqgcrc/d2406fb1225e47bc8d8aa8984ec136de.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1202798082572168-ce1ef16c-df3a-416e-a93c-18fcf1221148.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1202805952952770-7ef5acba-f944-4cab-b5f7-7ca2ed264723.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/3555427596779017-80531096-7ee2-4596-b586-ae9e7f8dc0cf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/3555433085759183-d0ebe99b-39b2-4a71-96b9-3f61774eb61d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1701266618881982-877a88df-d9f3-4fbd-bbd5-9e9acee50fe0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2025/08/18/13/5/43161fbc-fb22-4157-9dcd-a4f2ca737fe8.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/gsIPYKTaDI"
+    ],
+    "image_path": "images/08_오브민_LPM_접이식_다용도상_베드테이블.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "침대에서 노트북 쓸 때 항상 불편했는데 이거 놓고 나서 자세가 훨씬 나아졌어. 컵 꽂는 자리도 있어서 커피 올려두고 작업하면 카페 분위기 나더라 ☕",
+    "b": "접이식이라 안 쓸 때 세워두면 공간 차지도 안 하고 꺼내 쓰기도 쉬워서 계속 쓰게 됨. 바닥에 앉아서 밥 먹을 때도 쓰고 있어서 생각보다 활용도 높아 🛏️"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "wecattch",
+    "url": "https://www.threads.com/@wecattch/post/DhG2mdbE03C",
+    "views": 19,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jAVq8PeOqq",
+    "final_url": "https://www.coupang.com/vp/products/6470466266?src=1139000&spec=10799999&addtag=400&ctag=6470466266&lptag=AF5303083&itime=20261221131511&pageType=PRODUCT&pageValue=6470466266&wPcid=17978264433836508290696&wRef=&wTime=20261221131511&redirect=landing&traceid=V0-183-57223306b1213526&mcid=b1fab4ed4c964e969728fd6cc25d8964&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6470466266",
+    "title": "샌드백 프리미엄 벤토나이트 고양이 모래 오리지널",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/71385151710380-cf492516-2638-4023-9ddc-44ebd9fef153.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/71385151710380-cf492516-2638-4023-9ddc-44ebd9fef153.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/353481002354482-22b1b72a-0800-435c-beb0-56ee816ac9b0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/04/13/14/5/09a79b63-c785-472d-8d84-dc24eecbfac1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/353510247890474-adc9d71f-78ca-490a-94a2-daab4a5af6fa.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/04/13/14/2/0182a394-c027-43c2-b17e-3652e22f7269.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/04/13/14/8/3f1e9203-38c1-4203-8e55-ef0707bdbad1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2023/04/13/14/5/411db9ad-fed5-4ee6-86ec-62bb1b110c48.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/353444637633387-f6a3095d-1785-49b4-8532-7bad64393e5a.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=tO724YdBReE"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jAVq8PeOqq"
+    ],
+    "image_path": "images/09_샌드백_프리미엄_벤토나이트_고양이_모래_오리지널.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "고양이 모래 여러 개 써봤는데 이거는 굳는 게 단단해서 치울 때 부스러지지 않아 좋음. 무향이라 고양이가 거부 없이 잘 써줘서 그게 제일 다행이었어 🐱",
+    "b": "9kg 두 봉이라 자주 주문 안 해도 되는 게 좋아. 먼지도 생각보다 안 나서 모래 갈 때 덜 고생하는 것 같아서 계속 쓰게 됨 🐾"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "smartpicklife77",
+    "url": "https://www.threads.com/@smartpicklife77/post/DhFX25QGCet",
+    "views": 17,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-18",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzX8VjpDpY",
+    "final_url": "https://www.coupang.com/vp/products/9769711780?itemId=29242430410&src=1139000&spec=10799999&addtag=400&ctag=9769711780&lptag=AF0867855&itime=20261221131550&pageType=PRODUCT&pageValue=9769711780&wPcid=17978264433836508290696&wRef=&wTime=20261221131550&redirect=landing&traceid=V0-101-e76cb362173dff4b&mcid=706cd5fa469e47f99f79a137a73394dd&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9769711780",
+    "title": "스타벅스 사쿠라 2026 2WAY 스테인리스 매트핑크 355ml",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/30bb/69b4eb1a9e16e1223fa24eef3c8fa0ed3039a99ccd6df9b154ce1b2b585a.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/30bb/69b4eb1a9e16e1223fa24eef3c8fa0ed3039a99ccd6df9b154ce1b2b585a.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/ced6/a7bb993efd495d344c8d295247088c474e67b94ce31302496e1dee1a4616.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/66d8/4af8d06071601aeef3499067caea415f934af4be6a50bb2c796866a37cc7.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzX8VjpDpY"
+    ],
+    "image_path": "images/10_스타벅스_사쿠라_2026_2WAY_스테인리스_매트핑크_355ml.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "사쿠라 에디션 나왔다고 해서 덜컥 질러버렸는데 매트핑크 색이 실물이 더 예뻐. 스텐이라 커피 온도도 꽤 오래 유지되고 들고 다닐 때 모양도 귀여워서 뿌듯함 🌸",
+    "b": "텀블러 여러 개 갖고 있는데 이번 사쿠라 버전이 색이 너무 사랑스러워서 또 하나 늘었어. 종이컵 모양이라 들고 다니면 그냥 스벅 커피 든 것 같아서 기분이 괜찮음 🌷"
+   }
+  }
+ ]
+}
