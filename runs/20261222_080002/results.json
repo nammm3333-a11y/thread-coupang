@@ -1,0 +1,477 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-22T08:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-22T08:24:52"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "donguk_j",
+    "url": "https://www.threads.com/@donguk_j/post/DhHYIWiE0lD",
+    "views": 307,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jz6dYDMidg",
+    "final_url": "https://www.coupang.com/vp/products/7797719682?itemId=21111031073&src=1139000&spec=10799999&addtag=400&ctag=7797719682&lptag=AF6092214&itime=20261222081738&pageType=PRODUCT&pageValue=7797719682&wPcid=17978442570476530471125&wRef=&wTime=20261222081738&redirect=landing&traceid=V0-101-47a71b3a4f587ffb&mcid=acd0e64cea4545cda4801af7d90e94e2&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7797719682",
+    "title": "리브스포 코어 전신운동 케틀벨",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/793159354112341-34eb78e6-edda-49e5-a261-13e05a4a2b9a.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/793159354112341-34eb78e6-edda-49e5-a261-13e05a4a2b9a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/788671660329012-13109c1c-2f4e-4043-9e8c-f9017b9aae9f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/826606960107094-1efc51c0-44cb-4534-bb29-bb0b3bdfdfeb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/97666378219211-3f1af6aa-b375-4019-a499-c73821e765c0.jpg",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_785a0ed7-ce50-4412-a8b8-ea59452e01e3.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jz6dYDMidg"
+    ],
+    "image_path": "images/01_리브스포_코어_전신운동_케틀벨.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "헬스장 가기 싫어서 케틀벨 질렀는데 활용도가 생각보다 높음... 스윙이나 스쿼트에 다 쓰이고 한 가지로 여러 부위 자극할 수 있어서 좋음. 집에 하나 있으니까 나름 꾸준히 하게 되더라 💪",
+    "b": "운동 루틴 없는데 거실에 케틀벨 뒀더니 눈에 띌 때마다 집어들게 됨 ㅋㅋ 8kg이 처음엔 묵직했는데 금방 익숙해지고 땀도 꽤 나더라. TV 보면서 몇 세트 하는 게 일상이 됐음 🖤"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "ohanbano",
+    "url": "https://www.threads.com/@ohanbano/post/DhHYxO9CKFH",
+    "views": 77,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jBgUXtxC8W",
+    "final_url": "https://www.coupang.com/vp/products/4947594003?itemId=6529631478&src=1139000&spec=10799999&addtag=400&ctag=4947594003&lptag=AF6709035&itime=20261222081748&pageType=PRODUCT&pageValue=4947594003&wPcid=17978442570476530471125&wRef=&wTime=20261222081748&redirect=landing&traceid=V0-101-4d1a6a1e2c6408dd&mcid=c6667f35e14c4eafa21c633bf15a466a&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "4947594003",
+    "title": "필립스 보풀제거기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/489027555375394-c847365d-ce52-429b-8d27-e734d1a55990.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/489027555375394-c847365d-ce52-429b-8d27-e734d1a55990.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/product/image/vendoritem/2018/11/09/3951077793/18cd9f50-8433-4036-932c-6b278770b0e6.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/488717331706744-e032f19f-e6af-4ed7-b298-02f59f41e686.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2460649016421337-dc35cd25-fbee-460f-8121-9c4580a61a74.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/488717399773892-d9b02292-f812-4637-bb5b-b3cb90af85e9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2001885316351444-dc4a6dce-49ed-467c-a56f-7cea8918358c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/488917407214327-919cb711-14e5-443b-ab65-eab798dee60d.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jBgUXtxC8W",
+     "https://link.coupang.com/a/jBfu6TIKES"
+    ],
+    "image_path": "images/02_필립스_보풀제거기.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "버릴까 했던 니트 이거로 한 번 밀었더니 거의 새 옷 같아져서 깜짝 놀람 ㅋㅋ 크기가 작고 가벼워서 한 손으로 쓰기 편하고 소리도 별로 안 큼. 옷장 정리하다가 옷 살릴 때마다 뿌듯함 🩵",
+    "b": "오래된 코트 꺼냈더니 보풀이 심해서 당황했는데 이거 한 번 밀고 나서 멀쩡해짐... 보풀 담기는 통이 투명해서 얼마나 모이는지 보는 게 의외로 재밌음. 아끼는 옷 오래 입으려면 하나 있으면 좋음 ✨"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "gimgeumsun927",
+    "url": "https://www.threads.com/@gimgeumsun927/post/DhHWlXsoP5Y",
+    "views": 69,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jBfdXTf1wq",
+    "final_url": "https://www.coupang.com/vp/products/7536688134?itemId=19292959335&src=1139000&spec=10799999&addtag=400&ctag=7536688134&lptag=AF7629920&itime=20261222081757&pageType=PRODUCT&pageValue=7536688134&wPcid=17978442570476530471125&wRef=&wTime=20261222081757&redirect=landing&traceid=V0-101-f42f0d09cfe1b987&mcid=f6e29b5e351945fcae1b4c48baa85801&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7536688134",
+    "title": "스킨베네핏 새치커버 마스카라, 자연흑색, 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9e012333-9c9d-4e42-b621-d405a1a7104a3592361943350466904.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/9e012333-9c9d-4e42-b621-d405a1a7104a3592361943350466904.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/42309338792730-cc9e23a7-c08b-4b43-a07d-530daeb045a1.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/45708612727228-35d6987f-8388-4b3b-984e-a1f946ae1097.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/39703773667893-29ebeca9-45a8-4c3f-be54-33a10bb4a767.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1059258314602084-8ea4fe8e-911c-4d38-9526-cdbfb1a39200.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1059258361526831-d1f3f471-82ca-4ba2-8887-a54970acc98e.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/13286280918931-c91c7568-019c-41aa-af42-89a8137d9ea5.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/99150938884154-9532454c-b1a5-42b4-9c98-313d8138f988.png"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=bnwsehfJUxU"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jBfdXTf1wq"
+    ],
+    "image_path": "images/03_스킨베네핏_새치커버_마스카라,_자연흑색,_2개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "외출 직전 새치 발견하면 패닉이었는데 이거 슥슥 바르면 되니까 10초도 안 걸림... 방수라 비 와도 크게 걱정 없고 2개 세트라 하나는 가방에 항상 넣고 다님. 생각보다 티 안 나게 커버됨 🖤",
+    "b": "엄마한테 선물했더니 너무 편하다고 연락 옴 ㅋㅋ 염색하러 가기 귀찮은 날 새치만 쏙 가려주는 느낌이라 부담 없이 쓸 수 있음. 자연흑색이라 튀지 않고 자연스럽게 발려서 좋음 🌿"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "badminton_dogmom",
+    "url": "https://www.threads.com/@badminton_dogmom/post/DhHKR4lE4nP",
+    "views": 62,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jBjB6aixl6",
+    "final_url": "https://www.coupang.com/vp/products/8631765458?itemId=28120178316&src=1139000&spec=10799999&addtag=400&ctag=8631765458&lptag=AF9789732&itime=20261222081805&pageType=PRODUCT&pageValue=8631765458&wPcid=17978442570476530471125&wRef=&wTime=20261222081805&redirect=landing&traceid=V0-101-b97933f11c9882d9&mcid=03816eb36f53486a8529348fb77565f7&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8631765458",
+    "title": "힌스 트루 디멘션 래디언스 밤 10g, TP001 클리어, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/53a5/01832d93fc85d69a14a7bae447e7c148d10fb1e1c3cb32b32c8b4886f1fd.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/53a5/01832d93fc85d69a14a7bae447e7c148d10fb1e1c3cb32b32c8b4886f1fd.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jBjB6aixl6"
+    ],
+    "image_path": "images/04_힌스_트루_디멘션_래디언스_밤_10g,_TP001_클리어,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "화장 귀찮은 날 이것만 입술에 바르고 나가는 루틴이 생겼음... 찐득하지 않고 가볍게 발려서 이물감이 없어서 좋음. 케이스 디자인이 예뻐서 가방에서 꺼낼 때마다 기분이 좋아짐 🤍",
+    "b": "클리어라 발색 없이 촉촉함만 더해주는 느낌이라 민낯에 쓰기 딱임... 힌스 특유의 고급스러운 케이스가 진짜 예쁘고 사이즈도 작아서 가지고 다니기 편함. 쓸수록 질리지 않는 타입 ✨"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "agnusdai2026",
+    "url": "https://www.threads.com/@agnusdai2026/post/DhJauHsj8ZI",
+    "views": 50,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 2.0,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jCzdtoYB3s",
+    "final_url": "https://www.coupang.com/vp/products/9284687817?itemId=27492042875&src=1139000&spec=10799999&addtag=400&ctag=9284687817&lptag=AF9300377&itime=20261222081813&pageType=PRODUCT&pageValue=9284687817&wPcid=17978442570476530471125&wRef=&wTime=20261222081813&redirect=landing&traceid=V0-101-c52e0adef6ea5d03&mcid=ca078134a38d40978e57b6df0b5660ef&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9284687817",
+    "title": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/461883041876095-ab5353e0-9303-4060-bdc8-8a103cf1f472.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/613591246249956-3644402d-e59e-4cf4-b400-d34274ea98ec.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/613591285787801-2c36c7e2-5511-409b-b3c3-fdc745e80c2e.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/502704804227198-b7112da6-f7ca-41ff-9beb-7a9f0a01730d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1380840098525717-004cec6e-bff1-412c-ae82-b837c85d4d8d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/732586046077993-08a40927-3b7a-4cb4-ad81-d97b0b698681.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/461804592177821-510b4742-1383-43d1-9fa1-328937cca2e0.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jCzdtoYB3s"
+    ],
+    "image_path": "images/05_스피디_양면발열_손난로_겸용_보조배터리_5200mAh.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울 출퇴근 필수템이 됐음... 손 따뜻하게 하면서 폰도 충전되니까 가방에서 여러 개 꺼낼 필요가 없어서 좋음. 양면이 다 따뜻해서 두 손으로 꽉 쥐는 그 순간 진짜 소확행 🔥",
+    "b": "정류장에서 기다리는 그 시간에 꺼내 드는데 진짜 든든함... 블랙에 미니멀한 디자인이라 들고 다녀도 촌스럽지 않고 보조배터리도 겸하니까 겨울 가방에 항상 넣고 다님 🖤"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "zachi.pick",
+    "url": "https://www.threads.com/@zachi.pick/post/DhHYNbpE7yn",
+    "views": 37,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jBfNCEQ2OO",
+    "final_url": "https://www.coupang.com/vp/products/9287063502?itemId=27501525383&src=1139000&spec=10799999&addtag=400&ctag=9287063502&lptag=AF9793102&itime=20261222081821&pageType=PRODUCT&pageValue=9287063502&wPcid=17978442570476530471125&wRef=&wTime=20261222081821&redirect=landing&traceid=V0-101-5d39e0eb8bc3a7e0&mcid=34afbd877ec8482ab9473c7b3ec829e1&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9287063502",
+    "title": "주식회사아텍스 실리콘 외풍차단 틈새차단 문풍지 테이프 반투명 45mm x 5m, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/01/05/17/9/a83e3cab-0bfb-4c6c-b5e2-b0c80cfc4eee.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/17/9/a83e3cab-0bfb-4c6c-b5e2-b0c80cfc4eee.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/15/9/f70a9589-3e1e-45fc-962f-2c300c526e6d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/15/8/f5ec21f1-5e10-4a35-8ef2-3ddabca817f4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/15/6/ae8d8f21-df4c-449e-b2b4-89728d3f2d54.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/01/05/15/0/5fc5efd4-6437-4e07-8577-0ac1f03ed502.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/167004582935475-5537bb6d-66a8-4817-9594-20c2f38cb8d4.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/930031590664202-9ffcec5e-e9f7-486a-8ad6-41921479563c.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/253301424787281-4c68ed7f-5859-4404-815c-f79b301faf28.png"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=sVxBMiiHGg4"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jBfNCEQ2OO",
+     "https://link.coupang.com/a/jBf65beaQe",
+     "https://link.coupang.com/a/jBgaY5mdXM"
+    ],
+    "image_path": "images/06_주식회사아텍스_실리콘_외풍차단_틈새차단_문풍지_테이프_반투명_45mm_x.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "창문 틈으로 찬 바람이 들어와서 답답했는데 이거 붙이고 나서 확실히 달라진 느낌... 반투명이라 붙여도 거의 티 안 나고 실리콘이라 떼도 흔적 별로 없음. 집이 더 아늑해져서 뿌듯 🏠",
+    "b": "월세라 함부로 못 건드리는데 이건 테이프라 마음 편하게 붙였음... 문 아래 틈 막으니까 겨울에 체감이 되더라. 5m라 여러 군데 쓸 수 있어서 성가신 외풍이 한 번에 정리됨 ❄️"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "picks_pot",
+    "url": "https://www.threads.com/@picks_pot/post/DhI3Y1HmRlP",
+    "views": 30,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jvjbqhJ2Hs",
+    "final_url": "https://www.coupang.com/vp/products/9024167492?itemId=26462329873&vendorItemId=93437609237&src=1139000&spec=10799999&addtag=400&ctag=9024167492&lptag=AF1640457&itime=20261222081829&pageType=PRODUCT&pageValue=9024167492&wPcid=17978442570476530471125&wRef=&wTime=20261222081829&redirect=landing&traceid=V0-183-96f1bb4c89dba906&mcid=dabea65641ec4b99af826e942a428220&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9024167492",
+    "title": "Apple 아이폰 17 자급제",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/47382310863371-54c9937f-e32a-4426-8593-aba81126f0b4.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/47382310863371-54c9937f-e32a-4426-8593-aba81126f0b4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/47385940513029-0f15f55d-3ed1-41d9-a107-458424e726d7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/47386060733468-25981c94-ed32-4cbf-9794-49dabd58a3b3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/517326585603301-40071e95-9176-4b9e-a3e0-0c987a47bdf2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/23662165908213-a11e0158-fe31-4f04-8b08-9d1be8ea65c3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/517326589832364-a58542fc-ffbf-4194-8b38-ffec16c6f9e0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/517326584794341-05e2f788-2099-4bfe-9867-1e48bf02087e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/517326520087474-26483a50-26ca-47fc-8f66-ddfa0cbcba07.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jvjbqhJ2Hs"
+    ],
+    "image_path": "images/07_Apple_아이폰_17_자급제.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "드디어 질러버렸다 아이폰17... 블루 색상이 사진보다 실물이 훨씬 예쁘고 손에 착 감기는 그립감이 마음에 듦. 카메라 화질도 올라가서 일상 사진 찍는 재미가 생겼음 📱",
+    "b": "자급제로 샀는데 개통도 생각보다 간단했음 ㅋㅋ 전 폰이랑 비교하면 화면도 선명하고 뭘 해도 쾌적해서 쓰면 쓸수록 만족스러움. 블루 컬러가 질리지 않아서 케이스 없이 쓰고 싶을 정도 💙"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "bestpick_md",
+    "url": "https://www.threads.com/@bestpick_md/post/DhJ6lB6iEym",
+    "views": 24,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 1.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jCTk3XaJYO",
+    "final_url": "https://www.coupang.com/vp/products/8558783835?itemId=24784329765&src=1139000&spec=10799999&addtag=400&ctag=8558783835&lptag=AF7439175&itime=20261222081837&pageType=PRODUCT&pageValue=8558783835&wPcid=17978442570476530471125&wRef=&wTime=20261222081837&redirect=landing&traceid=V0-181-4cba398ca357294b&mcid=f7acfbeea50c4a34abb50befc29c08e5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8558783835",
+    "title": "WEKILI 핸디형 다용도 EMS 저주파기 온열 괄사 마사지기 전동 무선 바디라인 근막이완 미세전류 안마기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b045/b8b3e33a5c8ed2c939ef58cbb02c5864d2048fe6936ee67e75b7b4bd3a1d.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b045/b8b3e33a5c8ed2c939ef58cbb02c5864d2048fe6936ee67e75b7b4bd3a1d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d8dd/1d6937f9cfdb41864b184f6768cbd500d915a75c9162b9c1a70a4439d564.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/533d/e2a809ae7095ba9602e7d0940bcdc3260a1aef82f4298845a53f34b62196.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/21be/66ce4a3c8b7a4aff53881fd737af3b4b0e133f03e39220e4b379c19962e3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/12be/8f8abcfa0bc9d2c32ce54d67ce902172dffb92e9e8bab9f32c213a480a19.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4de1/ca6f7a5a329eec833a5d1621076e885f0f63e31b1a63ca3fce978ac570c0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/73cb/f01d70f10710a2ee0a1e8ca66f3b626afeacafb686f5ca2525b14a11fedc.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=SCYy8DfdK74"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jCTk3XaJYO"
+    ],
+    "image_path": "images/08_WEKILI_핸디형_다용도_EMS_저주파기_온열_괄사_마사지기_전동_무선.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "하루 종일 앉아 있으면 등이 돌처럼 굳는데 이거 올려두고 넷플릭스 보면서 쉬니까 나름 개운한 느낌... 괄사 모양이라 등 곡선에 잘 맞고 온열도 돼서 겨울에 특히 좋음. 무선이라 선 걸리적거림 없이 편함 🤍",
+    "b": "허벅지나 종아리에도 쓰는데 꽤 쓸만함... EMS 처음엔 간지럽고 낯선데 익숙해지면 괜찮아지고 괄사처럼 쭉쭉 밀 수도 있어서 활용도가 나름 있음. 집에서 셀프 관리하는 기분 나서 기분 좋음 ⚡"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "wj.park0509",
+    "url": "https://www.threads.com/@wj.park0509/post/DhHZpR0kvlW",
+    "views": 23,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jBg9YukqOG",
+    "final_url": "https://www.coupang.com/vp/products/7755865565?itemId=20903368185&src=1139000&spec=10799999&addtag=400&ctag=7755865565&lptag=AF6894796&itime=20261222081845&pageType=PRODUCT&pageValue=7755865565&wPcid=17978442570476530471125&wRef=&wTime=20261222081845&redirect=landing&traceid=V0-101-6d3d39f4a5c57593&mcid=366c0726566241da8deed75a27c446e3&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "7755865565",
+    "title": "코멧 홈 이염방지 세탁시트 200매, 200개입, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2455349644484977-9e29b192-13a7-4597-ae1e-3bf6507cc4cf.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2455349644484977-9e29b192-13a7-4597-ae1e-3bf6507cc4cf.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2455354244594270-2a1eb551-cc65-4820-a3ca-9d71bbc7f142.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/426175927839985-99b04500-5b1a-4daf-8004-fb0c027e5fd0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/426175930618702-029264d4-137a-454b-a9b4-f8fc1b89d20c.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/426175929999306-581e77e5-2578-4847-b920-503112003121.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/426175932423522-7811fe5d-26af-464b-a23d-3d22b20dcf7e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/426175940590923-d0e0c8d7-e24f-4862-ae6d-d695cefd0efb.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/426175923195576-bb6f613b-c517-495d-be50-e60700e29e55.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=eEXk-9ja5Sg"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jBg9YukqOG"
+    ],
+    "image_path": "images/09_코멧_홈_이염방지_세탁시트_200매,_200개입,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "이거 알기 전에 흰 옷 이염으로 얼마나 버렸는지... 색깔 옷이랑 한꺼번에 돌릴 때 한 장만 넣으면 되니까 번거롭지 않음. 200매라 한 박스 사면 오래 써서 든든함 🧺",
+    "b": "새 옷 처음 세탁할 때 이염 걱정돼서 항상 불안했는데 이거 한 장 넣고 나서 그냥 같이 돌림 ㅋㅋ 시트에 색이 묻어 나오는 거 보면 뭔가 역할을 하고 있긴 하다는 느낌. 세탁할 때 불안감이 줄어서 좋음 🌊"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "milkywayv1",
+    "url": "https://www.threads.com/@milkywayv1/post/DhOmF90koeK",
+    "views": 23,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jFd7EaSCRh",
+    "final_url": "https://www.coupang.com/vp/products/193942663?itemId=10177122302&src=1139000&spec=10799999&addtag=400&ctag=193942663&lptag=AF8683938&itime=20261222081854&pageType=PRODUCT&pageValue=193942663&wPcid=17978442570476530471125&wRef=&wTime=20261222081854&redirect=landing&traceid=V0-101-42f79b49212b7468&mcid=3130818bbcc041bf95f42bedf639b4d7&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "193942663",
+    "title": "혼쯔유 코이다시, 500ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/7ab8/6d4b9737695d563470af86842063870e4cfc49a61d9f9621edac87b9500f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/1025_amir_coupang_oct_80k/7ab8/6d4b9737695d563470af86842063870e4cfc49a61d9f9621edac87b9500f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1750342498949732-1de34811-a146-4412-b525-e64c4ee1662a.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/320117382034770-7fc260aa-5edb-4c01-8dd1-3ac07b2f43ec.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2257575595957555-eb063008-da0d-41a9-a733-a705d9945b59.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/320117593875823-e855eea5-fbfb-4f50-955d-6b7b899963bf.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/320117380683061-b6093169-5100-4493-a3e9-7772a7afb23a.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jFd7EaSCRh"
+    ],
+    "image_path": "images/10_혼쯔유_코이다시,_500ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "소바 먹고 싶을 때마다 외식하다가 이거 사고 나서 집에서 해 먹기 시작함... 4배 농축이라 조금씩 희석해서 쓰면 오래가고 맛도 꽤 비슷하게 나옴. 국물 요리에 조금 넣으면 감칠맛이 달라지더라 🍜",
+    "b": "일본 음식 좋아하면 냉장고에 하나쯤 있으면 편함... 소바 소스, 냉두부 위에 뿌리는 소스, 조림 양념까지 활용도가 꽤 넓어서 생각보다 금방 씀. 기코만이라 맛이 안정적이고 꾸준히 찾게 됨 🥢"
+   }
+  }
+ ]
+}
