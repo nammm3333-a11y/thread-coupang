@@ -1,0 +1,447 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-21T22:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-21T22:19:04"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "t.tuuuy",
+    "url": "https://www.threads.com/@t.tuuuy/post/DhG0EIVkg2R",
+    "views": 276,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jATg32kFwa",
+    "final_url": "https://www.coupang.com/vp/products/9024287933?itemId=26462936003&src=1139000&spec=10799999&addtag=400&ctag=9024287933&lptag=AF5583615&itime=20261221221427&pageType=PRODUCT&pageValue=9024287933&wPcid=17978442570476530471125&wRef=&wTime=20261221221427&redirect=landing&traceid=V0-101-c6ddfe5c7e696244&mcid=c8a6b07644e94da2b3eea89334aa8eef&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9024287933",
+    "title": "삼성 갤럭시 버즈 에어팟 수납 케이스 백팩 고려대 파우치",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/99e2/448d4eaf5a1f0053ad4ce9bfc84f7677971d708453f7a44b9c4d2a038521.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/99e2/448d4eaf5a1f0053ad4ce9bfc84f7677971d708453f7a44b9c4d2a038521.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2240/ffc8c5f18e992f7a057504752bab1249e8bc119b3e61e53ee6e362f6462e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/8e9f/ae03665426e95ba1581aa347712e21f7e544c229a70ecb64ff7ece102642.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jATg32kFwa"
+    ],
+    "image_path": "images/01_삼성_갤럭시_버즈_에어팟_수납_케이스_백팩_고려대_파우치.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "고대 다니는 친구 선물로 샀다가 나도 하나 더 주문해버림... 미니 백팩 모양에 호랑이까지 새겨져 있는데 너무 귀여워서 꺼낼 때마다 괜히 기분이 올라감 🎒❤️",
+    "b": "에어팟 케이스가 이렇게 개성 있을 수 있구나 싶었음... KOREA UNIV. 로고 보고 고대생 친구가 소리 질렀고 나도 하나 사서 가방에 달고 다니는 중 🐯"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "yangilg",
+    "url": "https://www.threads.com/@yangilg/post/DgBwN5ggWuF",
+    "views": 80,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jA54MDKPCK",
+    "final_url": "https://www.coupang.com/vp/products/4663051165?itemId=5823412666&vendorItemId=73121794305&src=1139000&spec=10799999&addtag=400&ctag=4663051165&lptag=AF3606769&itime=20261221221436&pageType=PRODUCT&pageValue=4663051165&wPcid=17978442570476530471125&wRef=&wTime=20261221221436&redirect=landing&traceid=V0-801-c5b289678f8de646&mcid=ff18e9edb899463ab6eb5e3ee2f4e778&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=04712c8f79&subid=&campaigntype=&puid=&ctime=1797642726&portal=CREATOR&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "4663051165",
+    "title": "더마비 세라엠디 리페어 로션, 400ml, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/213128514415232-1429ecd7-b2ec-4698-b567-eb3956068d7f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/213128514415232-1429ecd7-b2ec-4698-b567-eb3956068d7f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/571633382388629-63698177-ee9a-413f-8331-b787295afff4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/502640026826081-ce28b184-bf62-4d67-8cd0-b55cc82bfc8a.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/213135480983562-3be46392-4c68-41c2-af26-9a0b5f115e87.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jA54MDKPCK"
+    ],
+    "image_path": "images/02_더마비_세라엠디_리페어_로션,_400ml,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "겨울만 되면 피부 당기고 가렵던 게 이거 쓰고부터 좀 나아진 것 같아서 다시 샀음... 400ml라 한동안은 다 쓸 걱정 없어서 그것도 맘 편함 🤍",
+    "b": "세면대에 두고 아침마다 펌핑해서 쓰는데 발림이 딱 적당해서 그냥 계속 손이 가게 됨... 큰 거 하나 사두니까 매번 아껴 쓰던 버릇도 없어졌음 💙"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "planso2026",
+    "url": "https://www.threads.com/@planso2026/post/DhG2UMlM-eJ",
+    "views": 68,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jzNnRfscCq",
+    "final_url": "https://www.coupang.com/vp/products/8882805356?itemId=28690562053&vendorItemId=95631898100&src=1139000&spec=10799999&addtag=400&ctag=8882805356&lptag=AF7725833&itime=20261221221444&pageType=PRODUCT&pageValue=8882805356&wPcid=17978442570476530471125&wRef=&wTime=20261221221444&redirect=landing&traceid=V0-181-1c173671b8990318&mcid=7854421cdc234d329b7b589968ae005b&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8882805356",
+    "title": "다이슨 에어랩 i.d. 멀티 스타일러 앤 드라이어",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/06/18/18/2/bb99546d-0920-4d41-b024-97599a55cb2d.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2026/06/18/18/2/bb99546d-0920-4d41-b024-97599a55cb2d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/2hekvsuy/fcad2860239149638604422c019d8d8a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/rs_quotation_api/cwyhfnnq/90f3152040b6443a8d08d5b8387c688d.jpg",
+     "https://image.coupangcdn.com/image/pdpcenterbanner/pdpcenterbanner_3fc74b27-2f34-4da2-bb25-c54fe0c494b3.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jzNnRfscCq"
+    ],
+    "image_path": "images/03_다이슨_에어랩_i.d.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "결국 저질러버렸는데 어태치먼트 갈아끼우다 보니까 미용실 가는 횟수가 확 줄어버림... 아침 준비 시간이 짧아진 게 제일 체감됨 ✨",
+    "b": "드라이하면서 동시에 스타일이 잡힌다는 게 반신반의했는데 진짜로 되더라고... 케이스에 어태치먼트 담아두는 것도 생각보다 편해서 쓸수록 마음에 듦 🌀"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "badminton_dogmom",
+    "url": "https://www.threads.com/@badminton_dogmom/post/DhHKR4lE4nP",
+    "views": 62,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.5,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jBjB6aixl6",
+    "final_url": "https://www.coupang.com/vp/products/8631765458?itemId=28120178316&src=1139000&spec=10799999&addtag=400&ctag=8631765458&lptag=AF9789732&itime=20261221221452&pageType=PRODUCT&pageValue=8631765458&wPcid=17978442570476530471125&wRef=&wTime=20261221221452&redirect=landing&traceid=V0-101-b97933f11c9882d9&mcid=0897ea214355452ba9cf942434ac77a5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8631765458",
+    "title": "힌스 트루 디멘션 래디언스 밤 10g, TP001 클리어, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/53a5/01832d93fc85d69a14a7bae447e7c148d10fb1e1c3cb32b32c8b4886f1fd.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/53a5/01832d93fc85d69a14a7bae447e7c148d10fb1e1c3cb32b32c8b4886f1fd.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jBjB6aixl6"
+    ],
+    "image_path": "images/04_힌스_트루_디멘션_래디언스_밤_10g,_TP001_클리어,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "가방에 하나 넣어다니면서 입술 건조할 때마다 슥 바르는데 색이 없어서 더 편함... 바르고 나서 촉촉한 느낌이 꽤 오래가서 자꾸 손이 가게 됨 🤍",
+    "b": "디자인 보고 샀다가 텍스처도 마음에 들어서 결국 계속 사게 된 거임... 지갑 꺼낼 때마다 같이 보여서 괜히 기분 올라가는 것도 있음 ✨"
+   }
+  },
+  {
+   "rank": 5,
+   "popular_rank": 5,
+   "threads": {
+    "author": "agnusdai2026",
+    "url": "https://www.threads.com/@agnusdai2026/post/DhJauHsj8ZI",
+    "views": 49,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 1.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jCzdtoYB3s",
+    "final_url": "https://www.coupang.com/vp/products/9284687817?itemId=27492042875&src=1139000&spec=10799999&addtag=400&ctag=9284687817&lptag=AF9300377&itime=20261221221500&pageType=PRODUCT&pageValue=9284687817&wPcid=17978442570476530471125&wRef=&wTime=20261221221500&redirect=landing&traceid=V0-101-c52e0adef6ea5d03&mcid=0ca3ac3cecec435fa857f0d97071072b&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9284687817",
+    "title": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/461883041876095-ab5353e0-9303-4060-bdc8-8a103cf1f472.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/613591246249956-3644402d-e59e-4cf4-b400-d34274ea98ec.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/613591285787801-2c36c7e2-5511-409b-b3c3-fdc745e80c2e.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/502704804227198-b7112da6-f7ca-41ff-9beb-7a9f0a01730d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1380840098525717-004cec6e-bff1-412c-ae82-b837c85d4d8d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/732586046077993-08a40927-3b7a-4cb4-ad81-d97b0b698681.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/461804592177821-510b4742-1383-43d1-9fa1-328937cca2e0.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jCzdtoYB3s"
+    ],
+    "image_path": "images/05_스피디_양면발열_손난로_겸용_보조배터리_5200mAh.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "출퇴근할 때 주머니에 넣고 다니는데 양면 다 따뜻해서 손 하나씩 감싸기 딱임... 폰 충전도 되니까 가방 속 보조배터리 따로 안 챙기게 됨 🖤",
+    "b": "작년에 일반 핫팩만 쓰다가 이거 쓰고 나서 그냥 버리기 아깝다는 게 뭔지 알게 됨... 충전해서 계속 쓸 수 있다는 게 겨울마다 꺼내게 만드는 이유임 🔋"
+   }
+  },
+  {
+   "rank": 6,
+   "popular_rank": 6,
+   "threads": {
+    "author": "lee2jy",
+    "url": "https://www.threads.com/@lee2jy/post/DhGzNtskxP2",
+    "views": 40,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jtlNQzAwCG",
+    "final_url": "https://www.coupang.com/vp/products/161859966?itemId=464915649&src=1139000&spec=10799999&addtag=400&ctag=161859966&lptag=AF3156545&itime=20261221221507&pageType=PRODUCT&pageValue=161859966&wPcid=17978442570476530471125&wRef=&wTime=20261221221507&redirect=landing&traceid=V0-101-b62b6deb2154170e&mcid=231617101e944e17b6dd55963221cc62&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "161859966",
+    "title": "마른파이브 남성용 히트터치 기모 발열내의 세트",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/87316854444400-73740942-c8b4-4d16-8aa5-0d8ba223e9cd.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/87316854444400-73740942-c8b4-4d16-8aa5-0d8ba223e9cd.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/183619008657147-ed578b91-22c3-434b-8d03-8e1b5208cbf9.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/283059962188926-bc556e46-057f-4181-970f-2bb681138910.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/183618984600303-f9d470a1-3d31-43d1-8be4-faa093837925.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/285279892041492-5765f43f-efbd-48d9-836e-176e39681ed8.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/180078681764897-cef159f7-3fdd-4b00-a14a-71659712557d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2823397903400-7b7d39f7-fede-4eea-a006-ffc5d8ea6621.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/2999077592508-ecd58033-7514-404a-99cf-af422d984004.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jtlNQzAwCG",
+     "https://link.coupang.com/a/jtlDRebaoe",
+     "https://link.coupang.com/a/jtlLQfb1fU"
+    ],
+    "image_path": "images/06_마른파이브_남성용_히트터치_기모_발열내의_세트.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "히트텍 말고 다른 거 써보려고 질렀는데 기모라 그런지 피부에 닿는 느낌이 보들보들해서 좋음... 아침에 입고 나면 겉옷 한 겹 덜 걸치게 되는 날이 생겼음 🖤",
+    "b": "패키지가 선물 세트처럼 생겨서 받은 친구도 좋아했음... 입었을 때 따뜻함이 생각보다 오래가서 나도 하나 더 주문해버림 🔥"
+   }
+  },
+  {
+   "rank": 7,
+   "popular_rank": 7,
+   "threads": {
+    "author": "ddongglworld",
+    "url": "https://www.threads.com/@ddongglworld/post/DhG04akkqcJ",
+    "views": 30,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jAUleKtaiO",
+    "final_url": "https://www.coupang.com/vp/products/8999956513?itemId=26384970939&src=1139000&spec=10799999&addtag=400&ctag=8999956513&lptag=AF9628126&itime=20261221221547&pageType=PRODUCT&pageValue=8999956513&wPcid=17978442570476530471125&wRef=&wTime=20261221221547&redirect=landing&traceid=V0-101-140b82dd2bf8c561&mcid=05272641721e47fa879c145a5b971e21&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8999956513",
+    "title": "하루온 군인핫팩 포켓용 대용량 핫팩 160g, 30개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/141596891207253-e010e829-ed6e-45f5-8d31-5f2312a1a68e.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/141596891207253-e010e829-ed6e-45f5-8d31-5f2312a1a68e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/38836788516972-1cff884c-b08f-440e-bec0-2a66b6a58f0e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/38836760283795-cf035f16-adb2-4752-b7df-e96864381b08.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/104296530321234-6142a29d-c290-4ddf-af2b-34eb44e544ef.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/141604067429892-10c904b1-c66d-480d-a8fa-c0359954b549.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/221053481836639-555ca649-9e9b-4d78-938f-da2af93eb6a0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/38836776260952-4388e14b-0d66-4dca-a974-b50a6e647a43.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jAUleKtaiO"
+    ],
+    "image_path": "images/07_하루온_군인핫팩_포켓용_대용량_핫팩_160g,_30개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "30개 박스로 사뒀는데 캠핑 갈 때마다 진짜 유용함... 160g이라 묵직하고 열도 오래가서 얇은 핫팩이랑 비교가 안 된다는 걸 직접 느꼈음 🔥",
+    "b": "군대 간 남동생한테 보내줬더니 훈련 때 엄청 좋았다고 연락 왔음... 나도 출퇴근길에 하나씩 쓰다 보니까 어느새 반 넘게 없어진 거 보고 웃겼음 😅"
+   }
+  },
+  {
+   "rank": 8,
+   "popular_rank": 8,
+   "threads": {
+    "author": "trot_sesang_tv",
+    "url": "https://www.threads.com/@trot_sesang_tv/post/DhGxuCNgJgQ",
+    "views": 30,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.6,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jr9iM6qnqm",
+    "final_url": "https://www.coupang.com/vp/products/6577666507?itemId=14789260388&src=1139000&spec=10799999&addtag=400&ctag=6577666507&lptag=AF5205583&itime=20261221221555&pageType=PRODUCT&pageValue=6577666507&wPcid=17978442570476530471125&wRef=&wTime=20261221221555&redirect=landing&traceid=V0-101-80b5f72c29910866&mcid=a84658c8bd834678be454b6df5f41a98&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "6577666507",
+    "title": "임영웅 IM HERO 정규1집 앨범 Photo Book Ver",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/810210433726416-c890f80a-20ff-49e5-88a4-fab9b96baa02.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/810210433726416-c890f80a-20ff-49e5-88a4-fab9b96baa02.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jr9iM6qnqm"
+    ],
+    "image_path": "images/08_임영웅_IM_HERO_정규1집_앨범_Photo_Book_Ver.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "팬도 아니었는데 친구가 틀어준 노래 듣다가 결국 앨범까지 사버렸음... 포토북 커버 받아보는 순간 왜 사람들이 덕질하는지 알 것 같았음 😮",
+    "b": "엄마가 임영웅 좋아해서 선물로 샀는데 반응이 엄청남... 앨범 계속 꺼내보면서 흐뭇해하시는 거 보니까 나도 괜히 뿌듯해짐 🏆"
+   }
+  },
+  {
+   "rank": 9,
+   "popular_rank": 9,
+   "threads": {
+    "author": "picks_pot",
+    "url": "https://www.threads.com/@picks_pot/post/DhI3Y1HmRlP",
+    "views": 29,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 1.8,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jvjbqhJ2Hs",
+    "final_url": "https://www.coupang.com/vp/products/9024167492?itemId=26462329873&vendorItemId=93437609237&src=1139000&spec=10799999&addtag=400&ctag=9024167492&lptag=AF1640457&itime=20261221221603&pageType=PRODUCT&pageValue=9024167492&wPcid=17978442570476530471125&wRef=&wTime=20261221221603&redirect=landing&traceid=V0-183-96f1bb4c89dba906&mcid=364b964dfc574f7daa106c7a96a4caa8&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9024167492",
+    "title": "Apple 아이폰 17 자급제",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/47382310863371-54c9937f-e32a-4426-8593-aba81126f0b4.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/47382310863371-54c9937f-e32a-4426-8593-aba81126f0b4.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/47385940513029-0f15f55d-3ed1-41d9-a107-458424e726d7.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/47386060733468-25981c94-ed32-4cbf-9794-49dabd58a3b3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/517326585603301-40071e95-9176-4b9e-a3e0-0c987a47bdf2.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/23662165908213-a11e0158-fe31-4f04-8b08-9d1be8ea65c3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/517326589832364-a58542fc-ffbf-4194-8b38-ffec16c6f9e0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/517326584794341-05e2f788-2099-4bfe-9867-1e48bf02087e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/517326520087474-26483a50-26ca-47fc-8f66-ddfa0cbcba07.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jvjbqhJ2Hs"
+    ],
+    "image_path": "images/09_Apple_아이폰_17_자급제.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "블루 색상 보자마자 케이스 없이 쓰고 싶다고 생각했는데 지금도 그냥 케이스 없이 쓰는 중... 사진 찍을 때마다 뭔가 더 잘 나오는 느낌이라 괜히 더 자주 꺼내게 됨 📱",
+    "b": "자급제로 사서 개통하는 거 좀 귀찮을 줄 알았는데 별거 아니었고... 쓰면 쓸수록 이전 폰으로 못 돌아갈 것 같은 느낌이 계속 드는 중 💙"
+   }
+  },
+  {
+   "rank": 10,
+   "popular_rank": 10,
+   "threads": {
+    "author": "alwls0942",
+    "url": "https://www.threads.com/@alwls0942/post/DhH6GPXk1Vj",
+    "views": 22,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jBarUPVDCT",
+    "final_url": "https://www.coupang.com/vp/products/9018569129?itemId=26440574647&src=1139000&spec=10799999&addtag=400&ctag=9018569129&lptag=AF9207835&itime=20261221221610&pageType=PRODUCT&pageValue=9018569129&wPcid=17978442570476530471125&wRef=&wTime=20261221221610&redirect=landing&traceid=V0-101-88dac6990272a7cc&mcid=18ad206d343b43a18b44e0a8ec7101a0&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9018569129",
+    "title": "1+1 글램가드 따뜻한 겨울용 스마트폰 터치 기모 방한 장갑 2개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b39d/bbfdda3804088a3ec62a92267ba79a589486696737307de31abc68d2fd2a.png",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b39d/bbfdda3804088a3ec62a92267ba79a589486696737307de31abc68d2fd2a.png"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jBarUPVDCT"
+    ],
+    "image_path": "images/10_1+1_글램가드_따뜻한_겨울용_스마트폰_터치_기모_방한_장갑_2개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "1+1이라 반신반의하고 샀는데 기모가 진짜 두툼하게 들어 있어서 놀랐음... 장갑 끼고도 폰 화면 잘 눌려서 겨울 출퇴근이 한결 편해짐 🧤",
+    "b": "한 개는 나 쓰고 한 개는 남자친구 줬는데 둘 다 만족하는 중... 두꺼운 주머니에 손 넣던 습관이 사라지고 이제 장갑 끼는 게 습관이 됨 🔥"
+   }
+  }
+ ]
+}
