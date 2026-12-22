@@ -1,0 +1,209 @@
+{
+ "settings": {
+  "keyword": "link.coupang.com",
+  "top_n": 10,
+  "daily_min_age_hours": 48,
+  "daily_max_age_hours": 72,
+  "daily_check_n": 30,
+  "min_views": 1000,
+  "popular_limit": 60,
+  "recent_minutes": 3,
+  "weekly_auto": true,
+  "weekly_check_limit": 150,
+  "weekly_top": 20,
+  "weekly_min_age_days": 3,
+  "weekly_window_days": 10,
+  "make_posts": true,
+  "post_model": "sonnet",
+  "make_videos": false,
+  "clean_text": true
+ },
+ "meta": {
+  "kind": "daily",
+  "title": "쿠파스 제품 · 올라온 지 48~72시간 글 조회수 순",
+  "started_at": "2026-12-22T18:00:02",
+  "stopped": false,
+  "finished_at": "2026-12-22T19:03:36"
+ },
+ "results": [
+  {
+   "rank": 1,
+   "popular_rank": 1,
+   "threads": {
+    "author": "agnusdai2026",
+    "url": "https://www.threads.com/@agnusdai2026/post/DhJauHsj8ZI",
+    "views": 50,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 2.4,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jCzdtoYB3s",
+    "final_url": "https://www.coupang.com/vp/products/9284687817?itemId=27492042875&src=1139000&spec=10799999&addtag=400&ctag=9284687817&lptag=AF9300377&itime=20261222181618&pageType=PRODUCT&pageValue=9284687817&wPcid=17979309210734690253577&wRef=&wTime=20261222181618&redirect=landing&traceid=V0-101-c52e0adef6ea5d03&mcid=25884484917d40bb95e07ad00cef7219&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "9284687817",
+    "title": "스피디 양면발열 손난로 겸용 보조배터리 5200mAh",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/85137717759549-c5aa1f41-1ac4-469e-805d-e18bb971499f.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/461883041876095-ab5353e0-9303-4060-bdc8-8a103cf1f472.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/613591246249956-3644402d-e59e-4cf4-b400-d34274ea98ec.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/613591285787801-2c36c7e2-5511-409b-b3c3-fdc745e80c2e.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/502704804227198-b7112da6-f7ca-41ff-9beb-7a9f0a01730d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/1380840098525717-004cec6e-bff1-412c-ae82-b837c85d4d8d.png",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/732586046077993-08a40927-3b7a-4cb4-ad81-d97b0b698681.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/461804592177821-510b4742-1383-43d1-9fa1-328937cca2e0.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jCzdtoYB3s"
+    ],
+    "image_path": "images/01_스피디_양면발열_손난로_겸용_보조배터리_5200mAh.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "출근길에 손이 너무 시려서 결국 이거 샀는데 양면이 다 따뜻해져서 진짜 감동... 폰도 충전되고 손도 녹고 겨울 되면 얘 없이 못 나가겠음 🔋🔥",
+    "b": "주머니에 이거 하나 넣고 나갔더니 손 꽁꽁 얼던 게 싹 해결됐음. 끈도 달려있어서 들고 다니기 편한 것도 있고 덕분에 겨울 외출이 좀 편해짐 ✋🧡"
+   }
+  },
+  {
+   "rank": 2,
+   "popular_rank": 2,
+   "threads": {
+    "author": "bestpick_md",
+    "url": "https://www.threads.com/@bestpick_md/post/DhJ6lB6iEym",
+    "views": 27,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-20",
+    "age_days": 2.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jCTk3XaJYO",
+    "final_url": "https://www.coupang.com/vp/products/8558783835?itemId=24784329765&src=1139000&spec=10799999&addtag=400&ctag=8558783835&lptag=AF7439175&itime=20261222182125&pageType=PRODUCT&pageValue=8558783835&wPcid=17979312824456979610185&wRef=&wTime=20261222182125&redirect=landing&traceid=V0-181-4cba398ca357294b&mcid=1a58e2ec7bf747908707d623cfa815a8&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8558783835",
+    "title": "WEKILI 핸디형 다용도 EMS 저주파기 온열 괄사 마사지기 전동 무선 바디라인 근막이완 미세전류 안마기",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/b045/b8b3e33a5c8ed2c939ef58cbb02c5864d2048fe6936ee67e75b7b4bd3a1d.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/b045/b8b3e33a5c8ed2c939ef58cbb02c5864d2048fe6936ee67e75b7b4bd3a1d.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/d8dd/1d6937f9cfdb41864b184f6768cbd500d915a75c9162b9c1a70a4439d564.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/533d/e2a809ae7095ba9602e7d0940bcdc3260a1aef82f4298845a53f34b62196.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/21be/66ce4a3c8b7a4aff53881fd737af3b4b0e133f03e39220e4b379c19962e3.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/12be/8f8abcfa0bc9d2c32ce54d67ce902172dffb92e9e8bab9f32c213a480a19.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/4de1/ca6f7a5a329eec833a5d1621076e885f0f63e31b1a63ca3fce978ac570c0.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/73cb/f01d70f10710a2ee0a1e8ca66f3b626afeacafb686f5ca2525b14a11fedc.jpg"
+    ],
+    "videos": [
+     "https://www.youtube.com/watch?v=SCYy8DfdK74"
+    ],
+    "all_links": [
+     "https://link.coupang.com/a/jCTk3XaJYO"
+    ],
+    "image_path": "images/02_WEKILI_핸디형_다용도_EMS_저주파기_온열_괄사_마사지기_전동_무선.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "종아리가 항상 뭉쳐있어서 샀는데 저주파 느낌이 처음엔 좀 낯설었는데 금방 적응됨. 쓰고 나면 그 부위가 좀 풀린 느낌이라 자기 전에 꼭 챙기게 됨 💆",
+    "b": "넷플 보면서 옆구리에 올려놓고 그냥 멍 때리는 용도로 쓰기 시작했음. 온열이랑 같이 되니까 괜히 더 릴랙스된 느낌이라 나도 모르게 루틴이 됨 😌"
+   }
+  },
+  {
+   "rank": 3,
+   "popular_rank": 3,
+   "threads": {
+    "author": "coupangvvip",
+    "url": "https://www.threads.com/@coupangvvip/post/DhIIBfakd2D",
+    "views": 17,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-19",
+    "age_days": 2.9,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jBIgzezylE",
+    "final_url": "https://www.coupang.com/vp/products/8538639304?itemId=24719598302&src=1139000&spec=10799999&addtag=400&ctag=8538639304&lptag=AF9351527&itime=20261222182512&pageType=PRODUCT&pageValue=8538639304&wPcid=17979315073507629809151&wRef=&wTime=20261222182512&redirect=landing&traceid=V0-101-3f286a1dad8770ee&mcid=935fdbc64c224c7eb5438123c051cb14&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8538639304",
+    "title": "러쉬 쉴드 프로텍팅 헤어 세럼, 100g, 1개",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/71595956199977-a91c529e-87ce-4692-8126-1e6772700ee1.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/71595956199977-a91c529e-87ce-4692-8126-1e6772700ee1.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/278057644203747-00b6edac-acdb-4b8f-b849-e2d6d8b7b14a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/278048268043795-284cf293-af4c-43ef-8b84-be05d4802d99.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/243507020393547-0c828976-7704-4ec1-b8f1-4011d06b776e.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/278064788980471-df6e2fd3-554c-46f3-b761-e1768d58903a.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/retail/images/277588730169211-af904777-c440-4d71-a64d-45828a8e2f36.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jBIgzezylE"
+    ],
+    "image_path": "images/03_러쉬_쉴드_프로텍팅_헤어_세럼,_100g,_1개.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "드라이할 때마다 머리카락 타는 느낌이 싫어서 이거 써봤는데 확실히 덜 뻣뻣해짐. 핑크 펌프병이 욕실에 있으면 기분도 덩달아 좋아지는 거 있음 🌸",
+    "b": "러쉬 향 좋아하는데 이건 머리에도 쓸 수 있어서 샀음. 코코넛 오일 베이스라 그런지 뻣뻣하지 않고 차분하게 가라앉는 느낌이라 계속 손이 가게 됨 💜"
+   }
+  },
+  {
+   "rank": 4,
+   "popular_rank": 4,
+   "threads": {
+    "author": "salim_mania1004",
+    "url": "https://www.threads.com/@salim_mania1004/post/DhMhArfD8hg",
+    "views": 5,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "posted_at": "2026-12-21",
+    "age_days": 1.2,
+    "hot_score": 0.0,
+    "tab": "인기",
+    "tab_rank": null
+   },
+   "coupang": {
+    "url": "https://link.coupang.com/a/jg1QH48pvU",
+    "final_url": "https://www.coupang.com/vp/products/8992286187?itemId=26342251977&src=1139000&spec=10799999&addtag=400&ctag=8992286187&lptag=AF2411177&itime=20261222185021&pageType=PRODUCT&pageValue=8992286187&wPcid=17979330178847741099516&wRef=&wTime=20261222185021&redirect=landing&traceid=V0-101-f29c61df209a0c3d&mcid=ec4f2b40e0b14e29babd34ff36bf4bb5&pt=&campaignid=&clickBeacon=&imgsize=&slot=&pageid=&sig=&subid=&campaigntype=&puid=&ctime=&portal=&track=&landing_exp=&placementid=&puidType=&contentcategory=&tsource=&deviceid=&contenttype=&token=&impressionid=&requestid=&contentkeyword=&offerId=&sfId=&subparam=",
+    "product_id": "8992286187",
+    "title": "타임퓨어 면 재킷 남성 빈티지룩 캐주얼 카고 코트 가을 겨울 패션 코듀로이 칼라 톱",
+    "image_url": "//thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2090/d4375c306e69a79551aa4f438fd0c9b474d3bb6ba40a88058b29dcae8005.jpg",
+    "gallery": [
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/2090/d4375c306e69a79551aa4f438fd0c9b474d3bb6ba40a88058b29dcae8005.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/903e/d4c07bf43337f5d902c152b1549e6461e99d07458362aae9dade2b21c7aa.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/39af/f7209249a1ee1cdd466271df3ca767e4393f809da52bb8fb7dc363ecc854.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/cb56/43781fd93e00bf1062f523b318ebe678a4bf97df2f0070bff465b8a91434.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/1b6d/68ae2653e1c6d7e52a874def43fcb69151832e1da55f1f68aaef487c7d83.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/7fd0/0682a3542641fc22ee613672cf4ffce862bb17c6a48e9d8664bfb54e0109.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/738e/00f11c18f9b94fcc570c68a056a553c293d431d77ffc97fe361fd5a45a32.jpg",
+     "https://thumbnail.coupangcdn.com/thumbnails/remote/1000x1000ex/image/vendor_inventory/e630/c29300bfdfca5ce61b67268ace207936f721bad4e7314d439cc391f41e57.jpg"
+    ],
+    "videos": [],
+    "all_links": [
+     "https://link.coupang.com/a/jg1QH48pvU"
+    ],
+    "image_path": "images/04_타임퓨어_면_재킷_남성_빈티지룩_캐주얼_카고_코트_가을_겨울_패션_코듀로.jpg",
+    "text_cleaned": true
+   },
+   "xhs_url": "https://www.xiaohongshu.com/explore",
+   "post": {
+    "a": "카멜 색 코듀로이 재킷 오랫동안 찾았는데 이거 딱 맞아서 그냥 질렀음. 빈티지한 스냅버튼에 가슴 포켓까지 있어서 뭘 걸쳐도 그냥 완성되는 느낌 🧥",
+    "b": "안에 검정 티 하나 받쳐 입었더니 그냥 코디 완성됨... 코듀로이 소재가 겨울에 의외로 따뜻하고 묵직해서 자꾸 이것만 손이 가게 됨 🍂"
+   }
+  }
+ ]
+}
